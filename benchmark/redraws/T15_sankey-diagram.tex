@@ -1,0 +1,21 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[every node/.style={font=\scriptsize}]
+  \node[draw,fill=blue!10,minimum width=.9cm,minimum height=1.5cm] (s) at (0,0) {source};
+  \node[draw,fill=green!10,minimum width=.9cm,minimum height=.9cm] (a) at (3,1.0) {A};
+  \node[draw,fill=green!10,minimum width=.9cm,minimum height=.9cm] (b) at (3,-.7) {B};
+  \node[draw,fill=orange!10,minimum width=.9cm,minimum height=1.15cm] (t) at (6,.15) {sink};
+  \draw[line width=13pt,blue!35,opacity=.75] (s.east) .. controls (1.4,.7) and (1.8,1.0) .. (a.west);
+  \draw[line width=8pt,blue!35,opacity=.75] (s.east) .. controls (1.4,-.45) and (1.9,-.65) .. (b.west);
+  \draw[line width=10pt,green!45!black,opacity=.65] (a.east) .. controls (4.3,1) and (4.7,.55) .. (t.west);
+  \draw[line width=7pt,green!45!black,opacity=.65] (b.east) .. controls (4.4,-.7) and (4.9,-.15) .. (t.west);
+\end{tikzpicture}
+
+\end{document}

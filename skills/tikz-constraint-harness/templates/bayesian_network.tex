@@ -1,0 +1,19 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\begin{document}
+\begin{tikzpicture}[
+  latent/.style={circle, draw, fill=gray!18, minimum size=9mm},
+  observed/.style={circle, draw, fill=white, thick, minimum size=9mm},
+  plate/.style={draw, rounded corners, dashed, inner sep=6pt},
+  arrow/.style={-{Latex}, thick}
+]
+\node[latent] (theta) {$\theta$};
+\node[latent, right=16mm of theta] (z) {$z_i$};
+\node[observed, below=12mm of z] (x) {$x_i$};
+\node[latent, left=14mm of theta] (alpha) {$\alpha$};
+\draw[arrow] (alpha) -- (theta);
+\draw[arrow] (theta) -- (z);
+\draw[arrow] (z) -- (x);
+\node[plate, fit=(z)(x), label={[font=\scriptsize]below right:{$i=1,\dots,N$}}] {};
+\end{tikzpicture}
+\end{document}

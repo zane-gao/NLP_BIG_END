@@ -1,0 +1,20 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\begin{document}
+\begin{tikzpicture}[
+  block/.style={draw, rounded corners, align=center, minimum width=26mm, minimum height=9mm, fill=blue!8},
+  decision/.style={draw, diamond, aspect=2, align=center, inner sep=1pt, fill=orange!12},
+  arrow/.style={-{Latex}, thick}
+]
+\node[block] (input) {Input};
+\node[block, right=14mm of input] (prep) {Preprocess};
+\node[decision, right=14mm of prep] (check) {Valid?};
+\node[block, right=16mm of check] (output) {Output};
+\node[block, below=12mm of check] (repair) {Repair};
+\draw[arrow] (input) -- (prep);
+\draw[arrow] (prep) -- (check);
+\draw[arrow] (check) -- node[above] {yes} (output);
+\draw[arrow] (check) -- node[right] {no} (repair);
+\draw[arrow] (repair.west) -| (prep.south);
+\end{tikzpicture}
+\end{document}

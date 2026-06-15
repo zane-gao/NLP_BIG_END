@@ -1,0 +1,23 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[x=.85cm,y=.7cm,every node/.style={circle,draw,fill=white,inner sep=1.6pt,font=\tiny}]
+  \foreach \x in {0,1,2,3}{\foreach \y in {0,1,2,3}{\node (n\x\y) at (\x*1.55,\y) {};}}
+  \foreach \y in {0,1,2,3}{\node[draw=none,left] at (n0\y) {$x_{\y}$}; \node[draw=none,right] at (n3\y) {$X_{\y}$};}
+  \foreach \x/\nx in {0/1,1/2,2/3}{
+    \draw (n\x0) -- (n\nx0); \draw (n\x1) -- (n\nx1);
+    \draw (n\x2) -- (n\nx2); \draw (n\x3) -- (n\nx3);
+  }
+  \foreach \x/\nx in {0/1,1/2,2/3}{
+    \draw[blue!60] (n\x0) -- (n\nx1); \draw[blue!60] (n\x1) -- (n\nx0);
+    \draw[red!60] (n\x2) -- (n\nx3); \draw[red!60] (n\x3) -- (n\nx2);
+  }
+\end{tikzpicture}
+
+\end{document}

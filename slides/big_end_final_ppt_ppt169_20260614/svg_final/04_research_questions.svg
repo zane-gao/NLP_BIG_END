@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="railGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C7ED6" />
+      <stop offset="100%" stop-color="#0B7285" />
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="150" width="1280" height="504" fill="#F6F8FA" />
+  </g>
+  <g id="header">
+    <path fill="#0B7285" d="M58.50,48 H58.50 A2.50,2.50 0 0 1 61,50.50 V115.50 A2.50,2.50 0 0 1 58.50,118 H58.50 A2.50,2.50 0 0 1 56,115.50 V50.50 A2.50,2.50 0 0 1 58.50,48 Z" />
+    <text x="78" y="78" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">三个问题组织结题工作</text>
+    <text x="78" y="110" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">不是单点 prompt trick，而是“错误定义 → 评价体系 → harness 缓解 → 根因解释”的闭环。</text>
+    <path fill="#E7F5F7" stroke="#0B7285" stroke-width="1" d="M1010,48 H1216 A8,8 0 0 1 1224,56 V110 A8,8 0 0 1 1216,118 H1010 A8,8 0 0 1 1002,110 V56 A8,8 0 0 1 1010,48 Z" />
+    <text x="1113" y="77" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="800" fill="#0B7285">3 RQs</text>
+    <text x="1113" y="102" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">definition · mitigation · cause</text>
+  </g>
+  <g id="roadmap">
+    <line x1="124" y1="218" x2="124" y2="604" stroke="url(#railGrad)" stroke-width="4" stroke-linecap="round" />
+    <g id="rq1">
+      <circle cx="124" cy="232" r="28" fill="#FFFFFF" stroke="#1C7ED6" stroke-width="3" />
+      <text x="124" y="240" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#1C7ED6">RQ1</text>
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M192,194 H1106 A8,8 0 0 1 1114,202 V264 A8,8 0 0 1 1106,272 H192 A8,8 0 0 1 184,264 V202 A8,8 0 0 1 192,194 Z" />
+      <text x="214" y="225" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">错误如何系统分类和度量？</text>
+      <text x="214" y="254" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">输出 taxonomy、CSR/RPR、程序/结构/几何/视觉/修订五层指标。</text>
+      <path fill="#E7F5F7" d="M1151,214 H1189 A17,17 0 0 1 1206,231 V231 A17,17 0 0 1 1189,248 H1151 A17,17 0 0 1 1134,231 V231 A17,17 0 0 1 1151,214 Z" />
+      <text x="1170" y="236" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">metric</text>
+    </g>
+    <g id="rq2">
+      <circle cx="124" cy="356" r="28" fill="#FFFFFF" stroke="#0B7285" stroke-width="3" />
+      <text x="124" y="364" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#0B7285">RQ2</text>
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M192,318 H1106 A8,8 0 0 1 1114,326 V388 A8,8 0 0 1 1106,396 H192 A8,8 0 0 1 184,388 V326 A8,8 0 0 1 192,318 Z" />
+      <text x="214" y="349" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">哪些 harness 组件真正提升可执行图形生成？</text>
+      <text x="214" y="378" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">对比 Direct、Prompt、CoT、Compile Feedback、IR+Skill、ConstraintWeave。</text>
+      <path fill="#E7F5F7" d="M1151,338 H1189 A17,17 0 0 1 1206,355 V355 A17,17 0 0 1 1189,372 H1151 A17,17 0 0 1 1134,355 V355 A17,17 0 0 1 1151,338 Z" />
+      <text x="1170" y="360" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">harness</text>
+    </g>
+    <g id="rq3">
+      <circle cx="124" cy="480" r="28" fill="#FFFFFF" stroke="#E8590C" stroke-width="3" />
+      <text x="124" y="488" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#E8590C">RQ3</text>
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M192,442 H1106 A8,8 0 0 1 1114,450 V512 A8,8 0 0 1 1106,520 H192 A8,8 0 0 1 184,512 V450 A8,8 0 0 1 192,442 Z" />
+      <text x="214" y="473" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">失败是基模能力缺陷，还是约束投影机制的问题？</text>
+      <text x="214" y="502" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">用探针区分 compile-pass、prompt-only、compile-only feedback 的边界。</text>
+      <path fill="#FFF4E8" d="M1151,462 H1189 A17,17 0 0 1 1206,479 V479 A17,17 0 0 1 1189,496 H1151 A17,17 0 0 1 1134,479 V479 A17,17 0 0 1 1151,462 Z" />
+      <text x="1170" y="484" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">probe</text>
+    </g>
+    <g id="closure">
+      <circle cx="124" cy="604" r="28" fill="#0B7285" />
+      
+  <g transform="translate(106.0, 586.0) scale(1.5)" fill="none" stroke="#FFFFFF" stroke-width="2">
+    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+    <path d="M15 19l2 2l4 -4" />
+  </g>
+      <path fill="#FFFFFF" stroke="#0B7285" stroke-width="1.5" d="M192,566 H1106 A8,8 0 0 1 1114,574 V636 A8,8 0 0 1 1106,644 H192 A8,8 0 0 1 184,636 V574 A8,8 0 0 1 192,566 Z" />
+      <text x="214" y="597" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#0B7285">闭环产物：可复现 benchmark + 可运行 harness + 可解释根因</text>
+      <text x="214" y="626" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">每个结论都落到数据、指标、实验结果和诊断证据。</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Research questions synthesized from dataset, metrics and mechanism analysis</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">04 / 19</text>
+  </g>
+</svg>

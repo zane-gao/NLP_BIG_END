@@ -1,0 +1,647 @@
+{
+  "status": "complete",
+  "summary": {
+    "checks": 106,
+    "passed": 106,
+    "failed": 0,
+    "warnings": 0
+  },
+  "checks": [
+    {
+      "name": "dataset.base_cases",
+      "status": "pass",
+      "required": true,
+      "evidence": "36 cases"
+    },
+    {
+      "name": "dataset.tasks",
+      "status": "pass",
+      "required": true,
+      "evidence": "90 tasks"
+    },
+    {
+      "name": "dataset.subset12",
+      "status": "pass",
+      "required": true,
+      "evidence": "12 representative cases"
+    },
+    {
+      "name": "dataset.targets",
+      "status": "pass",
+      "required": true,
+      "evidence": "36 target PNG files"
+    },
+    {
+      "name": "dataset.midterm_redraws",
+      "status": "pass",
+      "required": true,
+      "evidence": "20 inherited redraw TeX files"
+    },
+    {
+      "name": "experiment.run.main_full36_20260614",
+      "status": "pass",
+      "required": true,
+      "evidence": "expected 216 aggregate rows, got 216"
+    },
+    {
+      "name": "experiment.run.main_subset12_20260614",
+      "status": "pass",
+      "required": true,
+      "evidence": "expected 60 aggregate rows, got 60"
+    },
+    {
+      "name": "experiment.run.main_subset12_plan_20260614",
+      "status": "pass",
+      "required": true,
+      "evidence": "expected 12 aggregate rows, got 12"
+    },
+    {
+      "name": "experiment.run.ablation_subset12_20260614",
+      "status": "pass",
+      "required": true,
+      "evidence": "expected 60 aggregate rows, got 60"
+    },
+    {
+      "name": "experiment.run.model_compare_deepseek_subset12_20260614",
+      "status": "pass",
+      "required": true,
+      "evidence": "expected 12 aggregate rows, got 12"
+    },
+    {
+      "name": "experiment.run.model_compare_claude_subset12_20260614",
+      "status": "pass",
+      "required": true,
+      "evidence": "expected 5 aggregate rows, got 5"
+    },
+    {
+      "name": "experiment.run.smoke_full90_tasks_20260614",
+      "status": "pass",
+      "required": true,
+      "evidence": "expected 90 aggregate rows, got 90"
+    },
+    {
+      "name": "report.table.main_full36_results.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/main_full36_results.tex"
+    },
+    {
+      "name": "report.table.main_subset12_results.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/main_subset12_results.tex"
+    },
+    {
+      "name": "report.table.ablation_subset12_results.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/ablation_subset12_results.tex"
+    },
+    {
+      "name": "report.table.model_compare_subset12_common.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/model_compare_subset12_common.tex"
+    },
+    {
+      "name": "report.table.model_compare_subset12_full.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/model_compare_subset12_full.tex"
+    },
+    {
+      "name": "report.table.strongest_model_compare.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/strongest_model_compare.tex"
+    },
+    {
+      "name": "report.table.strongest_model_real.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/strongest_model_real.tex"
+    },
+    {
+      "name": "report.table.strongest_model_smoke.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/strongest_model_smoke.tex"
+    },
+    {
+      "name": "report.table.selector_oracle.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/selector_oracle.tex"
+    },
+    {
+      "name": "report.table.probe_summary.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/tables/probe_summary.tex"
+    },
+    {
+      "name": "harness.script.run_benchmark.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_benchmark.py"
+    },
+    {
+      "name": "harness.script.aggregate_runs.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/aggregate_runs.py"
+    },
+    {
+      "name": "harness.script.audit_constraints.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/audit_constraints.py"
+    },
+    {
+      "name": "harness.script.build_result_tables.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_result_tables.py"
+    },
+    {
+      "name": "harness.script.build_submission_manifest.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_submission_manifest.py"
+    },
+    {
+      "name": "harness.script.build_model_compare_table.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_model_compare_table.py"
+    },
+    {
+      "name": "harness.script.build_strongest_model_compare_table.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_strongest_model_compare_table.py"
+    },
+    {
+      "name": "harness.script.build_strongest_real_table.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_strongest_real_table.py"
+    },
+    {
+      "name": "harness.script.build_strongest_smoke_table.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_strongest_smoke_table.py"
+    },
+    {
+      "name": "harness.script.build_method_leaderboard.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_method_leaderboard.py"
+    },
+    {
+      "name": "harness.script.build_selector_oracle.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_selector_oracle.py"
+    },
+    {
+      "name": "harness.script.build_human_audit_sample.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_human_audit_sample.py"
+    },
+    {
+      "name": "harness.script.prepare_human_blind_audit.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/prepare_human_blind_audit.py"
+    },
+    {
+      "name": "harness.script.merge_human_blind_audit.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/merge_human_blind_audit.py"
+    },
+    {
+      "name": "harness.script.analyze_human_audit.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/analyze_human_audit.py"
+    },
+    {
+      "name": "harness.script.llm_judge_audit.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/llm_judge_audit.py"
+    },
+    {
+      "name": "harness.script.check_human_audit_progress.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/check_human_audit_progress.py"
+    },
+    {
+      "name": "harness.script.serve_human_audit.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/serve_human_audit.py"
+    },
+    {
+      "name": "harness.script.start_human_audit.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/start_human_audit.py"
+    },
+    {
+      "name": "harness.script.finalize_human_audit.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/finalize_human_audit.py"
+    },
+    {
+      "name": "harness.script.run_final_gate.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_final_gate.py"
+    },
+    {
+      "name": "harness.script.run_candidate_pool.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_candidate_pool.py"
+    },
+    {
+      "name": "harness.script.run_strongest_model_compare.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_strongest_model_compare.py"
+    },
+    {
+      "name": "harness.script.generate_ppt_images_polo.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/generate_ppt_images_polo.py"
+    },
+    {
+      "name": "harness.script.build_probe_analysis.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_probe_analysis.py"
+    },
+    {
+      "name": "harness.script.plot_probe_figures.py",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/scripts/plot_probe_figures.py"
+    },
+    {
+      "name": "skill.pattern_index",
+      "status": "pass",
+      "required": true,
+      "evidence": "36 patterns"
+    },
+    {
+      "name": "skill.full_catalog",
+      "status": "pass",
+      "required": true,
+      "evidence": "417 TeXample catalog rows"
+    },
+    {
+      "name": "skill.templates",
+      "status": "pass",
+      "required": true,
+      "evidence": "12 templates"
+    },
+    {
+      "name": "skill.file.SKILL.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/skills/tikz-constraint-harness/SKILL.md"
+    },
+    {
+      "name": "skill.file.references/workflows.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/skills/tikz-constraint-harness/references/workflows.md"
+    },
+    {
+      "name": "skill.file.references/agent_roles.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/skills/tikz-constraint-harness/references/agent_roles.md"
+    },
+    {
+      "name": "skill.file.references/error_taxonomy_repair.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/skills/tikz-constraint-harness/references/error_taxonomy_repair.md"
+    },
+    {
+      "name": "report.tex",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/main.tex"
+    },
+    {
+      "name": "report.pdf",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/main.pdf (1198188 bytes)"
+    },
+    {
+      "name": "report.figure.dataset_examples.png",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/dataset_examples.png"
+    },
+    {
+      "name": "report.figure.target_redraw_grid.png",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/target_redraw_grid.png"
+    },
+    {
+      "name": "report.figure.t02_failure_comparison.png",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/t02_failure_comparison.png"
+    },
+    {
+      "name": "report.figure.probe_study_composite.png",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/probe_study_composite.png"
+    },
+    {
+      "name": "report.figure.probe_study_composite.svg",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/probe_study_composite.svg"
+    },
+    {
+      "name": "report.figure.probe_study_composite.pdf",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/probe_study_composite.pdf"
+    },
+    {
+      "name": "report.figure.probe_study_composite.tiff",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/probe_study_composite.tiff"
+    },
+    {
+      "name": "report.figure.projection_gap_mechanism.png",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/projection_gap_mechanism.png"
+    },
+    {
+      "name": "report.figure.projection_gap_mechanism.svg",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/projection_gap_mechanism.svg"
+    },
+    {
+      "name": "report.figure.projection_gap_mechanism.pdf",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/projection_gap_mechanism.pdf"
+    },
+    {
+      "name": "report.figure.projection_gap_mechanism.tiff",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/report/figures/projection_gap_mechanism.tiff"
+    },
+    {
+      "name": "ppt.final_pptx",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/slides/BIG_END_final_presentation.pptx with {'slides': 19, 'notes': 19, 'media': 6}"
+    },
+    {
+      "name": "ppt.export",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/slides/big_end_final_ppt_ppt169_20260614/exports/big_end_final_ppt_20260614_225739.pptx with {'slides': 19, 'notes': 19, 'media': 6}"
+    },
+    {
+      "name": "ppt.svg_pages",
+      "status": "pass",
+      "required": true,
+      "evidence": "19 SVG pages"
+    },
+    {
+      "name": "ppt.notes",
+      "status": "pass",
+      "required": true,
+      "evidence": "20 note files"
+    },
+    {
+      "name": "human_audit.labels",
+      "status": "pass",
+      "required": true,
+      "evidence": "80/80 labels complete"
+    },
+    {
+      "name": "human_audit.file.human_audit_sample.csv",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/subset12_20260614/human_audit_sample.csv"
+    },
+    {
+      "name": "human_audit.file.human_audit_blind.csv",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/subset12_20260614/human_audit_blind.csv"
+    },
+    {
+      "name": "human_audit.file.human_audit_answer_key.csv",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/subset12_20260614/human_audit_answer_key.csv"
+    },
+    {
+      "name": "human_audit.file.human_audit_progress.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/subset12_20260614/human_audit_progress.json"
+    },
+    {
+      "name": "human_audit.file.human_audit_progress.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/subset12_20260614/human_audit_progress.md"
+    },
+    {
+      "name": "human_audit.file.human_audit_agreement.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/subset12_20260614/human_audit_agreement.json"
+    },
+    {
+      "name": "human_audit.file.human_audit_agreement.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/subset12_20260614/human_audit_agreement.md"
+    },
+    {
+      "name": "human_audit.file.rubric.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/rubric.md"
+    },
+    {
+      "name": "human_audit.file.QUICKSTART.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/human_audit/QUICKSTART.md"
+    },
+    {
+      "name": "human_audit.file.final_gate_report.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/final_gate_report.json"
+    },
+    {
+      "name": "human_audit.file.final_gate_report.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/final_gate_report.md"
+    },
+    {
+      "name": "human_audit.file.submission_manifest.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/submission_manifest.json"
+    },
+    {
+      "name": "human_audit.file.submission_manifest.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/submission_manifest.md"
+    },
+    {
+      "name": "docs.benchmark_schema.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/benchmark_schema.md"
+    },
+    {
+      "name": "docs.experiment_protocol.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/experiment_protocol.md"
+    },
+    {
+      "name": "docs.api_experiment_runbook.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/api_experiment_runbook.md"
+    },
+    {
+      "name": "docs.api_runtime.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/api_runtime.md"
+    },
+    {
+      "name": "docs.llm_judge_protocol.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/llm_judge_protocol.md"
+    },
+    {
+      "name": "docs.method_leaderboard.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/method_leaderboard.md"
+    },
+    {
+      "name": "docs.selector_oracle.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/selector_oracle.md"
+    },
+    {
+      "name": "docs.selector_oracle.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/selector_oracle.json"
+    },
+    {
+      "name": "docs.candidate_pool_plan.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/candidate_pool_plan.json"
+    },
+    {
+      "name": "docs.strongest_model_compare_plan.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/strongest_model_compare_plan.json"
+    },
+    {
+      "name": "docs.strongest_model_real.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/strongest_model_real.md"
+    },
+    {
+      "name": "docs.strongest_model_smoke.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/strongest_model_smoke.md"
+    },
+    {
+      "name": "docs.requirements_traceability_audit.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/requirements_traceability_audit.md"
+    },
+    {
+      "name": "docs.probe_analysis.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/probe_analysis/probe_analysis.md"
+    },
+    {
+      "name": "docs.probe_analysis.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/probe_analysis/probe_analysis.json"
+    },
+    {
+      "name": "docs.literature_review.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/literature_review.md"
+    },
+    {
+      "name": "docs.project_handoff.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/project_handoff.md"
+    },
+    {
+      "name": "docs.completion_audit.md",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/completion_audit.md"
+    },
+    {
+      "name": "docs.strongest_model_matrix.json",
+      "status": "pass",
+      "required": true,
+      "evidence": "/Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/strongest_model_matrix.json"
+    },
+    {
+      "name": "security.secret_scan",
+      "status": "pass",
+      "required": true,
+      "evidence": "0 secret pattern hits"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{automata,positioning,arrows.meta}
+\begin{document}
+\begin{tikzpicture}[
+  >=Latex,
+  node distance=24mm,
+  every state/.style={minimum size=10mm, fill=blue!6}
+]
+\node[state, initial] (s0) {$s_0$};
+\node[state, right=of s0] (s1) {$s_1$};
+\node[state, accepting, right=of s1] (s2) {$s_2$};
+\path[->, thick]
+  (s0) edge[loop above] node {0} (s0)
+       edge[bend left] node[above] {1} (s1)
+  (s1) edge[bend left] node[below] {0} (s0)
+       edge node[above] {1} (s2)
+  (s2) edge[loop above] node {0,1} (s2);
+\end{tikzpicture}
+\end{document}

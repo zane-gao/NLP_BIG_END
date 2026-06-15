@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">消融：每个 harness 模块的边际贡献</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">消融关注“为什么 Full Harness 有效”，而不是只报告最终分数。</text>
+  </g>
+  <g id="waterfall">
+    <rect x="56" y="158" width="820" height="428" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="84" y="192" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">CSR / RPR ablation slots</text>
+    <g id="chartArea">
+      <line x1="110" y1="510" x2="826" y2="510" stroke="#D9E2EC" stroke-width="2"/>
+      <line x1="110" y1="430" x2="826" y2="430" stroke="#D9E2EC" stroke-width="1" stroke-dasharray="6,6"/>
+      <line x1="110" y1="350" x2="826" y2="350" stroke="#D9E2EC" stroke-width="1" stroke-dasharray="6,6"/>
+      <line x1="110" y1="270" x2="826" y2="270" stroke="#D9E2EC" stroke-width="1" stroke-dasharray="6,6"/>
+      <line x1="110" y1="214" x2="110" y2="510" stroke="#D9E2EC" stroke-width="2"/>
+      <!-- chart-plot-area: 110,214,826,510 -->
+      <rect x="150" y="270" width="78" height="240" rx="6" fill="#0B7285"/>
+      <text x="189" y="256" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="700" fill="#0B7285">Full</text>
+      <rect x="270" y="314" width="78" height="196" rx="6" fill="#E8590C" fill-opacity="0.72"/>
+      <text x="309" y="300" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">TBD</text>
+      <rect x="390" y="336" width="78" height="174" rx="6" fill="#E8590C" fill-opacity="0.64"/>
+      <text x="429" y="322" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">TBD</text>
+      <rect x="510" y="358" width="78" height="152" rx="6" fill="#E8590C" fill-opacity="0.56"/>
+      <text x="549" y="344" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">TBD</text>
+      <rect x="630" y="380" width="78" height="130" rx="6" fill="#E8590C" fill-opacity="0.48"/>
+      <text x="669" y="366" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">TBD</text>
+      <rect x="750" y="402" width="78" height="108" rx="6" fill="#E8590C" fill-opacity="0.40"/>
+      <text x="789" y="388" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">TBD</text>
+      <line x1="228" y1="270" x2="270" y2="314" stroke="#8A94A3" stroke-width="2" stroke-dasharray="4,4"/>
+      <line x1="348" y1="314" x2="390" y2="336" stroke="#8A94A3" stroke-width="2" stroke-dasharray="4,4"/>
+      <line x1="468" y1="336" x2="510" y2="358" stroke="#8A94A3" stroke-width="2" stroke-dasharray="4,4"/>
+      <line x1="588" y1="358" x2="630" y2="380" stroke="#8A94A3" stroke-width="2" stroke-dasharray="4,4"/>
+      <line x1="708" y1="380" x2="750" y2="402" stroke="#8A94A3" stroke-width="2" stroke-dasharray="4,4"/>
+      <text x="189" y="542" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">Full</text>
+      <text x="309" y="542" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">w/o IR</text>
+      <text x="429" y="542" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">w/o Skill</text>
+      <text x="549" y="542" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">w/o Compile</text>
+      <text x="669" y="542" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">w/o Render</text>
+      <text x="789" y="542" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">w/o Repair</text>
+    </g>
+  </g>
+  <g id="definitions">
+    <rect x="904" y="158" width="320" height="428" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="932" y="194" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="800" fill="#1D1D1F">消融定义</text>
+    <g id="def-ir">
+      <rect x="932" y="224" width="264" height="50" rx="8" fill="#F6F8FA"/>
+      <text x="950" y="245" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">ablate_no_ir</text>
+      <text x="950" y="264" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">取消结构化约束表示。</text>
+    </g>
+    <g id="def-skill">
+      <rect x="932" y="286" width="264" height="50" rx="8" fill="#F6F8FA"/>
+      <text x="950" y="307" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">ablate_no_skill</text>
+      <text x="950" y="326" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">取消 TeXample skill 检索。</text>
+    </g>
+    <g id="def-compile">
+      <rect x="932" y="348" width="264" height="50" rx="8" fill="#F6F8FA"/>
+      <text x="950" y="369" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">ablate_no_compile_feedback</text>
+      <text x="950" y="388" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">取消编译错误反馈。</text>
+    </g>
+    <g id="def-render">
+      <rect x="932" y="410" width="264" height="50" rx="8" fill="#F6F8FA"/>
+      <text x="950" y="431" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">ablate_no_render_verification</text>
+      <text x="950" y="450" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">取消渲染/视觉验证。</text>
+    </g>
+    <g id="def-repair">
+      <rect x="932" y="472" width="264" height="50" rx="8" fill="#F6F8FA"/>
+      <text x="950" y="493" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">ablate_no_local_repair</text>
+      <text x="950" y="512" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">取消按失败约束局部修复。</text>
+    </g>
+    <text x="932" y="556" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#0B7285">待填 run_id：ablation_YYYYMMDD</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Waterfall slot is a design placeholder; no ablation deltas are claimed before API runs</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">11 / 18</text>
+  </g>
+</svg>

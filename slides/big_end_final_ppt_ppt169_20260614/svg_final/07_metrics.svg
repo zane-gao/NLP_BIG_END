@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="pillarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B7285" />
+      <stop offset="100%" stop-color="#1C7ED6" />
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA" />
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">指标：从程序层到修订层</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">CSR 衡量约束满足，RPR 衡量修订中不变量保持；视觉指标只作为可渲染证据的一部分。</text>
+  </g>
+  <g id="pillars">
+    <g id="pillar-program">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M80,168 H262 A8,8 0 0 1 270,176 V520 A8,8 0 0 1 262,528 H80 A8,8 0 0 1 72,520 V176 A8,8 0 0 1 80,168 Z" />
+      <path fill="#E7F5F7" d="M158,196 H184 A42,42 0 0 1 226,238 V238 A42,42 0 0 1 184,280 H158 A42,42 0 0 1 116,238 V238 A42,42 0 0 1 158,196 Z" />
+      
+  <g transform="translate(146.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M5 7l5 5l-5 5" />
+    <path d="M12 19l7 0" />
+  </g>
+      <text x="171" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Program</text>
+      <text x="171" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Compile Pass</text>
+      <text x="171" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Warning Count</text>
+      <path fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1" d="M116,408 H226 A8,8 0 0 1 234,416 V484 A8,8 0 0 1 226,492 H116 A8,8 0 0 1 108,484 V416 A8,8 0 0 1 116,408 Z" />
+      <text x="171" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">01</text>
+      <text x="171" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">程序可执行性</text>
+    </g>
+    <g id="pillar-structure">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M322,168 H504 A8,8 0 0 1 512,176 V520 A8,8 0 0 1 504,528 H322 A8,8 0 0 1 314,520 V176 A8,8 0 0 1 322,168 Z" />
+      <path fill="#E7F5F7" d="M400,196 H426 A42,42 0 0 1 468,238 V238 A42,42 0 0 1 426,280 H400 A42,42 0 0 1 358,238 V238 A42,42 0 0 1 400,196 Z" />
+      
+  <g transform="translate(388.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+    <path d="M12 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v4.5" />
+    <path d="M14 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0" />
+    <path d="M18.5 19.5l2.5 2.5" />
+  </g>
+      <text x="413" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Structure</text>
+      <text x="413" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Object Recall</text>
+      <text x="413" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Relation Accuracy</text>
+      <path fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1" d="M358,408 H468 A8,8 0 0 1 476,416 V484 A8,8 0 0 1 468,492 H358 A8,8 0 0 1 350,484 V416 A8,8 0 0 1 358,408 Z" />
+      <text x="413" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">02</text>
+      <text x="413" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">对象与关系</text>
+    </g>
+    <g id="pillar-geometry">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M564,168 H746 A8,8 0 0 1 754,176 V520 A8,8 0 0 1 746,528 H564 A8,8 0 0 1 556,520 V176 A8,8 0 0 1 564,168 Z" />
+      <path fill="#E7F5F7" d="M642,196 H668 A42,42 0 0 1 710,238 V238 A42,42 0 0 1 668,280 H642 A42,42 0 0 1 600,238 V238 A42,42 0 0 1 642,196 Z" />
+      
+  <g transform="translate(630.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  </g>
+      <text x="655" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Geometry</text>
+      <text x="655" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Spatial Accuracy</text>
+      <text x="655" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Alignment / Overlap</text>
+      <path fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1" d="M600,408 H710 A8,8 0 0 1 718,416 V484 A8,8 0 0 1 710,492 H600 A8,8 0 0 1 592,484 V416 A8,8 0 0 1 600,408 Z" />
+      <text x="655" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">03</text>
+      <text x="655" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">空间与几何</text>
+    </g>
+    <g id="pillar-visual">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M806,168 H988 A8,8 0 0 1 996,176 V520 A8,8 0 0 1 988,528 H806 A8,8 0 0 1 798,520 V176 A8,8 0 0 1 806,168 Z" />
+      <path fill="#E7F5F7" d="M884,196 H910 A42,42 0 0 1 952,238 V238 A42,42 0 0 1 910,280 H884 A42,42 0 0 1 842,238 V238 A42,42 0 0 1 884,196 Z" />
+      
+  <g transform="translate(872.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M3 3v18h18" />
+    <path d="M7 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M17 7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M12 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M10.16 10.62l2.34 2.88" />
+    <path d="M15.088 13.328l2.837 -4.586" />
+  </g>
+      <text x="897" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Visual</text>
+      <text x="897" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">SSIM / edge IoU</text>
+      <text x="897" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Chamfer / fg IoU</text>
+      <path fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1" d="M842,408 H952 A8,8 0 0 1 960,416 V484 A8,8 0 0 1 952,492 H842 A8,8 0 0 1 834,484 V416 A8,8 0 0 1 842,408 Z" />
+      <text x="897" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">04</text>
+      <text x="897" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">渲染证据</text>
+    </g>
+    <g id="pillar-revision">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M1048,168 H1230 A8,8 0 0 1 1238,176 V520 A8,8 0 0 1 1230,528 H1048 A8,8 0 0 1 1040,520 V176 A8,8 0 0 1 1048,168 Z" />
+      <path fill="#E7F5F7" d="M1126,196 H1152 A42,42 0 0 1 1194,238 V238 A42,42 0 0 1 1152,280 H1126 A42,42 0 0 1 1084,238 V238 A42,42 0 0 1 1126,196 Z" />
+      
+  <g transform="translate(1114.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M7 21v-6" />
+    <path d="M20 6l-3 -3l-3 3" />
+    <path d="M10 18l-3 3l-3 -3" />
+    <path d="M7 3v2" />
+    <path d="M7 9v2" />
+    <path d="M17 3v6" />
+    <path d="M17 21v-2" />
+    <path d="M17 15v-2" />
+  </g>
+      <text x="1139" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Revision</text>
+      <text x="1139" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Edit Success</text>
+      <text x="1139" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Regression Rate</text>
+      <path fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1" d="M1084,408 H1194 A8,8 0 0 1 1202,416 V484 A8,8 0 0 1 1194,492 H1084 A8,8 0 0 1 1076,484 V416 A8,8 0 0 1 1084,408 Z" />
+      <text x="1139" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">05</text>
+      <text x="1139" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">修订可靠性</text>
+    </g>
+  </g>
+  <g id="main-metrics">
+    <path fill="#1D1D1F" d="M80,560 H1198 A8,8 0 0 1 1206,568 V624 A8,8 0 0 1 1198,632 H80 A8,8 0 0 1 72,624 V568 A8,8 0 0 1 80,560 Z" />
+    <text x="96" y="591" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">主指标</text>
+    <text x="196" y="591" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#E7F5F7">CSR = satisfied_constraints / total_constraints</text>
+    <text x="196" y="620" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#E7F5F7">RPR = preserved_unchanged_constraints / total_unchanged_constraints</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="694" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">CSR and RPR are the report's main quality criteria; other metrics are supporting evidence</text>
+    <text x="1224" y="694" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">07 / 19</text>
+  </g>
+</svg>

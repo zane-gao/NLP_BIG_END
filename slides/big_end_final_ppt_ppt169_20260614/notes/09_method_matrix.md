@@ -1,0 +1,1 @@
+实验矩阵固定同一个模型、温度和任务集合，只改变模型外策略。Direct、Strong Prompt、Plan/CoT、Compile Feedback、IR+Skill 和 ConstraintWeave 分别加入不同组件。这样的设计可以帮助我们判断提升来自哪里，而不是把所有效果都归因给模型本身。

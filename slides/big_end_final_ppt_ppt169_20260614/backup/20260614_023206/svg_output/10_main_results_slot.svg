@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">主结果：Full Harness 在 CSR/RPR 上最好</text>
+    <text x="56" y="104" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">12 个代表样例，Polo/OpenAI-compatible gpt-4o-mini，逐约束 LLM 审计。</text>
+  </g>
+  <g id="result-table">
+    <rect x="56" y="158" width="1168" height="366" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <rect x="56" y="158" width="1168" height="48" rx="8" fill="#1D1D1F"/>
+    <text x="82" y="188" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Method</text>
+    <text x="294" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Compile</text>
+    <text x="420" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Render</text>
+    <text x="546" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">CSR</text>
+    <text x="672" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">RPR</text>
+    <text x="798" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">SSIM</text>
+    <text x="942" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Repair</text>
+    <text x="1120" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Takeaway</text>
+    <g id="row-direct">
+      <rect x="56" y="206" width="1168" height="52" fill="#FFFFFF"/>
+      <text x="82" y="238" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">direct</text>
+      <text x="294" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.667</text>
+      <text x="420" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.667</text>
+      <text x="546" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.633</text>
+      <text x="672" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.667</text>
+      <text x="798" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.810</text>
+      <text x="942" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.000</text>
+      <text x="1120" y="238" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">基础可用但约束漂移</text>
+    </g>
+    <g id="row-strong">
+      <rect x="56" y="258" width="1168" height="52" fill="#F6F8FA"/>
+      <text x="82" y="290" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">strong_prompt</text>
+      <text x="294" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.583</text>
+      <text x="420" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.583</text>
+      <text x="546" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#C92A2A">0.483</text>
+      <text x="672" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#C92A2A">0.500</text>
+      <text x="798" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.812</text>
+      <text x="942" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.000</text>
+      <text x="1120" y="290" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">prompt-only 不稳定</text>
+    </g>
+    <g id="row-compile">
+      <rect x="56" y="310" width="1168" height="52" fill="#FFFFFF"/>
+      <text x="82" y="342" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">compile_feedback</text>
+      <text x="294" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#2F9E44">0.917</text>
+      <text x="420" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#2F9E44">0.917</text>
+      <text x="546" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.733</text>
+      <text x="672" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.806</text>
+      <text x="798" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.796</text>
+      <text x="942" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.417</text>
+      <text x="1120" y="342" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">最能修编译</text>
+    </g>
+    <g id="row-ir">
+      <rect x="56" y="362" width="1168" height="52" fill="#F6F8FA"/>
+      <text x="82" y="394" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">ir_skill</text>
+      <text x="294" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.833</text>
+      <text x="420" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.833</text>
+      <text x="546" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.700</text>
+      <text x="672" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#0B7285">0.833</text>
+      <text x="798" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.773</text>
+      <text x="942" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.000</text>
+      <text x="1120" y="394" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">RPR 稳定</text>
+    </g>
+    <g id="row-full">
+      <rect x="56" y="414" width="1168" height="58" fill="#E7F5F7"/>
+      <text x="82" y="450" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">full_harness</text>
+      <text x="294" y="450" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">0.833</text>
+      <text x="420" y="450" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">0.833</text>
+      <text x="546" y="450" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">0.783</text>
+      <text x="672" y="450" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">0.833</text>
+      <text x="798" y="450" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">0.819</text>
+      <text x="942" y="450" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">0.583</text>
+      <text x="1120" y="450" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#0B7285">CSR/RPR 最高</text>
+    </g>
+    <line x1="56" y1="472" x2="1224" y2="472" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="82" y="502" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">注：CSR/RPR 由 scripts/audit_constraints.py 审计；编译失败样例按目标约束全违背计。</text>
+  </g>
+  <g id="status-band">
+    <rect x="56" y="548" width="362" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/database" x="82" y="570" width="30" height="30" fill="#0B7285" stroke-width="2"/>
+    <text x="126" y="582" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#1D1D1F">12 case subset</text>
+    <text x="126" y="608" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">覆盖 12 类代表图形模式</text>
+    <rect x="446" y="548" width="362" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/file-search" x="472" y="570" width="30" height="30" fill="#2F9E44" stroke-width="2"/>
+    <text x="516" y="582" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#1D1D1F">60 results</text>
+    <text x="516" y="608" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">46 LLM audits + 14 compile-fail policy</text>
+    <rect x="836" y="548" width="388" height="78" rx="8" fill="#FFF4E8" stroke="#E8590C" stroke-width="1"/>
+    <use data-icon="tabler-outline/alert-triangle" x="862" y="570" width="30" height="30" fill="#E8590C" stroke-width="2"/>
+    <text x="906" y="582" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#1D1D1F">边界</text>
+    <text x="906" y="608" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">全量 36 case 与多模型对照待扩展</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Run id: main_subset12_20260614; table source: runs/main_subset12_20260614/aggregate.csv</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">10 / 18</text>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="pillarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B7285"/>
+      <stop offset="100%" stop-color="#1C7ED6"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">指标：从程序层到修订层</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">CSR 衡量约束满足，RPR 衡量修订中不变量保持；视觉指标只作为可渲染证据的一部分。</text>
+  </g>
+  <g id="pillars">
+    <g id="pillar-program">
+      <rect x="72" y="168" width="198" height="360" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <rect x="116" y="196" width="110" height="84" rx="42" fill="#E7F5F7"/>
+      <use data-icon="tabler-outline/terminal" x="146" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="171" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Program</text>
+      <text x="171" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Compile Pass</text>
+      <text x="171" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Warning Count</text>
+      <rect x="108" y="408" width="126" height="84" rx="8" fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="171" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">01</text>
+      <text x="171" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">程序可执行性</text>
+    </g>
+    <g id="pillar-structure">
+      <rect x="314" y="168" width="198" height="360" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <rect x="358" y="196" width="110" height="84" rx="42" fill="#E7F5F7"/>
+      <use data-icon="tabler-outline/file-search" x="388" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="413" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Structure</text>
+      <text x="413" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Object Recall</text>
+      <text x="413" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Relation Accuracy</text>
+      <rect x="350" y="408" width="126" height="84" rx="8" fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="413" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">02</text>
+      <text x="413" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">对象与关系</text>
+    </g>
+    <g id="pillar-geometry">
+      <rect x="556" y="168" width="198" height="360" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <rect x="600" y="196" width="110" height="84" rx="42" fill="#E7F5F7"/>
+      <use data-icon="tabler-outline/target" x="630" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="655" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Geometry</text>
+      <text x="655" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Spatial Accuracy</text>
+      <text x="655" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Alignment / Overlap</text>
+      <rect x="592" y="408" width="126" height="84" rx="8" fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="655" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">03</text>
+      <text x="655" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">空间与几何</text>
+    </g>
+    <g id="pillar-visual">
+      <rect x="798" y="168" width="198" height="360" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <rect x="842" y="196" width="110" height="84" rx="42" fill="#E7F5F7"/>
+      <use data-icon="tabler-outline/chart-dots" x="872" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="897" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Visual</text>
+      <text x="897" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">SSIM / edge IoU</text>
+      <text x="897" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Chamfer / fg IoU</text>
+      <rect x="834" y="408" width="126" height="84" rx="8" fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="897" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">04</text>
+      <text x="897" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">渲染证据</text>
+    </g>
+    <g id="pillar-revision">
+      <rect x="1040" y="168" width="198" height="360" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <rect x="1084" y="196" width="110" height="84" rx="42" fill="#E7F5F7"/>
+      <use data-icon="tabler-outline/arrows-transfer-up-down" x="1114" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="1139" y="316" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Revision</text>
+      <text x="1139" y="346" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Edit Success</text>
+      <text x="1139" y="370" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">Regression Rate</text>
+      <rect x="1076" y="408" width="126" height="84" rx="8" fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="1139" y="442" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="28" font-weight="700" fill="#0B7285">05</text>
+      <text x="1139" y="468" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">修订可靠性</text>
+    </g>
+  </g>
+  <g id="main-metrics">
+    <rect x="72" y="560" width="1134" height="72" rx="8" fill="#1D1D1F"/>
+    <text x="96" y="591" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">主指标</text>
+    <text x="196" y="591" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#E7F5F7">CSR = satisfied_constraints / total_constraints</text>
+    <text x="196" y="620" font-family="Consolas, Courier New, monospace" font-size="20" font-weight="700" fill="#E7F5F7">RPR = preserved_unchanged_constraints / total_unchanged_constraints</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="694" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">CSR and RPR are the report's main quality criteria; other metrics are supporting evidence</text>
+    <text x="1224" y="694" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">07 / 18</text>
+  </g>
+</svg>

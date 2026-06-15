@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">主结果页：真实 API 结果待填充</text>
+    <text x="56" y="102" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">
+      <tspan x="56" dy="0">工程链路已通过 dry-run 验证；真实 API 主实验完成前，</tspan>
+      <tspan x="56" dy="24">不把 dry-run 的 CSR/RPR 当作效果提升。</tspan>
+    </text>
+  </g>
+  <g id="result-table">
+    <rect x="56" y="158" width="1168" height="366" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <rect x="56" y="158" width="1168" height="48" rx="8" fill="#1D1D1F"/>
+    <text x="82" y="188" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Method</text>
+    <text x="312" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Compile</text>
+    <text x="448" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Render</text>
+    <text x="584" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">SSIM</text>
+    <text x="720" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">edge IoU</text>
+    <text x="856" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">CSR</text>
+    <text x="992" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">RPR</text>
+    <text x="1150" y="188" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Status</text>
+    <g id="result-row-direct">
+      <rect x="56" y="206" width="1168" height="52" fill="#FFFFFF"/>
+      <text x="82" y="238" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">direct</text>
+      <text x="312" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="448" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="584" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="720" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="856" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="992" y="238" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="1150" y="238" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#C92A2A">待跑</text>
+    </g>
+    <g id="result-row-prompt">
+      <rect x="56" y="258" width="1168" height="52" fill="#F6F8FA"/>
+      <text x="82" y="290" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">strong_prompt</text>
+      <text x="312" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="448" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="584" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="720" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="856" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="992" y="290" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="1150" y="290" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#C92A2A">待跑</text>
+    </g>
+    <g id="result-row-cot">
+      <rect x="56" y="310" width="1168" height="52" fill="#FFFFFF"/>
+      <text x="82" y="342" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">plan_cot</text>
+      <text x="312" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="448" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="584" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="720" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="856" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="992" y="342" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="1150" y="342" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#C92A2A">待跑</text>
+    </g>
+    <g id="result-row-compile">
+      <rect x="56" y="362" width="1168" height="52" fill="#F6F8FA"/>
+      <text x="82" y="394" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">compile_feedback</text>
+      <text x="312" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="448" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="584" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="720" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="856" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="992" y="394" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="1150" y="394" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#C92A2A">待跑</text>
+    </g>
+    <g id="result-row-ir">
+      <rect x="56" y="414" width="1168" height="52" fill="#FFFFFF"/>
+      <text x="82" y="446" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1D1D1F">ir_skill</text>
+      <text x="312" y="446" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="448" y="446" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="584" y="446" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="720" y="446" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="856" y="446" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="992" y="446" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="1150" y="446" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#C92A2A">待跑</text>
+    </g>
+    <g id="result-row-full">
+      <rect x="56" y="466" width="1168" height="58" fill="#E7F5F7"/>
+      <text x="82" y="502" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">full_harness</text>
+      <text x="312" y="502" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="448" y="502" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="584" y="502" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="720" y="502" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="856" y="502" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="992" y="502" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#8A94A3">TBD</text>
+      <text x="1150" y="502" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#C92A2A">待跑</text>
+    </g>
+  </g>
+  <g id="status-band">
+    <rect x="56" y="548" width="362" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/shield-check" x="82" y="570" width="30" height="30" fill="#2F9E44" stroke-width="2"/>
+    <text x="126" y="582" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#1D1D1F">已验证</text>
+    <text x="126" y="608" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">dry-run runner、aggregate、artifact schema</text>
+    <rect x="446" y="548" width="362" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/api" x="472" y="570" width="30" height="30" fill="#E8590C" stroke-width="2"/>
+    <text x="516" y="582" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#1D1D1F">待执行</text>
+    <text x="516" y="608" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">api_smoke → main → aggregate</text>
+    <rect x="836" y="548" width="388" height="78" rx="8" fill="#FFF4E8" stroke="#E8590C" stroke-width="1"/>
+    <use data-icon="tabler-outline/alert-triangle" x="862" y="570" width="30" height="30" fill="#E8590C" stroke-width="2"/>
+    <text x="906" y="582" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#1D1D1F">边界</text>
+      <text x="906" y="600" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="906" dy="0">CSR/RPR 需真实约束审计，</tspan>
+        <tspan x="906" dy="20">不能由 dry-run 代替。</tspan>
+      </text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Runbook: docs/api_experiment_runbook.md; table values intentionally left TBD until real API runs finish</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">10 / 18</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">失败案例：能渲染不等于满足图形约束</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">主体看 target 与 redraw：错误主要发生在节点层级、流程方向、比例和局部布局。</text>
+  </g>
+  <g id="image-comparison">
+    <rect x="56" y="152" width="550" height="430" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <rect x="56" y="152" width="550" height="46" rx="8" fill="#E7F5F7"/>
+    <text x="84" y="182" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="800" fill="#0B7285">目标图：T04 CONSORT flowchart</text>
+    <image href="../images/target_T04_consort_flowchart.png" x="222" y="222" width="218" height="318" preserveAspectRatio="xMidYMid meet"/>
+    <text x="331" y="562" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">应保持节点层级、分支顺序和箭头方向</text>
+    <rect x="674" y="152" width="550" height="430" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <rect x="674" y="152" width="550" height="46" rx="8" fill="#FFF4E8"/>
+    <text x="702" y="182" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="800" fill="#E8590C">模型重绘：compile pass, constraint fail</text>
+    <image href="../images/redraw_T04_consort_flowchart.png" x="756" y="224" width="386" height="296" preserveAspectRatio="xMidYMid meet"/>
+    <text x="949" y="562" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">能生成图，但语义拓扑与目标结构不一致</text>
+  </g>
+  <g id="supplement">
+    <rect x="56" y="606" width="1168" height="48" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="84" y="636" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#1D1D1F">补充：编译反馈能修库缺失、括号和未定义命令；constraint verifier 才能检查对象、关系、标签与修订不变量。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Failure case: target/redraw evidence from benchmark, no fabricated result images</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">18 / 19</text>
+  </g>
+</svg>

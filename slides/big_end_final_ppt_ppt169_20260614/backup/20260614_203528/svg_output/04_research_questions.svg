@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="railGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C7ED6"/>
+      <stop offset="100%" stop-color="#0B7285"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="150" width="1280" height="504" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <rect x="56" y="48" width="5" height="70" rx="2.5" fill="#0B7285"/>
+    <text x="78" y="78" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">三个问题组织结题工作</text>
+    <text x="78" y="110" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">不是单点 prompt trick，而是“错误定义 → 评价体系 → harness 缓解 → 根因解释”的闭环。</text>
+    <rect x="1002" y="48" width="222" height="70" rx="8" fill="#E7F5F7" stroke="#0B7285" stroke-width="1"/>
+    <text x="1113" y="77" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="800" fill="#0B7285">3 RQs</text>
+    <text x="1113" y="102" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#5C6773">definition · mitigation · cause</text>
+  </g>
+  <g id="roadmap">
+    <line x1="124" y1="218" x2="124" y2="604" stroke="url(#railGrad)" stroke-width="4" stroke-linecap="round"/>
+    <g id="rq1">
+      <circle cx="124" cy="232" r="28" fill="#FFFFFF" stroke="#1C7ED6" stroke-width="3"/>
+      <text x="124" y="240" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#1C7ED6">RQ1</text>
+      <rect x="184" y="194" width="930" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="214" y="225" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">错误如何系统分类和度量？</text>
+      <text x="214" y="254" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">输出 taxonomy、CSR/RPR、程序/结构/几何/视觉/修订五层指标。</text>
+      <rect x="1134" y="214" width="72" height="34" rx="17" fill="#E7F5F7"/>
+      <text x="1170" y="236" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">metric</text>
+    </g>
+    <g id="rq2">
+      <circle cx="124" cy="356" r="28" fill="#FFFFFF" stroke="#0B7285" stroke-width="3"/>
+      <text x="124" y="364" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#0B7285">RQ2</text>
+      <rect x="184" y="318" width="930" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="214" y="349" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">哪些 harness 组件真正提升可执行图形生成？</text>
+      <text x="214" y="378" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">对比 Direct、Prompt、CoT、Compile Feedback、IR+Skill、ConstraintWeave。</text>
+      <rect x="1134" y="338" width="72" height="34" rx="17" fill="#E7F5F7"/>
+      <text x="1170" y="360" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">harness</text>
+    </g>
+    <g id="rq3">
+      <circle cx="124" cy="480" r="28" fill="#FFFFFF" stroke="#E8590C" stroke-width="3"/>
+      <text x="124" y="488" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#E8590C">RQ3</text>
+      <rect x="184" y="442" width="930" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="214" y="473" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">失败是基模能力缺陷，还是约束投影机制的问题？</text>
+      <text x="214" y="502" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">用探针区分 compile-pass、prompt-only、compile-only feedback 的边界。</text>
+      <rect x="1134" y="462" width="72" height="34" rx="17" fill="#FFF4E8"/>
+      <text x="1170" y="484" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#E8590C">probe</text>
+    </g>
+    <g id="closure">
+      <circle cx="124" cy="604" r="28" fill="#0B7285"/>
+      <use data-icon="tabler-outline/shield-check" x="106" y="586" width="36" height="36" fill="#FFFFFF" stroke-width="2"/>
+      <rect x="184" y="566" width="930" height="78" rx="8" fill="#FFFFFF" stroke="#0B7285" stroke-width="1.5"/>
+      <text x="214" y="597" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#0B7285">闭环产物：可复现 benchmark + 可运行 harness + 可解释根因</text>
+      <text x="214" y="626" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#5C6773">每个结论都落到数据、指标、实验结果和诊断证据。</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Research questions synthesized from dataset, metrics and mechanism analysis</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">04 / 18</text>
+  </g>
+</svg>

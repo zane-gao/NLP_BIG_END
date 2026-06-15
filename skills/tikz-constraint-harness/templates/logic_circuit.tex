@@ -1,0 +1,15 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{circuits.logic.US,positioning}
+\begin{document}
+\begin{tikzpicture}[circuit logic US, every circuit symbol/.style={draw, logic gate inputs=nn}]
+\node[and gate US] (and1) {};
+\node[or gate US, right=18mm of and1] (or1) {};
+\node[not gate US, below=8mm of and1] (not1) {};
+\draw (and1.input 1) -- ++(-8mm,0) node[left] {$a$};
+\draw (and1.input 2) -- ++(-8mm,0) node[left] {$b$};
+\draw (not1.input) -- ++(-8mm,0) node[left] {$c$};
+\draw (and1.output) -- (or1.input 1);
+\draw (not1.output) -| (or1.input 2);
+\draw (or1.output) -- ++(10mm,0) node[right] {$y$};
+\end{tikzpicture}
+\end{document}

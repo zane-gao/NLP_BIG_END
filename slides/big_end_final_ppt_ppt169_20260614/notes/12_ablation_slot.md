@@ -1,0 +1,1 @@
+这一页是消融结果。我们在同一组 12 个代表样例上分别去掉 Constraint IR、Skill Retrieval、Compile Feedback、Render Verification 和 Local Repair。最明显的下降来自三块：去掉 Skill 后 CSR 从 0.783 降到 0.617；去掉 Compile Feedback 后降到 0.467；去掉 Local Repair 后 RPR 从 0.833 降到 0.583。这说明 harness 的提升不是单个 prompt 带来的，而是检索结构先验、编译证据和局部修复共同作用的结果。去掉 IR 后 CSR 持平但 RPR 下降，说明 IR 可能更影响修订保持，这需要在更多 revision 任务上继续验证。

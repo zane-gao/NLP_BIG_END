@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="apiArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#1C7ED6"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">Backup：API/runtime 配置</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">API key 只通过运行时环境变量传入，实验脚本记录 provider/model/run_id，不把 secret 写入文件。</text>
+  </g>
+  <g id="client-server">
+    <rect x="84" y="190" width="360" height="280" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1.5"/>
+    <rect x="836" y="190" width="360" height="280" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1.5"/>
+    <text x="264" y="228" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="800" fill="#1D1D1F">Client</text>
+    <text x="1016" y="228" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="800" fill="#1D1D1F">Server / API</text>
+    <use data-icon="tabler-outline/terminal" x="110" y="262" width="44" height="44" fill="#1C7ED6" stroke-width="2"/>
+    <text x="174" y="280" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D1D1F">scripts/run_benchmark.py</text>
+    <text x="110" y="322" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">读取 task set、调用模型、</text>
+    <text x="110" y="346" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">收集 compile/render artifacts。</text>
+    <rect x="110" y="374" width="284" height="54" rx="8" fill="#E7F5F7"/>
+    <text x="252" y="397" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">export OPENAI_API_KEY=...</text>
+    <text x="252" y="418" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">export DEEPSEEK_API_KEY=...</text>
+    <use data-icon="tabler-outline/api" x="862" y="262" width="44" height="44" fill="#0B7285" stroke-width="2"/>
+    <text x="926" y="280" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D1D1F">Provider endpoint</text>
+    <text x="862" y="322" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">官方或中转 API，只在</text>
+    <text x="862" y="346" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">运行时读取环境变量。</text>
+    <rect x="862" y="374" width="284" height="54" rx="8" fill="#E7F5F7"/>
+    <text x="1004" y="397" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">provider/model/run_id</text>
+    <text x="1004" y="418" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="700" fill="#0B7285">written to artifacts only</text>
+    <line x1="444" y1="330" x2="836" y2="330" stroke="#1C7ED6" stroke-width="3" marker-end="url(#apiArrow)"/>
+    <line x1="836" y1="362" x2="444" y2="362" stroke="#0B7285" stroke-width="3" stroke-dasharray="8,4" marker-end="url(#apiArrow)"/>
+    <text x="640" y="312" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#1C7ED6">request</text>
+    <text x="640" y="386" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#0B7285">response</text>
+  </g>
+  <g id="runtime-band">
+    <rect x="84" y="506" width="1112" height="70" rx="8" fill="#1D1D1F"/>
+    <use data-icon="tabler-outline/shield-check" x="112" y="525" width="30" height="30" fill="#2F9E44" stroke-width="2"/>
+    <text x="154" y="537" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">运行时约束</text>
+    <text x="154" y="563" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#D9E2EC">secret 不落盘；日志只保留模型名、协议、任务 id、输出路径和统计结果。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Runbook references: docs/api_experiment_runbook.md and scripts/aggregate_runs.py</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">16 / 18</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[person/.style={draw,rounded corners,fill=blue!7,minimum width=1.05cm,minimum height=.48cm,font=\scriptsize},edge/.style={line width=.55pt}]
+  \node[person] (gp1) at (-1.2,3) {John};
+  \node[person] (gp2) at (1.2,3) {Mary};
+  \node[person] (p1) at (-2.4,1.6) {Anne};
+  \node[person] (p2) at (0,1.6) {Paul};
+  \node[person] (p3) at (2.4,1.6) {Lucy};
+  \node[person] (s1) at (-3.0,.2) {Tom};
+  \node[person] (s2) at (-1.8,.2) {Eva};
+  \node[person] (s3) at (-.4,.2) {Max};
+  \node[person] (s4) at (1.0,.2) {Nina};
+  \node[person] (s5) at (2.6,.2) {Leo};
+  \draw[edge] (gp1) -- (gp2);
+  \draw[edge] (0,3) -- (0,2.35) -- (-2.4,2.35) -- (p1);
+  \draw[edge] (0,2.35) -- (p2); \draw[edge] (0,2.35) -- (2.4,2.35) -- (p3);
+  \draw[edge] (p1) -- (-2.4,.95) -- (-3,.95) -- (s1); \draw[edge] (-2.4,.95) -- (-1.8,.95) -- (s2);
+  \draw[edge] (p2) -- (0,.95) -- (-.4,.95) -- (s3); \draw[edge] (0,.95) -- (1,.95) -- (s4);
+  \draw[edge] (p3) -- (2.4,.95) -- (s5);
+\end{tikzpicture}
+
+\end{document}

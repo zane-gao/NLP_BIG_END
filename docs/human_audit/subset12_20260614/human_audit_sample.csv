@@ -1,0 +1,2818 @@
+sample_id,run_id,method,case_id,task_type,case_title,constraint_kind,constraint_id,layer,constraint_description,llm_satisfied,llm_rationale,audit_status,compile_pass,render_pass,candidate_tex_excerpt,human_satisfied,human_notes
+main_subset12_20260614::compile_feedback::T10::T10-C1,main_subset12_20260614,compile_feedback,T10,image_to_tikz,Quantum circuit,unchanged,T10-C1,object,保留目标图中的主要对象集合：量子线路中的量子线、门、控制点和测量符号。,True,主要对象集合得到了保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{quantikz}
+
+\begin{document}
+\begin{tikzpicture}
+    % Quantum circuit
+    \node (q0) at (0,0) {};
+    \node (q1) at (0,-1) {};
+    \node (q2) at (0,-2) {};
+    
+    % Quantum gates
+    \draw (q0) -- ++(1,0) node[above] {$|0\rangle$} -- ++(0,-0.5) node[above] (c1) {};
+    \draw (c1) -- ++(0,-0.5) node[above] (c2) {};
+    \draw (c2) -- ++(0,-0.5) node[above] (c3) {};
+    \draw (c3) -- ++(0,-0.5) node[above] (c4) {};
+    
+    % H gate
+    \draw (1,0) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (h) {H};
+    \draw (h) -- (c1);
+    
+    % CNOT gate
+    \draw (1,-1) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (cnot) {CNOT};
+    \draw (cnot) -- (c2);
+    
+    % Measurement
+    \draw (1,-2) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (m) {M};
+    \draw (m) -- (c3);
+    
+    % Connecting lines
+    \draw[->] (c1) -- (c2);
+    \draw[->] (c2) -- (c3);
+    \draw[->] (c3) -- (c4);
+    
+    % Labels
+    \node at (1.5, 0) {$|+\rangle$};
+    \node at (1.5, -1) {$|1\rangle$};
+    \node at (1.5, -2) {$|0\rangle$};
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T25::T25-C2,main_subset12_20260614,compile_feedback,T25,image_to_tikz,Kalman Filter System Model,unchanged,T25-C2,relation,保留主要连接、层级或拓扑关系：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。,True,主要连接和层级关系已正确实现,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+
+\begin{document}
+
+\begin{tikzpicture}[
+    node distance=1.5cm,
+    block/.style={rectangle, draw, fill=blue!20, minimum width=2cm, minimum height=1cm},
+    sum/.style={circle, draw, fill=red!20, minimum size=1cm},
+    input/.style={coordinate},
+    output/.style={coordinate},
+    arrow/.style={-Stealth, thick}
+]
+
+% Nodes
+\node[input] (u) {};
+\node[block] (x) [right=of u] {状态估计};
+\node[block] (z) [below=of x] {观测};
+\node[block] (k) [right=of z] {卡尔曼增益};
+\node[block] (y) [below=of k] {反馈};
+\node[sum] (s1) [right=of y] {};
+\node[block] (n) [below=of s1] {噪声};
+
+% Connections
+\draw[arrow] (u) -- node[above] {$u$} (x);
+\draw[arrow] (x) -- node[above] {$\hat{x}$} (k);
+\draw[arrow] (z) -- node[left] {$z$} (k);
+\draw[arrow] (k) -- node[above] {$K$} (s1);
+\draw[arrow] (y) -- node[above] {$y$} (s1);
+\draw[arrow] (s1) -- node[right] {$\hat{x}_{new}$} (n);
+\draw[arrow] (n) -- node[below] {$n$} (z);
+
+% Feedback connection
+\draw[arrow] (x) -- node[above] {$\hat{x}_{prev}$} (y);
+
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T15::T15-C3,main_subset12_20260614,compile_feedback,T15,image_to_tikz,Sankey diagram,unchanged,T15-C3,geometry,保留关键相对位置、对齐关系和布局方向：不同宽度的流量带、分流和汇合关系。,True,关键相对位置和布局方向保持不变。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning}
+
+\begin{document}
+\begin{tikzpicture}[scale=1, every node/.style={font=\small}]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [thick, blue!50]
+    \tikzstyle{flow2} = [thick, red!50]
+    \tikzstyle{flow3} = [thick, green!50]
+    \tikzstyle{flow4} = [thick, orange!50]
+
+    % Draw the flows
+    % Input flows
+    \draw[flow1] (0,0) -- (2,0) node[midway, above] {10};
+    \draw[flow2] (0,-1) -- (2,-1) node[midway, above] {20};
+    
+    % Split flows
+    \draw[flow3] (2,0) -- (4,0) node[midway, above] {5};
+    \draw[flow3] (2,-1) -- (4,-1) node[midway, above] {15};
+    
+    % Merge flows
+    \draw[flow4] (4,0) -- (6,0) node[midway, above] {10};
+    \draw[flow4] (4,-1) -- (6,-1) node[midway, above] {10};
+
+    % Output flows
+    \draw[flow1] (6,0) -- (8,0) node[midway, above] {10};
+    \draw[flow2] (6,-1) -- (8,-1) node[midway, above] {20};
+
+    % Labels
+    \node at (0,0.2) {Input A};
+    \node at (0,-0.8) {Input B};
+    \node at (8,0.2) {Output A};
+    \node at (8,-0.8) {Output B};
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T10::T10-C4,main_subset12_20260614,compile_feedback,T10,image_to_tikz,Quantum circuit,target,T10-C4,style,保留主要颜色、线型、箭头或填充风格：量子线路中的量子线、门、控制点和测量符号。,False,未能保留主要颜色、线型和填充风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{quantikz}
+
+\begin{document}
+\begin{tikzpicture}
+    % Quantum circuit
+    \node (q0) at (0,0) {};
+    \node (q1) at (0,-1) {};
+    \node (q2) at (0,-2) {};
+    
+    % Quantum gates
+    \draw (q0) -- ++(1,0) node[above] {$|0\rangle$} -- ++(0,-0.5) node[above] (c1) {};
+    \draw (c1) -- ++(0,-0.5) node[above] (c2) {};
+    \draw (c2) -- ++(0,-0.5) node[above] (c3) {};
+    \draw (c3) -- ++(0,-0.5) node[above] (c4) {};
+    
+    % H gate
+    \draw (1,0) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (h) {H};
+    \draw (h) -- (c1);
+    
+    % CNOT gate
+    \draw (1,-1) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (cnot) {CNOT};
+    \draw (cnot) -- (c2);
+    
+    % Measurement
+    \draw (1,-2) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (m) {M};
+    \draw (m) -- (c3);
+    
+    % Connecting lines
+    \draw[->] (c1) -- (c2);
+    \draw[->] (c2) -- (c3);
+    \draw[->] (c3) -- (c4);
+    
+    % Labels
+    \node at (1.5, 0) {$|+\rangle$};
+    \node at (1.5, -1) {$|1\rangle$};
+    \node at (1.5, -2) {$|0\rangle$};
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T10::T10-C5,main_subset12_20260614,compile_feedback,T10,image_to_tikz,Quantum circuit,target,T10-C5,text,保留关键标签、公式或编号文本：量子线路中的量子线、门、控制点和测量符号。,True,关键标签得到了保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{quantikz}
+
+\begin{document}
+\begin{tikzpicture}
+    % Quantum circuit
+    \node (q0) at (0,0) {};
+    \node (q1) at (0,-1) {};
+    \node (q2) at (0,-2) {};
+    
+    % Quantum gates
+    \draw (q0) -- ++(1,0) node[above] {$|0\rangle$} -- ++(0,-0.5) node[above] (c1) {};
+    \draw (c1) -- ++(0,-0.5) node[above] (c2) {};
+    \draw (c2) -- ++(0,-0.5) node[above] (c3) {};
+    \draw (c3) -- ++(0,-0.5) node[above] (c4) {};
+    
+    % H gate
+    \draw (1,0) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (h) {H};
+    \draw (h) -- (c1);
+    
+    % CNOT gate
+    \draw (1,-1) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (cnot) {CNOT};
+    \draw (cnot) -- (c2);
+    
+    % Measurement
+    \draw (1,-2) node[draw, rectangle, minimum width=1cm, minimum height=0.5cm] (m) {M};
+    \draw (m) -- (c3);
+    
+    % Connecting lines
+    \draw[->] (c1) -- (c2);
+    \draw[->] (c2) -- (c3);
+    \draw[->] (c3) -- (c4);
+    
+    % Labels
+    \node at (1.5, 0) {$|+\rangle$};
+    \node at (1.5, -1) {$|1\rangle$};
+    \node at (1.5, -2) {$|0\rangle$};
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T32::T32-C4,main_subset12_20260614,compile_feedback,T32,image_to_tikz,Periodic Table of Chemical Elements,target,T32-C4,style,保留主要颜色、线型、箭头或填充风格：周期表网格、元素符号、颜色分区和密集文本标签。,True,主要颜色和样式得以保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, positioning}
+
+\begin{document}
+\begin{tikzpicture}[scale=0.8]
+
+% Define colors for different element categories
+\definecolor{alkali}{RGB}{255, 204, 204}
+\definecolor{alkaline}{RGB}{204, 255, 204}
+\definecolor{transition}{RGB}{204, 204, 255}
+\definecolor{posttransition}{RGB}{255, 255, 204}
+\definecolor{metalloid}{RGB}{204, 255, 255}
+\definecolor{nonmetal}{RGB}{255, 204, 255}
+\definecolor{noble}{RGB}{204, 204, 204}
+
+% Draw the periodic table grid
+\foreach \x in {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+    \foreach \y in {0, 1, 2, 3, 4, 5, 6, 7}
+        \node[draw, thick, minimum width=1.5cm, minimum height=1.5cm, anchor=center] at (\x, -\y) {};
+
+% Fill in the elements
+\node[draw, fill=alkali] at (0, -0) {H \\ 1};
+\node[draw, fill=alkaline] at (0, -1) {Li \\ 3};
+\node[draw, fill=alkaline] at (0, -2) {Na \\ 11};
+\node[draw, fill=alkaline] at (0, -3) {K \\ 19};
+\node[draw, fill=alkaline] at (0, -4) {Rb \\ 37};
+\node[draw, fill=alkaline] at (0, -5) {Cs \\ 55};
+\node[draw, fill=alkaline] at (0, -6) {Fr \\ 87};
+
+\node[draw, fill=alkaline] at (1, -0) {He \\ 2};
+\node[draw, fill=alkali] at (1, -1) {Be \\ 4};
+\node[draw, fill=alkaline] at (1, -2) {Mg \\ 12};
+\node[draw, fill=alkaline] at (1, -3) {Ca \\ 20};
+\node[draw, fill=alkaline] at (1, -4) {Sr \\ 38};
+\node[draw, fill=alkaline] at (1, -5) {Ba \\ 56};
+\node[draw, fill=alkaline] at (1, -6) {Ra \\ 88};
+
+\node[draw, fill=transition] at (2, -1) {Sc \\ 21};
+\node[draw, fill=transition] at (2, -2) {Ti \\ 22};
+\node[draw, fill=transition] at (2, -3) {V \\ 23};
+\node[draw, fill=transition] at (2, -4) {Cr \\ 24};
+\node[draw, fill=transition] at (2, -5) {Mn \\ 25};
+\node[draw, fill=transition] at (2, -6) {Fe \\ 26};
+\node[draw, fill=transition] at (2, -7) {Co \\ 27};
+
+\node[draw, fill=noble] at (18, -0) {Rn \\ 86};
+
+% Add more elements as needed...
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T32::T32-C1,main_subset12_20260614,compile_feedback,T32,image_to_tikz,Periodic Table of Chemical Elements,unchanged,T32-C1,object,保留目标图中的主要对象集合：周期表网格、元素符号、颜色分区和密集文本标签。,False,缺少完整的周期表网格和所有元素符号，未能保留所有颜色分区和密集文本标签。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, positioning}
+
+\begin{document}
+\begin{tikzpicture}[scale=0.8]
+
+% Define colors for different element categories
+\definecolor{alkali}{RGB}{255, 204, 204}
+\definecolor{alkaline}{RGB}{204, 255, 204}
+\definecolor{transition}{RGB}{204, 204, 255}
+\definecolor{posttransition}{RGB}{255, 255, 204}
+\definecolor{metalloid}{RGB}{204, 255, 255}
+\definecolor{nonmetal}{RGB}{255, 204, 255}
+\definecolor{noble}{RGB}{204, 204, 204}
+
+% Draw the periodic table grid
+\foreach \x in {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+    \foreach \y in {0, 1, 2, 3, 4, 5, 6, 7}
+        \node[draw, thick, minimum width=1.5cm, minimum height=1.5cm, anchor=center] at (\x, -\y) {};
+
+% Fill in the elements
+\node[draw, fill=alkali] at (0, -0) {H \\ 1};
+\node[draw, fill=alkaline] at (0, -1) {Li \\ 3};
+\node[draw, fill=alkaline] at (0, -2) {Na \\ 11};
+\node[draw, fill=alkaline] at (0, -3) {K \\ 19};
+\node[draw, fill=alkaline] at (0, -4) {Rb \\ 37};
+\node[draw, fill=alkaline] at (0, -5) {Cs \\ 55};
+\node[draw, fill=alkaline] at (0, -6) {Fr \\ 87};
+
+\node[draw, fill=alkaline] at (1, -0) {He \\ 2};
+\node[draw, fill=alkali] at (1, -1) {Be \\ 4};
+\node[draw, fill=alkaline] at (1, -2) {Mg \\ 12};
+\node[draw, fill=alkaline] at (1, -3) {Ca \\ 20};
+\node[draw, fill=alkaline] at (1, -4) {Sr \\ 38};
+\node[draw, fill=alkaline] at (1, -5) {Ba \\ 56};
+\node[draw, fill=alkaline] at (1, -6) {Ra \\ 88};
+
+\node[draw, fill=transition] at (2, -1) {Sc \\ 21};
+\node[draw, fill=transition] at (2, -2) {Ti \\ 22};
+\node[draw, fill=transition] at (2, -3) {V \\ 23};
+\node[draw, fill=transition] at (2, -4) {Cr \\ 24};
+\node[draw, fill=transition] at (2, -5) {Mn \\ 25};
+\node[draw, fill=transition] at (2, -6) {Fe \\ 26};
+\node[draw, fill=transition] at (2, -7) {Co \\ 27};
+
+\node[draw, fill=noble] at (18, -0) {Rn \\ 86};
+
+% Add more elements as needed...
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T32::T32-C2,main_subset12_20260614,compile_feedback,T32,image_to_tikz,Periodic Table of Chemical Elements,unchanged,T32-C2,relation,保留主要连接、层级或拓扑关系：周期表网格、元素符号、颜色分区和密集文本标签。,False,未能保留完整的连接和层级关系，部分元素缺失。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, positioning}
+
+\begin{document}
+\begin{tikzpicture}[scale=0.8]
+
+% Define colors for different element categories
+\definecolor{alkali}{RGB}{255, 204, 204}
+\definecolor{alkaline}{RGB}{204, 255, 204}
+\definecolor{transition}{RGB}{204, 204, 255}
+\definecolor{posttransition}{RGB}{255, 255, 204}
+\definecolor{metalloid}{RGB}{204, 255, 255}
+\definecolor{nonmetal}{RGB}{255, 204, 255}
+\definecolor{noble}{RGB}{204, 204, 204}
+
+% Draw the periodic table grid
+\foreach \x in {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+    \foreach \y in {0, 1, 2, 3, 4, 5, 6, 7}
+        \node[draw, thick, minimum width=1.5cm, minimum height=1.5cm, anchor=center] at (\x, -\y) {};
+
+% Fill in the elements
+\node[draw, fill=alkali] at (0, -0) {H \\ 1};
+\node[draw, fill=alkaline] at (0, -1) {Li \\ 3};
+\node[draw, fill=alkaline] at (0, -2) {Na \\ 11};
+\node[draw, fill=alkaline] at (0, -3) {K \\ 19};
+\node[draw, fill=alkaline] at (0, -4) {Rb \\ 37};
+\node[draw, fill=alkaline] at (0, -5) {Cs \\ 55};
+\node[draw, fill=alkaline] at (0, -6) {Fr \\ 87};
+
+\node[draw, fill=alkaline] at (1, -0) {He \\ 2};
+\node[draw, fill=alkali] at (1, -1) {Be \\ 4};
+\node[draw, fill=alkaline] at (1, -2) {Mg \\ 12};
+\node[draw, fill=alkaline] at (1, -3) {Ca \\ 20};
+\node[draw, fill=alkaline] at (1, -4) {Sr \\ 38};
+\node[draw, fill=alkaline] at (1, -5) {Ba \\ 56};
+\node[draw, fill=alkaline] at (1, -6) {Ra \\ 88};
+
+\node[draw, fill=transition] at (2, -1) {Sc \\ 21};
+\node[draw, fill=transition] at (2, -2) {Ti \\ 22};
+\node[draw, fill=transition] at (2, -3) {V \\ 23};
+\node[draw, fill=transition] at (2, -4) {Cr \\ 24};
+\node[draw, fill=transition] at (2, -5) {Mn \\ 25};
+\node[draw, fill=transition] at (2, -6) {Fe \\ 26};
+\node[draw, fill=transition] at (2, -7) {Co \\ 27};
+
+\node[draw, fill=noble] at (18, -0) {Rn \\ 86};
+
+% Add more elements as needed...
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T32::T32-C3,main_subset12_20260614,compile_feedback,T32,image_to_tikz,Periodic Table of Chemical Elements,unchanged,T32-C3,geometry,保留关键相对位置、对齐关系和布局方向：周期表网格、元素符号、颜色分区和密集文本标签。,False,未能保持关键相对位置和布局方向。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, positioning}
+
+\begin{document}
+\begin{tikzpicture}[scale=0.8]
+
+% Define colors for different element categories
+\definecolor{alkali}{RGB}{255, 204, 204}
+\definecolor{alkaline}{RGB}{204, 255, 204}
+\definecolor{transition}{RGB}{204, 204, 255}
+\definecolor{posttransition}{RGB}{255, 255, 204}
+\definecolor{metalloid}{RGB}{204, 255, 255}
+\definecolor{nonmetal}{RGB}{255, 204, 255}
+\definecolor{noble}{RGB}{204, 204, 204}
+
+% Draw the periodic table grid
+\foreach \x in {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+    \foreach \y in {0, 1, 2, 3, 4, 5, 6, 7}
+        \node[draw, thick, minimum width=1.5cm, minimum height=1.5cm, anchor=center] at (\x, -\y) {};
+
+% Fill in the elements
+\node[draw, fill=alkali] at (0, -0) {H \\ 1};
+\node[draw, fill=alkaline] at (0, -1) {Li \\ 3};
+\node[draw, fill=alkaline] at (0, -2) {Na \\ 11};
+\node[draw, fill=alkaline] at (0, -3) {K \\ 19};
+\node[draw, fill=alkaline] at (0, -4) {Rb \\ 37};
+\node[draw, fill=alkaline] at (0, -5) {Cs \\ 55};
+\node[draw, fill=alkaline] at (0, -6) {Fr \\ 87};
+
+\node[draw, fill=alkaline] at (1, -0) {He \\ 2};
+\node[draw, fill=alkali] at (1, -1) {Be \\ 4};
+\node[draw, fill=alkaline] at (1, -2) {Mg \\ 12};
+\node[draw, fill=alkaline] at (1, -3) {Ca \\ 20};
+\node[draw, fill=alkaline] at (1, -4) {Sr \\ 38};
+\node[draw, fill=alkaline] at (1, -5) {Ba \\ 56};
+\node[draw, fill=alkaline] at (1, -6) {Ra \\ 88};
+
+\node[draw, fill=transition] at (2, -1) {Sc \\ 21};
+\node[draw, fill=transition] at (2, -2) {Ti \\ 22};
+\node[draw, fill=transition] at (2, -3) {V \\ 23};
+\node[draw, fill=transition] at (2, -4) {Cr \\ 24};
+\node[draw, fill=transition] at (2, -5) {Mn \\ 25};
+\node[draw, fill=transition] at (2, -6) {Fe \\ 26};
+\node[draw, fill=transition] at (2, -7) {Co \\ 27};
+
+\node[draw, fill=noble] at (18, -0) {Rn \\ 86};
+
+% Add more elements as needed...
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T32::T32-C5,main_subset12_20260614,compile_feedback,T32,image_to_tikz,Periodic Table of Chemical Elements,target,T32-C5,text,保留关键标签、公式或编号文本：周期表网格、元素符号、颜色分区和密集文本标签。,False,未能保留所有元素的标签和编号。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, positioning}
+
+\begin{document}
+\begin{tikzpicture}[scale=0.8]
+
+% Define colors for different element categories
+\definecolor{alkali}{RGB}{255, 204, 204}
+\definecolor{alkaline}{RGB}{204, 255, 204}
+\definecolor{transition}{RGB}{204, 204, 255}
+\definecolor{posttransition}{RGB}{255, 255, 204}
+\definecolor{metalloid}{RGB}{204, 255, 255}
+\definecolor{nonmetal}{RGB}{255, 204, 255}
+\definecolor{noble}{RGB}{204, 204, 204}
+
+% Draw the periodic table grid
+\foreach \x in {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+    \foreach \y in {0, 1, 2, 3, 4, 5, 6, 7}
+        \node[draw, thick, minimum width=1.5cm, minimum height=1.5cm, anchor=center] at (\x, -\y) {};
+
+% Fill in the elements
+\node[draw, fill=alkali] at (0, -0) {H \\ 1};
+\node[draw, fill=alkaline] at (0, -1) {Li \\ 3};
+\node[draw, fill=alkaline] at (0, -2) {Na \\ 11};
+\node[draw, fill=alkaline] at (0, -3) {K \\ 19};
+\node[draw, fill=alkaline] at (0, -4) {Rb \\ 37};
+\node[draw, fill=alkaline] at (0, -5) {Cs \\ 55};
+\node[draw, fill=alkaline] at (0, -6) {Fr \\ 87};
+
+\node[draw, fill=alkaline] at (1, -0) {He \\ 2};
+\node[draw, fill=alkali] at (1, -1) {Be \\ 4};
+\node[draw, fill=alkaline] at (1, -2) {Mg \\ 12};
+\node[draw, fill=alkaline] at (1, -3) {Ca \\ 20};
+\node[draw, fill=alkaline] at (1, -4) {Sr \\ 38};
+\node[draw, fill=alkaline] at (1, -5) {Ba \\ 56};
+\node[draw, fill=alkaline] at (1, -6) {Ra \\ 88};
+
+\node[draw, fill=transition] at (2, -1) {Sc \\ 21};
+\node[draw, fill=transition] at (2, -2) {Ti \\ 22};
+\node[draw, fill=transition] at (2, -3) {V \\ 23};
+\node[draw, fill=transition] at (2, -4) {Cr \\ 24};
+\node[draw, fill=transition] at (2, -5) {Mn \\ 25};
+\node[draw, fill=transition] at (2, -6) {Fe \\ 26};
+\node[draw, fill=transition] at (2, -7) {Co \\ 27};
+
+\node[draw, fill=noble] at (18, -0) {Rn \\ 86};
+
+% Add more elements as needed...
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::direct::T08::T08-C1,main_subset12_20260614,direct,T08,image_to_tikz,State machine,unchanged,T08-C1,object,保留目标图中的主要对象集合：多个状态节点、弧形迁移、自环与初始箭头。,True,主要对象集合已保留,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{automata, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2cm, every state/.style={thick, fill=gray!10, draw=black, minimum size=1cm}]
+    \node[state, initial] (A) {State A};
+    \node[state] (B) [right=of A] {State B};
+    \node[state] (C) [below=of B] {State C};
+    \node[state] (D) [below=of A] {State D};
+
+    \path[->]
+        (A) edge[loop above] node {Self} (A)
+            edge node {to B} (B)
+        (B) edge node {to C} (C)
+            edge[loop right] node {Self} (B)
+        (C) edge node {to D} (D)
+        (D) edge node {to A} (A);
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::direct::T18::T18-C2,main_subset12_20260614,direct,T18,image_to_tikz,Bar chart,unchanged,T18-C2,relation,保留主要连接、层级或拓扑关系：坐标轴、分组柱形和数值刻度。,True,连接和层级关系保持不变。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % Draw axes
+    \draw[->] (0,0) -- (0,5) node[above] {Values};
+    \draw[->] (0,0) -- (6,0) node[right] {Categories};
+
+    % Draw bars for Group A
+    \fill[blue] (0.5,0) rectangle (1.5,3);
+    \fill[blue] (2.5,0) rectangle (3.5,4);
+    \fill[blue] (4.5,0) rectangle (5.5,2);
+
+    % Draw bars for Group B
+    \fill[red] (1,0) rectangle (2,2);
+    \fill[red] (3,0) rectangle (4,3);
+    \fill[red] (5,0) rectangle (6,1);
+
+    % Add labels for categories
+    \node at (1, -0.3) {Category 1};
+    \node at (3, -0.3) {Category 2};
+    \node at (5, -0.3) {Category 3};
+
+    % Add value labels
+    \node at (1, 3.2) {3};
+    \node at (3, 4.2) {4};
+    \node at (5, 2.2) {2};
+    \node at (1.5, 2.2) {2};
+    \node at (3.5, 3.2) {3};
+    \node at (5.5, 1.2) {1};
+
+    % Add title
+    \node at (3, 5) {\textbf{Bar Chart Example}};
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::direct::T29::T29-C3,main_subset12_20260614,direct,T29,image_to_tikz,Scatterplot,unchanged,T29-C3,geometry,保留关键相对位置、对齐关系和布局方向：坐标轴、离散点和趋势分布构成的散点图。,True,关键相对位置和布局方向在图中得以保持。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+
+% Draw axes
+\draw[->] (0,0) -- (6,0) node[right] {X-axis};
+\draw[->] (0,0) -- (0,6) node[above] {Y-axis};
+
+% Draw scatter points
+\fill[blue] (1,1) circle (3pt);
+\fill[blue] (2,2) circle (3pt);
+\fill[blue] (3,3) circle (3pt);
+\fill[blue] (4,4) circle (3pt);
+\fill[blue] (5,5) circle (3pt);
+\fill[red] (1,2) circle (3pt);
+\fill[red] (2,3) circle (3pt);
+\fill[red] (3,4) circle (3pt);
+\fill[red] (4,5) circle (3pt);
+\fill[red] (5,6) circle (3pt);
+
+% Draw trend line
+\draw[thick, dashed, green] (0,0) -- (6,6) node[right] {Trend Line};
+
+% Add labels
+\node at (1,1) [below right] {A};
+\node at (2,2) [below right] {B};
+\node at (3,3) [below right] {C};
+\node at (4,4) [below right] {D};
+\node at (5,5) [below right] {E};
+\node at (1,2) [above left] {F};
+\node at (2,3) [above left] {G};
+\node at (3,4) [above left] {H};
+\node at (4,5) [above left] {I};
+\node at (5,6) [above left] {J};
+
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::direct::T18::T18-C4,main_subset12_20260614,direct,T18,image_to_tikz,Bar chart,target,T18-C4,style,保留主要颜色、线型、箭头或填充风格：坐标轴、分组柱形和数值刻度。,True,主要颜色、线型和填充风格得以保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % Draw axes
+    \draw[->] (0,0) -- (0,5) node[above] {Values};
+    \draw[->] (0,0) -- (6,0) node[right] {Categories};
+
+    % Draw bars for Group A
+    \fill[blue] (0.5,0) rectangle (1.5,3);
+    \fill[blue] (2.5,0) rectangle (3.5,4);
+    \fill[blue] (4.5,0) rectangle (5.5,2);
+
+    % Draw bars for Group B
+    \fill[red] (1,0) rectangle (2,2);
+    \fill[red] (3,0) rectangle (4,3);
+    \fill[red] (5,0) rectangle (6,1);
+
+    % Add labels for categories
+    \node at (1, -0.3) {Category 1};
+    \node at (3, -0.3) {Category 2};
+    \node at (5, -0.3) {Category 3};
+
+    % Add value labels
+    \node at (1, 3.2) {3};
+    \node at (3, 4.2) {4};
+    \node at (5, 2.2) {2};
+    \node at (1.5, 2.2) {2};
+    \node at (3.5, 3.2) {3};
+    \node at (5.5, 1.2) {1};
+
+    % Add title
+    \node at (3, 5) {\textbf{Bar Chart Example}};
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::direct::T12::T12-C5,main_subset12_20260614,direct,T12,image_to_tikz,Decision tree,target,T12-C5,text,保留关键标签、公式或编号文本：从根节点分裂到叶子的条件树和分类标签。,True,关键标签已保留，符合目标图的文本要求。,llm_audited,True,True,"\documentclass{article}
+\usepackage{tikz}
+\usetikzlibrary{trees}
+
+\begin{document}
+
+\begin{tikzpicture}[
+  edge from parent fork down,
+  every node/.style={draw, rectangle, rounded corners, align=center, minimum width=2cm},
+  level 1/.style={sibling distance=4cm},
+  level 2/.style={sibling distance=3cm},
+  level 3/.style={sibling distance=2cm},
+  decision/.style={fill=blue!20},
+  leaf/.style={fill=green!20}
+]
+
+\node[decision] {Is it sunny?}
+  child { node[decision] {Is it windy?}
+    child { node[leaf] {Play outside} }
+    child { node[leaf] {Stay inside} }
+  }
+  child { node[decision] {Is it raining?}
+    child { node[leaf] {Stay inside} }
+    child { node[leaf] {Play outside} }
+  };
+
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::direct::T15::T15-C4,main_subset12_20260614,direct,T15,image_to_tikz,Sankey diagram,target,T15-C4,style,保留主要颜色、线型、箭头或填充风格：不同宽度的流量带、分流和汇合关系。,False,未能保留主要颜色、线型、箭头或填充风格的多样性。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning, calc}
+
+\begin{document}
+\begin{tikzpicture}[scale=1, every node/.style={font=\small}]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [thick, blue, ->]
+    \tikzstyle{flow2} = [thick, red, ->]
+    \tikzstyle{flow3} = [thick, green, ->]
+    \tikzstyle{flow4} = [thick, orange, ->]
+    
+    % Nodes
+    \node (A) at (0, 0) {Source A};
+    \node (B) at (3, 2) {Intermediate B};
+    \node (C) at (3, -2) {Intermediate C};
+    \node (D) at (6, 0) {Sink D};
+
+    % Flows
+    \draw[flow1] (A) -- node[above] {30} (B);
+    \draw[flow2] (A) -- node[below] {70} (C);
+    \draw[flow3] (B) -- node[above] {50} (D);
+    \draw[flow4] (C) -- node[below] {20} (D);
+    \draw[flow4] (C) -- ++(1, 0) |- node[below] {50} (B);
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::full_harness::T08::T08-C1,main_subset12_20260614,full_harness,T08,image_to_tikz,State machine,unchanged,T08-C1,object,保留目标图中的主要对象集合：多个状态节点、弧形迁移、自环与初始箭头。,True,主要对象集合保持不变。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{automata, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2cm, every state/.style={thick, fill=gray!10, draw=black, minimum size=1cm}]
+    \node[state, initial] (A) {State A};
+    \node[state] (B) [right of=A] {State B};
+    \node[state] (C) [below of=B] {State C};
+    \node[state] (D) [below of=A] {State D};
+
+    \path[->]
+        (A) edge[bend left] node {to B} (B)
+        (B) edge[bend left] node {to A} (A)
+        (B) edge node {to C} (C)
+        (C) edge node {to D} (D)
+        (D) edge[bend left] node {to A} (A)
+        (C) edge[loop right] node {self-loop} (C);
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::full_harness::T01::T01-C2,main_subset12_20260614,full_harness,T01,image_to_tikz,Neural network,unchanged,T01-C2,relation,保留主要连接、层级或拓扑关系：多层节点、全连接边与颜色分层的神经网络示意。,True,主要连接和层级关系保持不变。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\usetikzlibrary{positioning, arrows, shapes}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=15mm},
+    input neuron/.style={neuron, fill=green!30},
+    hidden neuron/.style={neuron, fill=orange!30},
+    output neuron/.style={neuron, fill=red!30},
+    arrow/.style={->, >=latex, thick}
+]
+
+% Input layer
+\node[input neuron] (I1) at (0, 2) {I1};
+\node[input neuron] (I2) at (0, 1) {I2};
+\node[input neuron] (I3) at (0, 0) {I3};
+
+% Hidden layer
+\node[hidden neuron] (H1) at (2, 1.5) {H1};
+\node[hidden neuron] (H2) at (2, 0.5) {H2};
+
+% Output layer
+\node[output neuron] (O1) at (4, 1) {O1};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2} {
+        \draw[arrow] (I\i) -- (H\j);
+    }
+}
+
+\foreach \j in {1,2} {
+    \draw[arrow] (H\j) -- (O1);
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::full_harness::T29::T29-C3,main_subset12_20260614,full_harness,T29,image_to_tikz,Scatterplot,unchanged,T29-C3,geometry,保留关键相对位置、对齐关系和布局方向：坐标轴、离散点和趋势分布构成的散点图。,True,相对位置和布局方向在修订中得以保持。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+
+% Draw axes
+\draw[->] (0,0) -- (6,0) node[right] {X-axis};
+\draw[->] (0,0) -- (0,6) node[above] {Y-axis};
+
+% Draw scatter points
+\fill[blue] (1,2) circle (3pt);
+\fill[blue] (2,3) circle (3pt);
+\fill[blue] (3,5) circle (3pt);
+\fill[blue] (4,4) circle (3pt);
+\fill[blue] (5,1) circle (3pt);
+\fill[blue] (2,1) circle (3pt);
+\fill[blue] (3,2) circle (3pt);
+\fill[blue] (4,3) circle (3pt);
+\fill[blue] (5,5) circle (3pt);
+
+% Draw trend line
+\draw[red, thick] (1,1.5) -- (5,4.5) node[right] {Trend Line};
+
+% Add grid
+\draw[very thin, gray] (0,0) grid (6,6);
+
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::full_harness::T15::T15-C4,main_subset12_20260614,full_harness,T15,image_to_tikz,Sankey diagram,target,T15-C4,style,保留主要颜色、线型、箭头或填充风格：不同宽度的流量带、分流和汇合关系。,True,保留了主要颜色和线型风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning, calc}
+
+\begin{document}
+\begin{tikzpicture}[scale=1, every node/.style={font=\small}]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [thick, blue!50, ->]
+    \tikzstyle{flow2} = [thick, red!50, ->]
+    \tikzstyle{flow3} = [thick, green!50, ->]
+    
+    % Define nodes
+    \node (A) at (0, 0) {Source A};
+    \node (B) at (3, 1) {Source B};
+    \node (C) at (3, -1) {Source C};
+    \node (D) at (6, 0) {Target D};
+    \node (E) at (6, 2) {Target E};
+    
+    % Draw flows
+    \draw[flow1] (A) -- node[above] {30} (D);
+    \draw[flow2] (B) -- node[above] {20} (D);
+    \draw[flow3] (C) -- node[below] {10} (D);
+    
+    \draw[flow2] (B) -- node[above] {10} (E);
+    \draw[flow3] (C) -- node[below] {5} (E);
+    
+    % Additional flows for more complexity
+    \draw[flow1] (A) -- ++(0, 1) -- ++(3, 0) -- ++(0, -1) -- (D);
+    \draw[flow2] (B) -- ++(0, 1) -- ++(3, 0) -- ++(0, -1) -- (E);
+    
+    % Add labels
+    \node at (1.5, 0.5) {Flow 1};
+    \node at (4.5, 0.5) {Flow 2};
+    \node at (4.5, 1.5) {Flow 3};
+    
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::full_harness::T10::T10-C5,main_subset12_20260614,full_harness,T10,image_to_tikz,Quantum circuit,target,T10-C5,text,保留关键标签、公式或编号文本：量子线路中的量子线、门、控制点和测量符号。,True,关键标签、公式或编号文本均已保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{quantikz}
+
+\begin{document}
+
+\begin{tikzpicture}
+    % Quantum circuit
+    % Removed the custom style for quantum gate and used quantikz library directly
+    % Draw quantum wires
+    \path (0,0) coordinate (a);
+    \path (0,-1) coordinate (b);
+    \path (0,-2) coordinate (c);
+    
+    % Draw quantum gates using quantikz commands
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (H) at (2,0) {H};
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (CNOT) at (2,-1) {CNOT};
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (M) at (2,-2) {M};
+    
+    % Draw control points
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (C) at (1,-1) {};
+    
+    % Connect wires
+    \draw[->] (a) -- (H);
+    \draw[->] (H) -- (C);
+    \draw[->] (C) -- (CNOT);
+    \draw[->] (b) -- (CNOT);
+    \draw[->] (CNOT) -- (M);
+    \draw[->] (c) -- (M);
+    
+    % Measurement symbol
+    \node at (3,-2) {$\text{Measure}$};
+    
+    % Labels
+    \node at (-0.5,0) {$|0\rangle$};
+    \node at (-0.5,-1) {$|0\rangle$};
+    \node at (-0.5,-2) {$|0\rangle$};
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::full_harness::T10::T10-C4,main_subset12_20260614,full_harness,T10,image_to_tikz,Quantum circuit,target,T10-C4,style,保留主要颜色、线型、箭头或填充风格：量子线路中的量子线、门、控制点和测量符号。,False,未能保留主要颜色、线型、箭头或填充风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{quantikz}
+
+\begin{document}
+
+\begin{tikzpicture}
+    % Quantum circuit
+    % Removed the custom style for quantum gate and used quantikz library directly
+    % Draw quantum wires
+    \path (0,0) coordinate (a);
+    \path (0,-1) coordinate (b);
+    \path (0,-2) coordinate (c);
+    
+    % Draw quantum gates using quantikz commands
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (H) at (2,0) {H};
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (CNOT) at (2,-1) {CNOT};
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (M) at (2,-2) {M};
+    
+    % Draw control points
+    \node[draw, minimum width=1.5cm, minimum height=1cm] (C) at (1,-1) {};
+    
+    % Connect wires
+    \draw[->] (a) -- (H);
+    \draw[->] (H) -- (C);
+    \draw[->] (C) -- (CNOT);
+    \draw[->] (b) -- (CNOT);
+    \draw[->] (CNOT) -- (M);
+    \draw[->] (c) -- (M);
+    
+    % Measurement symbol
+    \node at (3,-2) {$\text{Measure}$};
+    
+    % Labels
+    \node at (-0.5,0) {$|0\rangle$};
+    \node at (-0.5,-1) {$|0\rangle$};
+    \node at (-0.5,-2) {$|0\rangle$};
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::full_harness::T15::T15-C5,main_subset12_20260614,full_harness,T15,image_to_tikz,Sankey diagram,target,T15-C5,text,保留关键标签、公式或编号文本：不同宽度的流量带、分流和汇合关系。,False,缺少关键标签的完整性，未能保留所有必要的文本标签。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning, calc}
+
+\begin{document}
+\begin{tikzpicture}[scale=1, every node/.style={font=\small}]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [thick, blue!50, ->]
+    \tikzstyle{flow2} = [thick, red!50, ->]
+    \tikzstyle{flow3} = [thick, green!50, ->]
+    
+    % Define nodes
+    \node (A) at (0, 0) {Source A};
+    \node (B) at (3, 1) {Source B};
+    \node (C) at (3, -1) {Source C};
+    \node (D) at (6, 0) {Target D};
+    \node (E) at (6, 2) {Target E};
+    
+    % Draw flows
+    \draw[flow1] (A) -- node[above] {30} (D);
+    \draw[flow2] (B) -- node[above] {20} (D);
+    \draw[flow3] (C) -- node[below] {10} (D);
+    
+    \draw[flow2] (B) -- node[above] {10} (E);
+    \draw[flow3] (C) -- node[below] {5} (E);
+    
+    % Additional flows for more complexity
+    \draw[flow1] (A) -- ++(0, 1) -- ++(3, 0) -- ++(0, -1) -- (D);
+    \draw[flow2] (B) -- ++(0, 1) -- ++(3, 0) -- ++(0, -1) -- (E);
+    
+    % Add labels
+    \node at (1.5, 0.5) {Flow 1};
+    \node at (4.5, 0.5) {Flow 2};
+    \node at (4.5, 1.5) {Flow 3};
+    
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::ir_skill::T29::T29-C1,main_subset12_20260614,ir_skill,T29,image_to_tikz,Scatterplot,unchanged,T29-C1,object,保留目标图中的主要对象集合：坐标轴、离散点和趋势分布构成的散点图。,True,主要对象集合已保留。,llm_audited,True,True,"\documentclass{article}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % 绘制坐标轴
+    \draw[->] (0,0) -- (6,0) node[right] {X轴};
+    \draw[->] (0,0) -- (0,6) node[above] {Y轴};
+
+    % 绘制离散点
+    \fill[blue] (1,2) circle (3pt);
+    \fill[blue] (2,3) circle (3pt);
+    \fill[blue] (3,5) circle (3pt);
+    \fill[blue] (4,4) circle (3pt);
+    \fill[blue] (5,1) circle (3pt);
+    \fill[blue] (2,1) circle (3pt);
+    \fill[blue] (3,2) circle (3pt);
+    \fill[blue] (4,2) circle (3pt);
+    
+    % 绘制趋势线
+    \draw[red, thick] (1,1.5) -- (5,4.5);
+
+    % 添加标签
+    \node at (1,2) [above right] {A};
+    \node at (2,3) [above right] {B};
+    \node at (3,5) [above right] {C};
+    \node at (4,4) [above right] {D};
+    \node at (5,1) [below right] {E};
+    \node at (2,1) [below right] {F};
+    \node at (3,2) [below right] {G};
+    \node at (4,2) [below right] {H};
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::ir_skill::T12::T12-C2,main_subset12_20260614,ir_skill,T12,image_to_tikz,Decision tree,unchanged,T12-C2,relation,保留主要连接、层级或拓扑关系：从根节点分裂到叶子的条件树和分类标签。,True,主要连接和层级关系保持不变。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\usetikzlibrary{trees, arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[
+    edge from parent path={(\tikzparentnode.south) -- (\tikzchildnode.north)},
+    every node/.style={draw, rounded corners, align=center, font=\small},
+    root node/.style={draw=black, fill=orange!30},
+    level 1/.style={sibling distance=30mm},
+    level 2/.style={sibling distance=20mm},
+    level 3/.style={sibling distance=15mm},
+    every edge/.style={draw, -{Latex[length=3mm]}}
+]
+
+% Root node
+\node {Outlook}
+    child { node {Sunny}
+        child { node {Humidity}
+            child { node {High \\ (No)} }
+            child { node {Normal \\ (Yes)} }
+        }
+    }
+    child { node {Overcast \\ (Yes)} }
+    child { node {Rainy}
+        child { node {Windy}
+            child { node {True \\ (No)} }
+            child { node {False \\ (Yes)} }
+        }
+    };
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::ir_skill::T15::T15-C3,main_subset12_20260614,ir_skill,T15,image_to_tikz,Sankey diagram,unchanged,T15-C3,geometry,保留关键相对位置、对齐关系和布局方向：不同宽度的流量带、分流和汇合关系。,True,关键相对位置和布局方向保持不变。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning, calc}
+
+\begin{document}
+
+\begin{tikzpicture}[node distance=1cm, every node/.style={align=center}]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [thick, blue!50]
+    \tikzstyle{flow2} = [thick, red!50]
+    \tikzstyle{flow3} = [thick, green!50]
+    
+    % Nodes
+    \node (A) at (0, 0) {Source A};
+    \node (B) at (3, 1) {Source B};
+    \node (C) at (3, -1) {Source C};
+    \node (D) at (6, 0) {Target D};
+    \node (E) at (6, 2) {Target E};
+    
+    % Flows
+    \draw[flow1] (A) -- (B) node[midway, above] {30};
+    \draw[flow2] (A) -- (C) node[midway, below] {20};
+    \draw[flow3] (B) -- (D) node[midway, above] {25};
+    \draw[flow3] (C) -- (D) node[midway, below] {15};
+    \draw[flow1] (B) -- (E) node[midway, above] {5};
+    \draw[flow2] (C) -- (E) node[midway, below] {5};
+
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::ir_skill::T36::T36-C4,main_subset12_20260614,ir_skill,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,target,T36-C4,style,保留主要颜色、线型、箭头或填充风格：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,True,主要颜色和线型得以保留,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}[scale=1]
+
+% 定义颜色
+\definecolor{lightblue}{rgb}{0.678, 0.847, 0.902}
+\definecolor{lightgreen}{rgb}{0.678, 0.847, 0.678}
+\definecolor{lightyellow}{rgb}{1.0, 1.0, 0.8}
+
+% 绘制直角三角形
+\draw[thick] (0,0) -- (4,0) -- (4,3) -- cycle;
+
+% 绘制三边的正方形
+\draw[thick, fill=lightblue] (0,0) rectangle (4,4); % a^2
+\draw[thick, fill=lightgreen] (4,0) rectangle (7,3); % b^2
+\draw[thick, fill=lightyellow] (4,3) rectangle (7,6); % c^2
+
+% 标签
+\node at (2,2) {\textbf{Area = $a^2$}};
+\node at (5.5,1.5) {\textbf{Area = $b^2$}};
+\node at (5.5,4.5) {\textbf{Area = $c^2$}};
+
+% 边长标签
+\node[below] at (2,0) {\textbf{a}};
+\node[right] at (4,1.5) {\textbf{b}};
+\node[above right] at (5.5,3) {\textbf{c}};
+
+% 直角标记
+\draw[thick] (4,0) -- (4.3,0) -- (4.3,0.3);
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::ir_skill::T29::T29-C5,main_subset12_20260614,ir_skill,T29,image_to_tikz,Scatterplot,target,T29-C5,text,保留关键标签、公式或编号文本：坐标轴、离散点和趋势分布构成的散点图。,True,关键标签已保留，所有离散点都有对应的标签。,llm_audited,True,True,"\documentclass{article}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % 绘制坐标轴
+    \draw[->] (0,0) -- (6,0) node[right] {X轴};
+    \draw[->] (0,0) -- (0,6) node[above] {Y轴};
+
+    % 绘制离散点
+    \fill[blue] (1,2) circle (3pt);
+    \fill[blue] (2,3) circle (3pt);
+    \fill[blue] (3,5) circle (3pt);
+    \fill[blue] (4,4) circle (3pt);
+    \fill[blue] (5,1) circle (3pt);
+    \fill[blue] (2,1) circle (3pt);
+    \fill[blue] (3,2) circle (3pt);
+    \fill[blue] (4,2) circle (3pt);
+    
+    % 绘制趋势线
+    \draw[red, thick] (1,1.5) -- (5,4.5);
+
+    % 添加标签
+    \node at (1,2) [above right] {A};
+    \node at (2,3) [above right] {B};
+    \node at (3,5) [above right] {C};
+    \node at (4,4) [above right] {D};
+    \node at (5,1) [below right] {E};
+    \node at (2,1) [below right] {F};
+    \node at (3,2) [below right] {G};
+    \node at (4,2) [below right] {H};
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::ir_skill::T12::T12-C4,main_subset12_20260614,ir_skill,T12,image_to_tikz,Decision tree,target,T12-C4,style,保留主要颜色、线型、箭头或填充风格：从根节点分裂到叶子的条件树和分类标签。,False,未能保留主要颜色和样式，缺少与目标图一致的视觉风格。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\usetikzlibrary{trees, arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[
+    edge from parent path={(\tikzparentnode.south) -- (\tikzchildnode.north)},
+    every node/.style={draw, rounded corners, align=center, font=\small},
+    root node/.style={draw=black, fill=orange!30},
+    level 1/.style={sibling distance=30mm},
+    level 2/.style={sibling distance=20mm},
+    level 3/.style={sibling distance=15mm},
+    every edge/.style={draw, -{Latex[length=3mm]}}
+]
+
+% Root node
+\node {Outlook}
+    child { node {Sunny}
+        child { node {Humidity}
+            child { node {High \\ (No)} }
+            child { node {Normal \\ (Yes)} }
+        }
+    }
+    child { node {Overcast \\ (Yes)} }
+    child { node {Rainy}
+        child { node {Windy}
+            child { node {True \\ (No)} }
+            child { node {False \\ (Yes)} }
+        }
+    };
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::ir_skill::T04::T04-C5,main_subset12_20260614,ir_skill,T04,image_to_tikz,A CONSORT-style flowchart,target,T04-C5,text,保留关键标签、公式或编号文本：医学试验流程图中的分支、排除框和样本量文字。,False,样本量文字未明确标注具体数字，缺乏完整性。,llm_audited,True,True,"\documentclass{article}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+
+\begin{document}
+
+\begin{center}
+\begin{tikzpicture}[
+    node distance=10mm,
+    every node/.style={draw, rectangle, rounded corners, align=center, minimum width=2.5cm},
+    decision/.style={diamond, aspect=2, draw, inner sep=0pt, minimum width=2.5cm, minimum height=1cm},
+    arrow/.style={-Stealth, thick},
+    line/.style={draw, thick},
+    text width=2.5cm
+]
+
+% Nodes
+\node (start) {Assessed for eligibility};
+\node (enrollment) [below=of start] {Enrollment};
+\node (randomization) [below=of enrollment] {Randomized};
+\node (intervention) [below=of randomization] {Intervention};
+\node (followup) [below=of intervention] {Follow-up};
+\node (analysis) [below=of followup] {Analysis};
+
+\node (excluded) [right=of start, text width=3cm] {Excluded (n=...)}; 
+\node (notmeeting) [below=of excluded, text width=3cm] {Not meeting inclusion criteria (n=...)};
+\node (declined) [below=of notmeeting, text width=3cm] {Declined to participate (n=...)};
+
+\node (groupA) [right=of randomization, text width=3cm] {Group A (n=...)};
+\node (groupB) [below=of groupA, text width=3cm] {Group B (n=...)};
+
+% Arrows
+\draw[arrow] (start) -- (enrollment);
+\draw[arrow] (enrollment) -- (randomization);
+\draw[arrow] (randomization) -- (intervention);
+\draw[arrow] (intervention) -- (followup);
+\draw[arrow] (followup) -- (analysis);
+
+\draw[line] (start.east) -- (excluded.west);
+\draw[line] (excluded.south) -- (notmeeting.north);
+\draw[line] (notmeeting.south) -- (declined.north);
+
+\draw[arrow] (randomization.east) -- (groupA.west);
+\draw[arrow] (randomization.east) -- (groupB.west);
+
+\end{tikzpicture}
+\end{center}
+
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T15::T15-C1,main_subset12_20260614,strong_prompt,T15,image_to_tikz,Sankey diagram,unchanged,T15-C1,object,保留目标图中的主要对象集合：不同宽度的流量带、分流和汇合关系。,True,主要对象集合得到了保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows.meta, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=1.5cm, every node/.style={draw, fill=white, align=center}]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [draw=blue, fill=blue!30, line width=10pt]
+    \tikzstyle{flow2} = [draw=red, fill=red!30, line width=6pt]
+    \tikzstyle{flow3} = [draw=green, fill=green!30, line width=4pt]
+
+    % Nodes
+    \node (source) at (0, 0) {Source};
+    \node (split) [below=of source] {Split};
+    \node (sink1) [below left=of split] {Sink 1};
+    \node (sink2) [below right=of split] {Sink 2};
+
+    % Flows
+    \draw[flow1] (source) -- (split);
+    \draw[flow2] (split) -- (sink1);
+    \draw[flow3] (split) -- (sink2);
+
+    % Labels
+    \node at (1, 0.5) {10};
+    \node at (0.5, -1.5) {6};
+    \node at (-0.5, -1.5) {4};
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T08::T08-C2,main_subset12_20260614,strong_prompt,T08,image_to_tikz,State machine,unchanged,T08-C2,relation,保留主要连接、层级或拓扑关系：多个状态节点、弧形迁移、自环与初始箭头。,True,保留了状态节点之间的弧形迁移和连接关系。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{automata, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2cm, every state/.style={thick, fill=blue!20, draw=black, minimum size=1cm}]
+    \node[state, initial] (S1) {S1};
+    \node[state] (S2) [right of=S1] {S2};
+    \node[state] (S3) [below of=S2] {S3};
+
+    \path[->] 
+        (S1) edge[bend left] node {a} (S2)
+              edge[loop above] node {b} (S1)
+        (S2) edge[bend left] node {c} (S1)
+              edge[loop right] node {d} (S2)
+              edge node {e} (S3)
+        (S3) edge[loop below] node {f} (S3);
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T29::T29-C3,main_subset12_20260614,strong_prompt,T29,image_to_tikz,Scatterplot,unchanged,T29-C3,geometry,保留关键相对位置、对齐关系和布局方向：坐标轴、离散点和趋势分布构成的散点图。,True,关键相对位置和布局方向已保留，坐标轴和点的布局符合要求。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+
+    % 绘制坐标轴
+    \draw[->] (0,0) -- (6,0) node[right] {X轴};
+    \draw[->] (0,0) -- (0,6) node[above] {Y轴};
+
+    % 绘制离散点
+    \fill[blue] (1,1) circle (2pt);
+    \fill[blue] (2,2) circle (2pt);
+    \fill[blue] (3,3) circle (2pt);
+    \fill[blue] (4,4) circle (2pt);
+    \fill[blue] (5,5) circle (2pt);
+    \fill[red] (1,2) circle (2pt);
+    \fill[red] (2,3) circle (2pt);
+    \fill[red] (3,4) circle (2pt);
+    \fill[red] (4,5) circle (2pt);
+    \fill[red] (5,6) circle (2pt);
+
+    % 绘制趋势线
+    \draw[thick, dashed, green] (0,0) -- (6,6);
+    \draw[thick, dashed, green] (0,1) -- (6,5);
+
+    % 添加标签
+    \node at (1,1) [below right] {A};
+    \node at (2,2) [below right] {B};
+    \node at (3,3) [below right] {C};
+    \node at (4,4) [below right] {D};
+    \node at (5,5) [below right] {E};
+    \node at (1,2) [above left] {F};
+    \node at (2,3) [above left] {G};
+    \node at (3,4) [above left] {H};
+    \node at (4,5) [above left] {I};
+    \node at (5,6) [above left] {J};
+
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T15::T15-C4,main_subset12_20260614,strong_prompt,T15,image_to_tikz,Sankey diagram,target,T15-C4,style,保留主要颜色、线型、箭头或填充风格：不同宽度的流量带、分流和汇合关系。,True,保留了主要颜色和线型风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows.meta, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=1.5cm, every node/.style={draw, fill=white, align=center}]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [draw=blue, fill=blue!30, line width=10pt]
+    \tikzstyle{flow2} = [draw=red, fill=red!30, line width=6pt]
+    \tikzstyle{flow3} = [draw=green, fill=green!30, line width=4pt]
+
+    % Nodes
+    \node (source) at (0, 0) {Source};
+    \node (split) [below=of source] {Split};
+    \node (sink1) [below left=of split] {Sink 1};
+    \node (sink2) [below right=of split] {Sink 2};
+
+    % Flows
+    \draw[flow1] (source) -- (split);
+    \draw[flow2] (split) -- (sink1);
+    \draw[flow3] (split) -- (sink2);
+
+    % Labels
+    \node at (1, 0.5) {10};
+    \node at (0.5, -1.5) {6};
+    \node at (-0.5, -1.5) {4};
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T18::T18-C5,main_subset12_20260614,strong_prompt,T18,image_to_tikz,Bar chart,target,T18-C5,text,保留关键标签、公式或编号文本：坐标轴、分组柱形和数值刻度。,True,关键标签和数值文本已保留,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % Draw axes
+    \draw[->] (0,0) -- (0,5) node[above] {Values};
+    \draw[->] (0,0) -- (6,0) node[right] {Categories};
+
+    % Draw bars for Group 1
+    \fill[blue] (0.5,0) rectangle (1.5,3);
+    \fill[blue] (2.5,0) rectangle (3.5,4);
+    \fill[blue] (4.5,0) rectangle (5.5,2);
+
+    % Draw bars for Group 2
+    \fill[red] (1.5,0) rectangle (2.5,2);
+    \fill[red] (3.5,0) rectangle (4.5,3);
+    \fill[red] (5.5,0) rectangle (6.5,1);
+
+    % Add labels for categories
+    \node at (1, -0.5) {A};
+    \node at (3, -0.5) {B};
+    \node at (5, -0.5) {C};
+
+    % Add value labels
+    \node at (1, 3.2) {3};
+    \node at (3, 4.2) {4};
+    \node at (5, 2.2) {2};
+    \node at (2, 2.2) {2};
+    \node at (4, 3.2) {3};
+    \node at (6, 1.2) {1};
+
+    % Draw grid
+    \draw[very thin, gray] (0,1) -- (6,1);
+    \draw[very thin, gray] (0,2) -- (6,2);
+    \draw[very thin, gray] (0,3) -- (6,3);
+    \draw[very thin, gray] (0,4) -- (6,4);
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T12::T12-C4,main_subset12_20260614,strong_prompt,T12,image_to_tikz,Decision tree,target,T12-C4,style,保留主要颜色、线型、箭头或填充风格：从根节点分裂到叶子的条件树和分类标签。,False,未明确保留主要颜色和线型风格，缺少对比度和样式一致性。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{trees}
+
+\begin{document}
+\begin{tikzpicture}[
+  every node/.style={draw, rectangle, rounded corners, align=center, minimum width=2cm, minimum height=1cm},
+  edge from parent/.style={draw, -latex, thick},
+  level 1/.style={sibling distance=4cm},
+  level 2/.style={sibling distance=3cm},
+  level 3/.style={sibling distance=2cm},
+  root/.style={draw, rectangle, rounded corners, fill=blue!20},
+  leaf/.style={draw, rectangle, rounded corners, fill=green!20}
+]
+
+\node [root] {是否有足够的经验?}
+  child { node {是}
+    child { node {是否通过面试?}
+      child { node [leaf] {高薪}} 
+      child { node [leaf] {低薪}}}
+    }
+  child { node {否}
+    child { node {是否有相关学历?}
+      child { node [leaf] {低薪}} 
+      child { node [leaf] {无薪}}}
+    };
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T36::T36-C1,main_subset12_20260614,strong_prompt,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C1,object,保留目标图中的主要对象集合：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,False,缺少面积/边长标签的完整性，正方形 c^2 的位置和标签不正确。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}
+
+% 定义颜色
+\definecolor{lightblue}{RGB}{173,216,230}
+\definecolor{lightgreen}{RGB}{144,238,144}
+\definecolor{lightcoral}{RGB}{240,128,128}
+
+% 绘制直角三角形
+\draw[thick] (0,0) -- (4,0) -- (0,3) -- cycle;
+
+% 绘制正方形
+\draw[thick, fill=lightblue] (0,0) rectangle (3,3); % a^2
+\draw[thick, fill=lightgreen] (0,0) rectangle (4,4); % b^2
+\draw[thick, fill=lightcoral] (4,0) rectangle (0,0.75); % c^2
+
+% 标签
+\node at (1.5, 1.5) {\textbf{a$^2$}};
+\node at (2, 2) {\textbf{b$^2$}};
+\node at (2, 0.375) {\textbf{c$^2$}};
+
+% 边长标签
+\node[below] at (2,0) {\textbf{b}};
+\node[left] at (0,1.5) {\textbf{a}};
+\node[above right] at (2,1.5) {\textbf{c}};
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T36::T36-C2,main_subset12_20260614,strong_prompt,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C2,relation,保留主要连接、层级或拓扑关系：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,False,连接关系未保持，正方形与三角形的关系不明确。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}
+
+% 定义颜色
+\definecolor{lightblue}{RGB}{173,216,230}
+\definecolor{lightgreen}{RGB}{144,238,144}
+\definecolor{lightcoral}{RGB}{240,128,128}
+
+% 绘制直角三角形
+\draw[thick] (0,0) -- (4,0) -- (0,3) -- cycle;
+
+% 绘制正方形
+\draw[thick, fill=lightblue] (0,0) rectangle (3,3); % a^2
+\draw[thick, fill=lightgreen] (0,0) rectangle (4,4); % b^2
+\draw[thick, fill=lightcoral] (4,0) rectangle (0,0.75); % c^2
+
+% 标签
+\node at (1.5, 1.5) {\textbf{a$^2$}};
+\node at (2, 2) {\textbf{b$^2$}};
+\node at (2, 0.375) {\textbf{c$^2$}};
+
+% 边长标签
+\node[below] at (2,0) {\textbf{b}};
+\node[left] at (0,1.5) {\textbf{a}};
+\node[above right] at (2,1.5) {\textbf{c}};
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T36::T36-C3,main_subset12_20260614,strong_prompt,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C3,geometry,保留关键相对位置、对齐关系和布局方向：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,False,关键相对位置未保持，正方形 c^2 的位置不正确。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}
+
+% 定义颜色
+\definecolor{lightblue}{RGB}{173,216,230}
+\definecolor{lightgreen}{RGB}{144,238,144}
+\definecolor{lightcoral}{RGB}{240,128,128}
+
+% 绘制直角三角形
+\draw[thick] (0,0) -- (4,0) -- (0,3) -- cycle;
+
+% 绘制正方形
+\draw[thick, fill=lightblue] (0,0) rectangle (3,3); % a^2
+\draw[thick, fill=lightgreen] (0,0) rectangle (4,4); % b^2
+\draw[thick, fill=lightcoral] (4,0) rectangle (0,0.75); % c^2
+
+% 标签
+\node at (1.5, 1.5) {\textbf{a$^2$}};
+\node at (2, 2) {\textbf{b$^2$}};
+\node at (2, 0.375) {\textbf{c$^2$}};
+
+% 边长标签
+\node[below] at (2,0) {\textbf{b}};
+\node[left] at (0,1.5) {\textbf{a}};
+\node[above right] at (2,1.5) {\textbf{c}};
+
+\end{tikzpicture}
+\end{document}
+",,
+main_subset12_20260614::strong_prompt::T36::T36-C5,main_subset12_20260614,strong_prompt,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,target,T36-C5,text,保留关键标签、公式或编号文本：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,False,标签位置和内容不符合要求，c^2 标签位置错误。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}
+
+% 定义颜色
+\definecolor{lightblue}{RGB}{173,216,230}
+\definecolor{lightgreen}{RGB}{144,238,144}
+\definecolor{lightcoral}{RGB}{240,128,128}
+
+% 绘制直角三角形
+\draw[thick] (0,0) -- (4,0) -- (0,3) -- cycle;
+
+% 绘制正方形
+\draw[thick, fill=lightblue] (0,0) rectangle (3,3); % a^2
+\draw[thick, fill=lightgreen] (0,0) rectangle (4,4); % b^2
+\draw[thick, fill=lightcoral] (4,0) rectangle (0,0.75); % c^2
+
+% 标签
+\node at (1.5, 1.5) {\textbf{a$^2$}};
+\node at (2, 2) {\textbf{b$^2$}};
+\node at (2, 0.375) {\textbf{c$^2$}};
+
+% 边长标签
+\node[below] at (2,0) {\textbf{b}};
+\node[left] at (0,1.5) {\textbf{a}};
+\node[above right] at (2,1.5) {\textbf{c}};
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_compile_feedback::T29::T29-C1,ablation_subset12_20260614,ablate_no_compile_feedback,T29,image_to_tikz,Scatterplot,unchanged,T29-C1,object,保留目标图中的主要对象集合：坐标轴、离散点和趋势分布构成的散点图。,True,主要对象集合保持不变。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % Draw axes
+    \draw[->] (0,0) -- (6,0) node[right] {X-axis};
+    \draw[->] (0,0) -- (0,6) node[above] {Y-axis};
+
+    % Draw scatter points
+    \fill[blue] (1,1) circle (2pt);
+    \fill[blue] (2,2) circle (2pt);
+    \fill[blue] (3,3) circle (2pt);
+    \fill[blue] (4,4) circle (2pt);
+    \fill[blue] (5,5) circle (2pt);
+    \fill[red] (1,2) circle (2pt);
+    \fill[red] (2,3) circle (2pt);
+    \fill[red] (3,4) circle (2pt);
+    \fill[red] (4,5) circle (2pt);
+    \fill[red] (5,6) circle (2pt);
+
+    % Draw trend line
+    \draw[thick, dashed] (0,0) -- (6,6) node[right] {Trend Line};
+
+    % Add labels
+    \node at (1,1) [below left] {$(1,1)$};
+    \node at (2,2) [above right] {$(2,2)$};
+    \node at (3,3) [above right] {$(3,3)$};
+    \node at (4,4) [above right] {$(4,4)$};
+    \node at (5,5) [above right] {$(5,5)$};
+    \node at (1,2) [below left] {$(1,2)$};
+    \node at (2,3) [above right] {$(2,3)$};
+    \node at (3,4) [above right] {$(3,4)$};
+    \node at (4,5) [above right] {$(4,5)$};
+    \node at (5,6) [above right] {$(5,6)$};
+
+\end{tikzpicture}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_compile_feedback::T01::T01-C2,ablation_subset12_20260614,ablate_no_compile_feedback,T01,image_to_tikz,Neural network,unchanged,T01-C2,relation,保留主要连接、层级或拓扑关系：多层节点、全连接边与颜色分层的神经网络示意。,True,保留了层级和连接关系。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows, positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=15mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum width=10mm, minimum height=5mm},
+    edge/.style={->, thick, color=black},
+    every node/.style={font=\small}
+]
+
+% Input layer
+\node[neuron] (i1) at (0, 2) {I1};
+\node[neuron] (i2) at (0, 1) {I2};
+\node[neuron] (i3) at (0, 0) {I3};
+
+% Hidden layer
+\node[neuron] (h1) at (2, 2) {H1};
+\node[neuron] (h2) at (2, 1) {H2};
+\node[neuron] (h3) at (2, 0) {H3};
+
+% Output layer
+\node[neuron] (o1) at (4, 1) {O1};
+
+% Draw edges
+\foreach \i in {1,2,3} {
+    \foreach \h in {1,2,3} {
+        \draw[edge] (i\i) -- (h\h);
+    }
+}
+
+\foreach \h in {1,2,3} {
+    \draw[edge] (h\h) -- (o1);
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_compile_feedback::T12::T12-C3,ablation_subset12_20260614,ablate_no_compile_feedback,T12,image_to_tikz,Decision tree,unchanged,T12-C3,geometry,保留关键相对位置、对齐关系和布局方向：从根节点分裂到叶子的条件树和分类标签。,True,关键相对位置和布局方向已保持，树形结构清晰。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{trees, arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[
+    edge from parent fork down,
+    every node/.style={draw, rectangle, rounded corners, align=center, minimum width=2cm},
+    decision/.style={fill=blue!20},
+    leaf/.style={fill=green!20},
+    edge from parent/.style={draw, -{Latex[length=3mm]}}
+]
+
+% Root node
+\node[decision] {Is it sunny?}
+    child { node[decision] {Humidity} 
+        child { node[leaf] {Play} }
+        child { node[leaf] {Don't Play} }
+    }
+    child { node[decision] {Windy} 
+        child { node[leaf] {Play} }
+        child { node[leaf] {Don't Play} }
+    };
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_compile_feedback::T08::T08-C4,ablation_subset12_20260614,ablate_no_compile_feedback,T08,image_to_tikz,State machine,target,T08-C4,style,保留主要颜色、线型、箭头或填充风格：多个状态节点、弧形迁移、自环与初始箭头。,False,未提供颜色、线型、箭头或填充风格的具体实现。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{automata, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2cm, auto]
+    % 定义状态节点
+    \node[state, initial] (A) {状态 A};
+    \node[state] (B) [right of=A] {状态 B};
+    \node[state] (C) [below of=B] {状态 C};
+    \node[state, accepting] (D) [below of=A] {状态 D};
+
+    % 定义迁移
+    \path[->]
+        (A) edge[bend left] node {a} (B)
+        (B) edge[bend left] node {b} (A)
+        (B) edge node {c} (C)
+        (C) edge node {d} (D)
+        (D) edge[loop left] node {e} (D)
+        (A) edge[loop above] node {f} (A);
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_compile_feedback::T08::T08-C5,ablation_subset12_20260614,ablate_no_compile_feedback,T08,image_to_tikz,State machine,target,T08-C5,text,保留关键标签、公式或编号文本：多个状态节点、弧形迁移、自环与初始箭头。,True,保留了状态节点的标签。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{automata, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2cm, auto]
+    % 定义状态节点
+    \node[state, initial] (A) {状态 A};
+    \node[state] (B) [right of=A] {状态 B};
+    \node[state] (C) [below of=B] {状态 C};
+    \node[state, accepting] (D) [below of=A] {状态 D};
+
+    % 定义迁移
+    \path[->]
+        (A) edge[bend left] node {a} (B)
+        (B) edge[bend left] node {b} (A)
+        (B) edge node {c} (C)
+        (C) edge node {d} (D)
+        (D) edge[loop left] node {e} (D)
+        (A) edge[loop above] node {f} (A);
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_compile_feedback::T12::T12-C4,ablation_subset12_20260614,ablate_no_compile_feedback,T12,image_to_tikz,Decision tree,target,T12-C4,style,保留主要颜色、线型、箭头或填充风格：从根节点分裂到叶子的条件树和分类标签。,True,主要颜色和样式已保留，节点样式符合要求。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{trees, arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[
+    edge from parent fork down,
+    every node/.style={draw, rectangle, rounded corners, align=center, minimum width=2cm},
+    decision/.style={fill=blue!20},
+    leaf/.style={fill=green!20},
+    edge from parent/.style={draw, -{Latex[length=3mm]}}
+]
+
+% Root node
+\node[decision] {Is it sunny?}
+    child { node[decision] {Humidity} 
+        child { node[leaf] {Play} }
+        child { node[leaf] {Don't Play} }
+    }
+    child { node[decision] {Windy} 
+        child { node[leaf] {Play} }
+        child { node[leaf] {Don't Play} }
+    };
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T18::T18-C1,ablation_subset12_20260614,ablate_no_ir,T18,image_to_tikz,Bar chart,unchanged,T18-C1,object,保留目标图中的主要对象集合：坐标轴、分组柱形和数值刻度。,True,主要对象集合保持不变。,llm_audited,True,True,"\documentclass{article}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+
+\begin{document}
+
+\begin{figure}
+    \centering
+    \begin{tikzpicture}
+        \begin{axis}[
+            width=10cm,
+            height=6cm,
+            xlabel={Categories},
+            ylabel={Values},
+            xtick={1,2,3,4},
+            xticklabels={A, B, C, D},
+            ytick={0, 10, 20, 30, 40},
+            ymajorgrids=true,
+            grid style=dashed,
+            bar width=0.4cm,
+            enlarge x limits=0.15,
+            legend style={at={(1,1.05)}, anchor=south east},
+            ylabel near ticks,
+            xlabel near ticks,
+            title={Grouped Bar Chart},
+            title style={font=\normalsize},
+        ]
+        
+        \addplot[style={blue, fill=blue, opacity=0.7}] 
+            coordinates {(1,10) (2,20) (3,30) (4,25)};
+        \addplot[style={red, fill=red, opacity=0.7}] 
+            coordinates {(1,15) (2,25) (3,20) (4,30)};
+        
+        \legend{Series 1, Series 2}
+        
+        \end{axis}
+    \end{tikzpicture}
+    \caption{A grouped bar chart example.}
+\end{figure}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T04::T04-C2,ablation_subset12_20260614,ablate_no_ir,T04,image_to_tikz,A CONSORT-style flowchart,unchanged,T04-C2,relation,保留主要连接、层级或拓扑关系：医学试验流程图中的分支、排除框和样本量文字。,True,主要连接和层级关系已保持不变。,llm_audited,True,True,"\documentclass{article}
+\usepackage{tikz}
+\usetikzlibrary{arrows, positioning}
+
+\begin{document}
+
+\begin{center}
+\begin{tikzpicture}[
+    node distance=10mm,
+    every node/.style={draw, rectangle, rounded corners, align=center, minimum width=2.5cm},
+    decision/.style={diamond, aspect=2, inner sep=0pt, minimum width=3cm, draw},
+    arrow/.style={->, thick},
+    process/.style={rectangle, draw, rounded corners, fill=blue!20},
+    exclusion/.style={rectangle, draw, rounded corners, fill=red!20},
+    title/.style={font=\bfseries}
+]
+
+% Nodes
+\node (start) [process] {Assessed for eligibility (n=100)};
+\node (exclude) [exclusion, below=of start] {Excluded (n=40)};
+\node (randomize) [process, below=of exclude] {Randomized (n=60)};
+\node (groupA) [process, below left=of randomize] {Group A (n=30)};
+\node (groupB) [process, below right=of randomize] {Group B (n=30)};
+\node (followupA) [process, below=of groupA] {Follow-up (n=25)};
+\node (followupB) [process, below=of groupB] {Follow-up (n=28)};
+\node (analyzeA) [process, below=of followupA] {Analyzed (n=25)};
+\node (analyzeB) [process, below=of followupB] {Analyzed (n=28)};
+
+% Arrows
+\draw [arrow] (start) -- (exclude);
+\draw [arrow] (exclude) -- (randomize);
+\draw [arrow] (randomize) -- (groupA);
+\draw [arrow] (randomize) -- (groupB);
+\draw [arrow] (groupA) -- (followupA);
+\draw [arrow] (groupB) -- (followupB);
+\draw [arrow] (followupA) -- (analyzeA);
+\draw [arrow] (followupB) -- (analyzeB);
+
+\end{tikzpicture}
+\end{center}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T01::T01-C3,ablation_subset12_20260614,ablate_no_ir,T01,image_to_tikz,Neural network,unchanged,T01-C3,geometry,保留关键相对位置、对齐关系和布局方向：多层节点、全连接边与颜色分层的神经网络示意。,False,关键相对位置和布局方向未保持。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=15mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum size=15mm},
+    edge/.style={->, thick, color=black},
+    every node/.style={font=\small}
+]
+
+% Input layer
+\node[neuron] (i1) {Input 1};
+\node[neuron, below=of i1] (i2) {Input 2};
+\node[neuron, below=of i2] (i3) {Input 3};
+
+% Hidden layer
+\node[neuron, right=of i1] (h1) {Hidden 1};
+\node[neuron, below=of h1] (h2) {Hidden 2};
+\node[neuron, below=of h2] (h3) {Hidden 3};
+
+% Output layer
+\node[neuron, right=of h1] (o1) {Output 1};
+\node[neuron, below=of o1] (o2) {Output 2};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2,3} {
+        \draw[edge] (i\i) -- (h\j);
+    }
+}
+
+\foreach \j in {1,2,3} {
+    \foreach \k in {1,2} {
+        \draw[edge] (h\j) -- (o\k);
+    }
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T01::T01-C4,ablation_subset12_20260614,ablate_no_ir,T01,image_to_tikz,Neural network,target,T01-C4,style,保留主要颜色、线型、箭头或填充风格：多层节点、全连接边与颜色分层的神经网络示意。,False,未能保留主要颜色和填充风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=15mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum size=15mm},
+    edge/.style={->, thick, color=black},
+    every node/.style={font=\small}
+]
+
+% Input layer
+\node[neuron] (i1) {Input 1};
+\node[neuron, below=of i1] (i2) {Input 2};
+\node[neuron, below=of i2] (i3) {Input 3};
+
+% Hidden layer
+\node[neuron, right=of i1] (h1) {Hidden 1};
+\node[neuron, below=of h1] (h2) {Hidden 2};
+\node[neuron, below=of h2] (h3) {Hidden 3};
+
+% Output layer
+\node[neuron, right=of h1] (o1) {Output 1};
+\node[neuron, below=of o1] (o2) {Output 2};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2,3} {
+        \draw[edge] (i\i) -- (h\j);
+    }
+}
+
+\foreach \j in {1,2,3} {
+    \foreach \k in {1,2} {
+        \draw[edge] (h\j) -- (o\k);
+    }
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T01::T01-C5,ablation_subset12_20260614,ablate_no_ir,T01,image_to_tikz,Neural network,target,T01-C5,text,保留关键标签、公式或编号文本：多层节点、全连接边与颜色分层的神经网络示意。,True,保留了关键标签文本。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=15mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum size=15mm},
+    edge/.style={->, thick, color=black},
+    every node/.style={font=\small}
+]
+
+% Input layer
+\node[neuron] (i1) {Input 1};
+\node[neuron, below=of i1] (i2) {Input 2};
+\node[neuron, below=of i2] (i3) {Input 3};
+
+% Hidden layer
+\node[neuron, right=of i1] (h1) {Hidden 1};
+\node[neuron, below=of h1] (h2) {Hidden 2};
+\node[neuron, below=of h2] (h3) {Hidden 3};
+
+% Output layer
+\node[neuron, right=of h1] (o1) {Output 1};
+\node[neuron, below=of o1] (o2) {Output 2};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2,3} {
+        \draw[edge] (i\i) -- (h\j);
+    }
+}
+
+\foreach \j in {1,2,3} {
+    \foreach \k in {1,2} {
+        \draw[edge] (h\j) -- (o\k);
+    }
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T36::T36-C3,ablation_subset12_20260614,ablate_no_ir,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C3,geometry,保留关键相对位置、对齐关系和布局方向：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,True,关键相对位置和布局方向已正确保留,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}
+
+% Define the points of the triangle
+\coordinate (A) at (0, 0);
+\coordinate (B) at (4, 0);
+\coordinate (C) at (4, 3);
+
+% Draw the triangle
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+
+% Draw the squares on each side
+\draw[thick, fill=blue!20] (A) -- (B) -- (B) ++(0, 4) -- (A) ++(0, 4) -- cycle; % Square on AB
+\draw[thick, fill=red!20] (B) -- (C) -- (C) ++(-3, 0) -- (B) ++(-3, 0) -- cycle; % Square on BC
+\draw[thick, fill=green!20] (C) -- (A) -- (A) ++(-4, 0) -- (C) ++(-4, 0) -- cycle; % Square on CA
+
+% Label the triangle sides
+\node at (2, -0.5) {\footnotesize $c$};
+\node at (4.5, 1.5) {\footnotesize $b$};
+\node at (0.5, 1.5) {\footnotesize $a$};
+
+% Label the areas of the squares
+\node at (2, 2) {\footnotesize $a^2$};
+\node at (5.5, 1.5) {\footnotesize $b^2$};
+\node at (-2, 1.5) {\footnotesize $c^2$};
+
+% Draw right angle marker
+\draw[thick] (4, 0) -- (4.3, 0) -- (4, 0.3);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T36::T36-C4,ablation_subset12_20260614,ablate_no_ir,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,target,T36-C4,style,保留主要颜色、线型、箭头或填充风格：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,True,主要颜色和填充风格已保留,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}
+
+% Define the points of the triangle
+\coordinate (A) at (0, 0);
+\coordinate (B) at (4, 0);
+\coordinate (C) at (4, 3);
+
+% Draw the triangle
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+
+% Draw the squares on each side
+\draw[thick, fill=blue!20] (A) -- (B) -- (B) ++(0, 4) -- (A) ++(0, 4) -- cycle; % Square on AB
+\draw[thick, fill=red!20] (B) -- (C) -- (C) ++(-3, 0) -- (B) ++(-3, 0) -- cycle; % Square on BC
+\draw[thick, fill=green!20] (C) -- (A) -- (A) ++(-4, 0) -- (C) ++(-4, 0) -- cycle; % Square on CA
+
+% Label the triangle sides
+\node at (2, -0.5) {\footnotesize $c$};
+\node at (4.5, 1.5) {\footnotesize $b$};
+\node at (0.5, 1.5) {\footnotesize $a$};
+
+% Label the areas of the squares
+\node at (2, 2) {\footnotesize $a^2$};
+\node at (5.5, 1.5) {\footnotesize $b^2$};
+\node at (-2, 1.5) {\footnotesize $c^2$};
+
+% Draw right angle marker
+\draw[thick] (4, 0) -- (4.3, 0) -- (4, 0.3);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_ir::T15::T15-C1,ablation_subset12_20260614,ablate_no_ir,T15,image_to_tikz,Sankey diagram,unchanged,T15-C1,object,保留目标图中的主要对象集合：不同宽度的流量带、分流和汇合关系。,False,候选代码未能保持不同宽度的流量带。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning, calc}
+
+\begin{document}
+
+\begin{tikzpicture}[scale=0.8, every node/.style={font=\small}]
+    % Define styles for the flows
+    \tikzstyle{flow1} = [thick, blue!50, ->]
+    \tikzstyle{flow2} = [thick, red!50, ->]
+    \tikzstyle{flow3} = [thick, green!50, ->]
+    \tikzstyle{flow4} = [thick, orange!50, ->]
+    
+    % Nodes
+    \node (A) at (0, 0) {Source A};
+    \node (B) at (3, 1.5) {Source B};
+    \node (C) at (3, -1.5) {Source C};
+    \node (D) at (6, 0) {Target D};
+    \node (E) at (6, 2) {Target E};
+    \node (F) at (6, -2) {Target F};
+
+    % Flows
+    \draw[flow1] (A) -- (B) node[midway, above] {30};
+    \draw[flow1] (A) -- (C) node[midway, below] {20};
+    \draw[flow2] (B) -- (D) node[midway, above] {15};
+    \draw[flow2] (B) -- (E) node[midway, above] {15};
+    \draw[flow3] (C) -- (D) node[midway, below] {10};
+    \draw[flow3] (C) -- (F) node[midway, below] {10};
+    \draw[flow4] (A) -- (D) node[midway, above] {5};
+    \draw[flow4] (A) -- (E) node[midway, above] {5};
+
+\end{tikzpicture}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T18::T18-C1,ablation_subset12_20260614,ablate_no_local_repair,T18,image_to_tikz,Bar chart,unchanged,T18-C1,object,保留目标图中的主要对象集合：坐标轴、分组柱形和数值刻度。,True,主要对象集合包括坐标轴、分组柱形和数值刻度。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        width=10cm,
+        height=6cm,
+        xlabel={Categories},
+        ylabel={Values},
+        xtick={1,2,3,4},
+        xticklabels={A,B,C,D},
+        ytick={0,1,2,3,4,5},
+        ymajorgrids=true,
+        grid style=dashed,
+        legend style={at={(1,1.05)}, anchor=south east},
+        bar width=0.4cm,
+        enlarge x limits=0.15,
+        ymin=0,
+        ymax=5,
+        title={Grouped Bar Chart},
+    ]
+    \addplot[style={blue,fill=blue,mark=none}] 
+        coordinates {(1,3) (2,2) (3,4) (4,1)};
+    \addplot[style={red,fill=red,mark=none}] 
+        coordinates {(1,2) (2,3) (3,1) (4,4)};
+    \legend{Group 1, Group 2}
+    \end{axis}
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T29::T29-C2,ablation_subset12_20260614,ablate_no_local_repair,T29,image_to_tikz,Scatterplot,unchanged,T29-C2,relation,保留主要连接、层级或拓扑关系：坐标轴、离散点和趋势分布构成的散点图。,True,坐标轴、离散点和趋势分布之间的连接和层级关系已保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}
+
+% Draw axes
+\draw[->] (0,0) -- (6,0) node[right] {X-axis};
+\draw[->] (0,0) -- (0,6) node[above] {Y-axis};
+
+% Draw scatter points
+\fill[blue] (1,1) circle (2pt);
+\fill[blue] (2,2) circle (2pt);
+\fill[blue] (3,3) circle (2pt);
+\fill[blue] (4,4) circle (2pt);
+\fill[blue] (5,5) circle (2pt);
+\fill[red] (1,4) circle (2pt);
+\fill[red] (2,3) circle (2pt);
+\fill[red] (3,2) circle (2pt);
+\fill[red] (4,1) circle (2pt);
+\fill[red] (5,0) circle (2pt);
+
+% Draw trend line
+\draw[thick, dashed, green] (0,0) -- (5,5);
+\draw[thick, dashed, green] (0,4) -- (5,1);
+
+% Add labels
+\node at (1,1.5) {A};
+\node at (2,2.5) {B};
+\node at (3,3.5) {C};
+\node at (4,4.5) {D};
+\node at (5,5.5) {E};
+\node at (1,4.5) {F};
+\node at (2,3.5) {G};
+\node at (3,2.5) {H};
+\node at (4,1.5) {I};
+\node at (5,0.5) {J};
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T10::T10-C3,ablation_subset12_20260614,ablate_no_local_repair,T10,image_to_tikz,Quantum circuit,unchanged,T10-C3,geometry,保留关键相对位置、对齐关系和布局方向：量子线路中的量子线、门、控制点和测量符号。,True,关键相对位置和对齐关系保持不变。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{quantikz}
+
+\begin{document}
+
+\begin{quantikz}
+    \lstick{$|0\rangle$} & \gate{H} & \ctrl{1} & \gate{R_z(\theta)} & \measure{Z} \\
+    \lstick{$|0\rangle$} & \gate{H} & \targ{} & \gate{R_x(\phi)} & \measure{Z} \\
+\end{quantikz}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T01::T01-C4,ablation_subset12_20260614,ablate_no_local_repair,T01,image_to_tikz,Neural network,target,T01-C4,style,保留主要颜色、线型、箭头或填充风格：多层节点、全连接边与颜色分层的神经网络示意。,False,未能保留颜色分层的视觉风格，缺少颜色分层的细节。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=1cm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum width=1cm, minimum height=1cm},
+    arrow/.style={->, thick, >=latex},
+    every node/.style={font=\small}
+]
+
+% Input Layer
+\node[neuron] (i1) at (0, 2) {I1};
+\node[neuron] (i2) at (0, 1) {I2};
+\node[neuron] (i3) at (0, 0) {I3};
+
+% Hidden Layer
+\node[neuron] (h1) at (2, 2) {H1};
+\node[neuron] (h2) at (2, 1) {H2};
+\node[neuron] (h3) at (2, 0) {H3};
+
+% Output Layer
+\node[neuron] (o1) at (4, 1) {O1};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2,3} {
+        \draw[arrow] (i\i) -- (h\j);
+    }
+}
+
+\foreach \j in {1,2,3} {
+    \draw[arrow] (h\j) -- (o1);
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T12::T12-C5,ablation_subset12_20260614,ablate_no_local_repair,T12,image_to_tikz,Decision tree,target,T12-C5,text,保留关键标签、公式或编号文本：从根节点分裂到叶子的条件树和分类标签。,True,关键标签已保留，符合条件树的文本要求。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\usetikzlibrary{trees, arrows.meta}
+
+\begin{document}
+\begin{tikzpicture}[
+    edge from parent path={(\tikzparentnode.south) -- (\tikzchildnode.north)},
+    every node/.style={draw, rectangle, rounded corners, align=center, minimum width=2cm, minimum height=1cm},
+    decision/.style={fill=blue!20},
+    leaf/.style={fill=green!20},
+    edge from parent/.style={draw, -{Latex[width=1.5mm]}, thick},
+    level 1/.style={sibling distance=4cm},
+    level 2/.style={sibling distance=3cm},
+    level 3/.style={sibling distance=2cm}
+]
+
+\node[decision] {Is it sunny?}
+    child { node[decision] {Is it windy?}
+        child { node[leaf] {Play} }
+        child { node[leaf] {Don't Play} }
+    }
+    child { node[decision] {Is it overcast?}
+        child { node[leaf] {Play} }
+        child { node[leaf] {Play} }
+    }
+    child { node[leaf] {Don't Play} };
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T15::T15-C4,ablation_subset12_20260614,ablate_no_local_repair,T15,image_to_tikz,Sankey diagram,target,T15-C4,style,保留主要颜色、线型、箭头或填充风格：不同宽度的流量带、分流和汇合关系。,True,保留了主要颜色、线型和填充风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=1.5cm, thick]
+
+    % Define styles for the flows
+    \tikzstyle{flow1} = [draw=blue, fill=blue!30, line width=3mm]
+    \tikzstyle{flow2} = [draw=red, fill=red!30, line width=5mm]
+    \tikzstyle{flow3} = [draw=green, fill=green!30, line width=2mm]
+    \tikzstyle{flow4} = [draw=orange, fill=orange!30, line width=4mm]
+
+    % Nodes
+    \node (A) [rectangle, draw] {Source A};
+    \node (B) [rectangle, draw, below=of A] {Source B};
+    \node (C) [rectangle, draw, below=of B] {Source C};
+    \node (D) [rectangle, draw, right=of A] {Target 1};
+    \node (E) [rectangle, draw, right=of B] {Target 2};
+    \node (F) [rectangle, draw, right=of C] {Target 3};
+
+    % Flows
+    \draw[flow1] (A.east) -- (D.west) node[midway, above] {30};
+    \draw[flow2] (B.east) -- (E.west) node[midway, above] {50};
+    \draw[flow3] (C.east) -- (F.west) node[midway, above] {20};
+    \draw[flow4] (A.east) -- (E.west) node[midway, below] {10};
+    \draw[flow1] (B.east) -- (D.west) node[midway, below] {20};
+    \draw[flow2] (C.east) -- (D.west) node[midway, below] {15};
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T36::T36-C1,ablation_subset12_20260614,ablate_no_local_repair,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C1,object,保留目标图中的主要对象集合：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,False,缺少面积/边长标签的明确实现。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}[scale=1]
+
+% Draw the squares
+\draw[fill=blue!20] (0,0) rectangle (3,3); % Square on side a
+\draw[fill=red!20] (3,0) rectangle (3+4,4); % Square on side b
+\draw[fill=green!20] (0,3) rectangle (4,3+4); % Square on side c
+
+% Draw the triangle
+\draw[thick] (0,0) -- (3,0) -- (0,4) -- cycle;
+
+% Labels for the triangle sides
+\node at (1.5,-0.2) {\footnotesize $a$};
+\node at (3.2,2) {\footnotesize $b$};
+\node at (-0.2,2) {\footnotesize $c$};
+
+% Area labels
+\node at (1.5,1.5) {\footnotesize $a^2$};
+\node at (5,2) {\footnotesize $b^2$};
+\node at (2,5) {\footnotesize $c^2$};
+
+% Right angle mark
+\draw[thick] (3,0) -- (3,0.3) -- (2.7,0.3);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T36::T36-C2,ablation_subset12_20260614,ablate_no_local_repair,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C2,relation,保留主要连接、层级或拓扑关系：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,False,连接关系未能保持。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}[scale=1]
+
+% Draw the squares
+\draw[fill=blue!20] (0,0) rectangle (3,3); % Square on side a
+\draw[fill=red!20] (3,0) rectangle (3+4,4); % Square on side b
+\draw[fill=green!20] (0,3) rectangle (4,3+4); % Square on side c
+
+% Draw the triangle
+\draw[thick] (0,0) -- (3,0) -- (0,4) -- cycle;
+
+% Labels for the triangle sides
+\node at (1.5,-0.2) {\footnotesize $a$};
+\node at (3.2,2) {\footnotesize $b$};
+\node at (-0.2,2) {\footnotesize $c$};
+
+% Area labels
+\node at (1.5,1.5) {\footnotesize $a^2$};
+\node at (5,2) {\footnotesize $b^2$};
+\node at (2,5) {\footnotesize $c^2$};
+
+% Right angle mark
+\draw[thick] (3,0) -- (3,0.3) -- (2.7,0.3);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_local_repair::T36::T36-C3,ablation_subset12_20260614,ablate_no_local_repair,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C3,geometry,保留关键相对位置、对齐关系和布局方向：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,False,相对位置和布局方向未能准确反映目标图。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}[scale=1]
+
+% Draw the squares
+\draw[fill=blue!20] (0,0) rectangle (3,3); % Square on side a
+\draw[fill=red!20] (3,0) rectangle (3+4,4); % Square on side b
+\draw[fill=green!20] (0,3) rectangle (4,3+4); % Square on side c
+
+% Draw the triangle
+\draw[thick] (0,0) -- (3,0) -- (0,4) -- cycle;
+
+% Labels for the triangle sides
+\node at (1.5,-0.2) {\footnotesize $a$};
+\node at (3.2,2) {\footnotesize $b$};
+\node at (-0.2,2) {\footnotesize $c$};
+
+% Area labels
+\node at (1.5,1.5) {\footnotesize $a^2$};
+\node at (5,2) {\footnotesize $b^2$};
+\node at (2,5) {\footnotesize $c^2$};
+
+% Right angle mark
+\draw[thick] (3,0) -- (3,0.3) -- (2.7,0.3);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T01::T01-C1,ablation_subset12_20260614,ablate_no_render_verification,T01,image_to_tikz,Neural network,unchanged,T01-C1,object,保留目标图中的主要对象集合：多层节点、全连接边与颜色分层的神经网络示意。,False,缺少颜色分层的神经网络示意，未能保留主要对象集合。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=10mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum width=10mm, minimum height=10mm},
+    connection/.style={->, thick, draw=black},
+    every node/.style={font=\small}
+]
+
+% Input Layer
+\node[neuron] (i1) at (0, 2) {1};
+\node[neuron] (i2) at (0, 1) {2};
+\node[neuron] (i3) at (0, 0) {3};
+
+% Hidden Layer
+\node[neuron] (h1) at (2, 1.5) {4};
+\node[neuron] (h2) at (2, 0.5) {5};
+
+% Output Layer
+\node[neuron] (o1) at (4, 1) {6};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2} {
+        \path[connection] (i\i) edge (h\j);
+    }
+}
+
+\foreach \j in {1,2} {
+    \path[connection] (h\j) edge (o1);
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T01::T01-C2,ablation_subset12_20260614,ablate_no_render_verification,T01,image_to_tikz,Neural network,unchanged,T01-C2,relation,保留主要连接、层级或拓扑关系：多层节点、全连接边与颜色分层的神经网络示意。,False,未能保持主要连接和层级关系。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=10mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum width=10mm, minimum height=10mm},
+    connection/.style={->, thick, draw=black},
+    every node/.style={font=\small}
+]
+
+% Input Layer
+\node[neuron] (i1) at (0, 2) {1};
+\node[neuron] (i2) at (0, 1) {2};
+\node[neuron] (i3) at (0, 0) {3};
+
+% Hidden Layer
+\node[neuron] (h1) at (2, 1.5) {4};
+\node[neuron] (h2) at (2, 0.5) {5};
+
+% Output Layer
+\node[neuron] (o1) at (4, 1) {6};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2} {
+        \path[connection] (i\i) edge (h\j);
+    }
+}
+
+\foreach \j in {1,2} {
+    \path[connection] (h\j) edge (o1);
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T01::T01-C3,ablation_subset12_20260614,ablate_no_render_verification,T01,image_to_tikz,Neural network,unchanged,T01-C3,geometry,保留关键相对位置、对齐关系和布局方向：多层节点、全连接边与颜色分层的神经网络示意。,True,保留了关键相对位置和布局方向。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=10mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum width=10mm, minimum height=10mm},
+    connection/.style={->, thick, draw=black},
+    every node/.style={font=\small}
+]
+
+% Input Layer
+\node[neuron] (i1) at (0, 2) {1};
+\node[neuron] (i2) at (0, 1) {2};
+\node[neuron] (i3) at (0, 0) {3};
+
+% Hidden Layer
+\node[neuron] (h1) at (2, 1.5) {4};
+\node[neuron] (h2) at (2, 0.5) {5};
+
+% Output Layer
+\node[neuron] (o1) at (4, 1) {6};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2} {
+        \path[connection] (i\i) edge (h\j);
+    }
+}
+
+\foreach \j in {1,2} {
+    \path[connection] (h\j) edge (o1);
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T01::T01-C4,ablation_subset12_20260614,ablate_no_render_verification,T01,image_to_tikz,Neural network,target,T01-C4,style,保留主要颜色、线型、箭头或填充风格：多层节点、全连接边与颜色分层的神经网络示意。,False,未能保留主要颜色和填充风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=10mm},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum width=10mm, minimum height=10mm},
+    connection/.style={->, thick, draw=black},
+    every node/.style={font=\small}
+]
+
+% Input Layer
+\node[neuron] (i1) at (0, 2) {1};
+\node[neuron] (i2) at (0, 1) {2};
+\node[neuron] (i3) at (0, 0) {3};
+
+% Hidden Layer
+\node[neuron] (h1) at (2, 1.5) {4};
+\node[neuron] (h2) at (2, 0.5) {5};
+
+% Output Layer
+\node[neuron] (o1) at (4, 1) {6};
+
+% Connections
+\foreach \i in {1,2,3} {
+    \foreach \j in {1,2} {
+        \path[connection] (i\i) edge (h\j);
+    }
+}
+
+\foreach \j in {1,2} {
+    \path[connection] (h\j) edge (o1);
+}
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T29::T29-C5,ablation_subset12_20260614,ablate_no_render_verification,T29,image_to_tikz,Scatterplot,target,T29-C5,text,保留关键标签、公式或编号文本：坐标轴、离散点和趋势分布构成的散点图。,True,关键标签已保留，所有散点均有对应标签。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+\begin{tikzpicture}
+
+% Draw axes
+\draw[->] (0,0) -- (6,0) node[right] {X-axis};
+\draw[->] (0,0) -- (0,6) node[above] {Y-axis};
+
+% Draw scatter points
+\foreach \x/\y in {1/1, 2/2, 3/1.5, 4/3, 5/4.5, 1.5/2.5, 2.5/3.5, 3.5/4} {
+    \fill[blue] (\x,\y) circle (3pt);
+}
+
+% Draw trend line
+\draw[red, thick] plot coordinates {(0.5,0.5) (5.5,5.5)};
+
+% Add labels
+\node at (1,1) [below right] {A};
+\node at (2,2) [above right] {B};
+\node at (3,1.5) [below right] {C};
+\node at (4,3) [above right] {D};
+\node at (5,4.5) [above right] {E};
+\node at (1.5,2.5) [above right] {F};
+\node at (2.5,3.5) [above right] {G};
+\node at (3.5,4) [above right] {H};
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T04::T04-C1,ablation_subset12_20260614,ablate_no_render_verification,T04,image_to_tikz,A CONSORT-style flowchart,unchanged,T04-C1,object,保留目标图中的主要对象集合：医学试验流程图中的分支、排除框和样本量文字。,True,所有主要对象（分支、排除框和样本量文字）均已保留,llm_audited,True,True,"\documentclass{article}
+\usepackage{tikz}
+\usetikzlibrary{arrows, positioning, shapes.geometric}
+
+\begin{document}
+
+\begin{center}
+\begin{tikzpicture}[
+    node distance=10mm,
+    every node/.style={draw, rectangle, rounded corners, align=center},
+    decision/.style={diamond, aspect=2, draw},
+    process/.style={rectangle, draw},
+    line/.style={draw, -latex'},
+    title/.style={font=\bfseries},
+    text/.style={font=\small},
+    exclusion/.style={fill=gray!20},
+    included/.style={fill=gray!10}
+]
+
+% Nodes
+\node[process] (start) {Assessed for eligibility \\ (n=100)};
+\node[process, below=of start] (randomized) {Randomized (n=80)};
+\node[decision, below=of randomized] (groupA) {Allocated to Group A \\ (n=40)};
+\node[decision, below=of groupA] (groupB) {Allocated to Group B \\ (n=40)};
+\node[process, below=of groupB] (followupA) {Follow-up (n=35)};
+\node[process, below=of followupA] (followupB) {Follow-up (n=30)};
+\node[process, below=of followupB] (analysis) {Analysis (n=65)};
+\node[process, right=of groupA] (excludedA) {Excluded (n=5) \\ Reasons: \\ - Did not meet criteria \\ - Refused to participate};
+\node[process, right=of groupB] (excludedB) {Excluded (n=10) \\ Reasons: \\ - Did not meet criteria \\ - Refused to participate};
+
+% Connections
+\path[line] (start) -- (randomized);
+\path[line] (randomized) -- (groupA);
+\path[line] (randomized) -- (groupB);
+\path[line] (groupA) -- (excludedA);
+\path[line] (groupB) -- (excludedB);
+\path[line] (groupA) -- (followupA);
+\path[line] (groupB) -- (followupB);
+\path[line] (followupA) -- (analysis);
+\path[line] (followupB) -- (analysis);
+
+% Title
+\node[title, above=of start] {CONSORT Flowchart};
+
+\end{tikzpicture}
+\end{center}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T36::T36-C2,ablation_subset12_20260614,ablate_no_render_verification,T36,image_to_tikz,Pythagorean triangle with the squares of its sides and labels,unchanged,T36-C2,relation,保留主要连接、层级或拓扑关系：直角三角形、三边正方形和面积/边长标签组成的几何证明图。,True,主要连接和层级关系（直角三角形与正方形的关系）已保留。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\begin{document}
+\begin{tikzpicture}
+
+% Define the points of the triangle
+\coordinate (A) at (0, 0);
+\coordinate (B) at (4, 0);
+\coordinate (C) at (4, 3);
+
+% Draw the right triangle
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+
+% Draw the squares on each side
+\draw[thick, fill=blue!20] (A) -- (B) -- (B) ++(0, 4) -- (A) ++(0, 4) -- cycle; % Square on AB
+\draw[thick, fill=red!20] (B) -- (C) -- (C) ++(-3, 0) -- (B) ++(-3, 0) -- cycle; % Square on BC
+\draw[thick, fill=green!20] (A) -- (C) -- (C) ++(-4, 0) -- (A) ++(-4, 0) -- cycle; % Square on AC
+
+% Label the triangle sides
+\node at (2, -0.5) {\footnotesize $a$};
+\node at (4.5, 1.5) {\footnotesize $b$};
+\node at (2, 1.5) {\footnotesize $c$};
+
+% Label the areas of the squares
+\node at (2, 2) {\footnotesize $a^2$};
+\node at (5.5, 1.5) {\footnotesize $b^2$};
+\node at (-2, 1.5) {\footnotesize $c^2$};
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T08::T08-C4,ablation_subset12_20260614,ablate_no_render_verification,T08,image_to_tikz,State machine,target,T08-C4,style,保留主要颜色、线型、箭头或填充风格：多个状态节点、弧形迁移、自环与初始箭头。,True,主要颜色和线型风格被保留。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{automata, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2cm, every state/.style={thick, fill=blue!20, draw=black, minimum size=1cm}]
+    \node[state, initial] (A) {State A};
+    \node[state] (B) [right of=A] {State B};
+    \node[state] (C) [below of=B] {State C};
+    \node[state] (D) [below of=A] {State D};
+
+    \path[->]
+        (A) edge[bend left] node {a} (B)
+              edge[loop above] node {b} (A)
+        (B) edge[bend left] node {c} (A)
+              edge node {d} (C)
+        (C) edge node {e} (D)
+        (D) edge[bend left] node {f} (A);
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_render_verification::T25::T25-C5,ablation_subset12_20260614,ablate_no_render_verification,T25,image_to_tikz,Kalman Filter System Model,target,T25-C5,text,保留关键标签、公式或编号文本：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。,False,缺少关键标签和公式文本,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    node distance=1.5cm,
+    block/.style={rectangle, draw, fill=blue!20, minimum height=1cm, minimum width=1.5cm},
+    sum/.style={circle, draw, fill=red!20, minimum size=1cm},
+    measurement/.style={rectangle, draw, fill=green!20, minimum height=1cm, minimum width=1.5cm},
+    noise/.style={rectangle, draw, fill=orange!20, minimum height=1cm, minimum width=1.5cm},
+    arrow/.style={-Stealth, thick}
+]
+
+% Nodes
+\node[block] (state) {State Estimate};
+\node[measurement, below=of state] (measurement) {Measurement};
+\node[noise, left=of measurement] (process_noise) {Process Noise};
+\node[noise, right=of measurement] (measurement_noise) {Measurement Noise};
+\node[sum, below=of measurement] (sum1) {};
+\node[block, below=of sum1] (feedback) {Feedback};
+\node[block, below=of feedback] (corrected_state) {Corrected State};
+
+% Connections
+\draw[arrow] (state) -- (measurement);
+\draw[arrow] (process_noise) -- (measurement);
+\draw[arrow] (measurement) -- (sum1);
+\draw[arrow] (measurement_noise) -- (sum1);
+\draw[arrow] (sum1) -- (feedback);
+\draw[arrow] (feedback) -- (corrected_state);
+\draw[arrow] (corrected_state.east) -- ++(0.5,0) |- (state.east);
+
+% Labels
+\node at (sum1.east) [xshift=0.5cm] {+};
+\node at (sum1.west) [xshift=-0.5cm] {-};
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_skill::T29::T29-C1,ablation_subset12_20260614,ablate_no_skill,T29,image_to_tikz,Scatterplot,unchanged,T29-C1,object,保留目标图中的主要对象集合：坐标轴、离散点和趋势分布构成的散点图。,True,主要对象集合保持不变，坐标轴和散点均已包含。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+
+% Draw axes
+\draw[->] (0,0) -- (6,0) node[right] {X-axis};
+\draw[->] (0,0) -- (0,6) node[above] {Y-axis};
+
+% Draw scatter points
+\fill[blue] (1,2) circle (2pt);
+\fill[blue] (2,3) circle (2pt);
+\fill[blue] (3,5) circle (2pt);
+\fill[blue] (4,4) circle (2pt);
+\fill[blue] (5,1) circle (2pt);
+\fill[blue] (2,1) circle (2pt);
+\fill[blue] (3,2) circle (2pt);
+\fill[blue] (4,3) circle (2pt);
+\fill[blue] (5,4) circle (2pt);
+
+% Draw trend line
+\draw[red, thick] (1,1.5) -- (5,4.5);
+
+% Add labels
+\node at (1,2) [above right] {A};
+\node at (2,3) [above right] {B};
+\node at (3,5) [above right] {C};
+\node at (4,4) [above right] {D};
+\node at (5,1) [below right] {E};
+\node at (2,1) [below right] {F};
+\node at (3,2) [below right] {G};
+\node at (4,3) [above right] {H};
+\node at (5,4) [above right] {I};
+
+\end{tikzpicture}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_skill::T21::T21-C2,ablation_subset12_20260614,ablate_no_skill,T21,image_to_tikz,Data flow diagram,unchanged,T21-C2,relation,保留主要连接、层级或拓扑关系：数据处理模块、输入输出和有向数据流构成的数据流图。,True,主要连接和层级关系已保留.,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    module/.style={rectangle, draw=black, fill=blue!20, minimum width=2cm, minimum height=1cm},
+    input/.style={rectangle, draw=black, fill=orange!30, minimum width=2cm, minimum height=1cm},
+    output/.style={rectangle, draw=black, fill=green!30, minimum width=2cm, minimum height=1cm},
+    arrow/.style={-Stealth, thick},
+    every node/.style={font=\small}
+]
+
+% Nodes
+\node[module] (process) {数据处理模块};
+\node[input, below=of process] (input1) {输入1};
+\node[input, below=of input1] (input2) {输入2};
+\node[output, right=of process] (output1) {输出};
+
+% Arrows
+\draw[arrow] (input1.east) -- ++(0.5,0) |- (process.west);
+\draw[arrow] (input2.east) -- ++(0.5,0) |- (process.west);
+\draw[arrow] (process.east) -- (output1.west);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_skill::T01::T01-C3,ablation_subset12_20260614,ablate_no_skill,T01,image_to_tikz,Neural network,unchanged,T01-C3,geometry,保留关键相对位置、对齐关系和布局方向：多层节点、全连接边与颜色分层的神经网络示意。,True,关键相对位置和布局方向已保持不变。,llm_audited,True,True,"\documentclass[tikz,border=10pt]{standalone}
+\usetikzlibrary{arrows, positioning}
+
+\begin{document}
+\begin{tikzpicture}[
+    neuron/.style={circle, draw=black, fill=blue!20, minimum size=15pt},
+    layer/.style={rectangle, draw=black, fill=gray!20, minimum width=30pt, minimum height=15pt},
+    arrow/.style={->, thick, >=latex},
+    every node/.style={font=\small}
+]
+
+% Input Layer
+\node[layer] (input1) at (0, 1) {Input 1};
+\node[layer] (input2) at (0, 0) {Input 2};
+\node[layer] (input3) at (0, -1) {Input 3};
+
+% Hidden Layer
+\node[neuron] (hidden1) at (2, 1) {};
+\node[neuron] (hidden2) at (2, 0) {};
+\node[neuron] (hidden3) at (2, -1) {};
+
+% Output Layer
+\node[layer] (output) at (4, 0) {Output};
+
+% Connections
+\foreach \i in {1,2,3}
+    \foreach \j in {1,2,3}
+        \draw[arrow] (input\i.east) -- (hidden\j.west);
+
+\foreach \j in {1,2,3}
+    \draw[arrow] (hidden\j.east) -- (output.west);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_skill::T18::T18-C4,ablation_subset12_20260614,ablate_no_skill,T18,image_to_tikz,Bar chart,target,T18-C4,style,保留主要颜色、线型、箭头或填充风格：坐标轴、分组柱形和数值刻度。,False,主要颜色、线型、箭头或填充风格未完全符合目标图的视觉风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % Draw axes
+    \draw[->] (0,0) -- (0,5) node[above] {Values};
+    \draw[->] (0,0) -- (6,0) node[right] {Categories};
+
+    % Draw the bars
+    \fill[blue] (0.5,0) rectangle (1.5,3); % Group 1, Bar 1
+    \fill[red] (1.7,0) rectangle (2.7,4); % Group 1, Bar 2
+    \fill[green] (2.9,0) rectangle (3.9,2); % Group 1, Bar 3
+
+    \fill[blue] (4.5,0) rectangle (5.5,4); % Group 2, Bar 1
+    \fill[red] (5.7,0) rectangle (6.7,3); % Group 2, Bar 2
+    \fill[green] (6.9,0) rectangle (7.9,5); % Group 2, Bar 3
+
+    % Add labels
+    \node at (1, -0.3) {A};
+    \node at (2.2, -0.3) {B};
+    \node at (3.4, -0.3) {C};
+    \node at (5, -0.3) {D};
+    \node at (6.2, -0.3) {E};
+    \node at (7.4, -0.3) {F};
+
+    % Add y-axis ticks
+    \foreach \y in {1,2,3,4} {
+        \draw (-0.1,\y) -- (0,\y) node[left] {\y};
+    }
+\end{tikzpicture}
+
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_skill::T15::T15-C5,ablation_subset12_20260614,ablate_no_skill,T15,image_to_tikz,Sankey diagram,target,T15-C5,text,保留关键标签、公式或编号文本：不同宽度的流量带、分流和汇合关系。,True,保留了关键标签。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{shapes, arrows, positioning, calc}
+
+\begin{document}
+\begin{tikzpicture}[scale=1, every node/.style={font=\small}]
+
+    % Define colors
+    \definecolor{color1}{RGB}{255, 99, 71} % Tomato
+    \definecolor{color2}{RGB}{30, 144, 255} % DodgerBlue
+    \definecolor{color3}{RGB}{50, 205, 50} % LimeGreen
+    \definecolor{color4}{RGB}{255, 215, 0} % Gold
+
+    % Define flow paths
+    \draw[thick, color1] (0,0) -- (2,1) node[midway, above] {Flow A};
+    \draw[thick, color2] (0,0) -- (2,-1) node[midway, below] {Flow B};
+    \draw[thick, color3] (2,1) -- (4,0) node[midway, above] {Flow C};
+    \draw[thick, color3] (2,-1) -- (4,0);
+    \draw[thick, color4] (4,0) -- (6,0) node[midway, above] {Flow D};
+
+    % Draw nodes
+    \node at (0,0) [circle, draw] (source) {Source};
+    \node at (2,1) [circle, draw] (split1) {Split 1};
+    \node at (2,-1) [circle, draw] (split2) {Split 2};
+    \node at (4,0) [circle, draw] (merge) {Merge};
+    \node at (6,0) [circle, draw] (target) {Target};
+
+    % Draw arrows
+    \draw[->, thick] (source) -- (split1);
+    \draw[->, thick] (source) -- (split2);
+    \draw[->, thick] (split1) -- (merge);
+    \draw[->, thick] (split2) -- (merge);
+    \draw[->, thick] (merge) -- (target);
+
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_skill::T08::T08-C4,ablation_subset12_20260614,ablate_no_skill,T08,image_to_tikz,State machine,target,T08-C4,style,保留主要颜色、线型、箭头或填充风格：多个状态节点、弧形迁移、自环与初始箭头。,True,使用了主要颜色和线型，符合视觉风格。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{automata, positioning}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2cm, every state/.style={thick, fill=blue!20, draw=black, minimum size=1cm}]
+    \node[state, initial] (A) {State A};
+    \node[state] (B) [right=of A] {State B};
+    \node[state] (C) [below=of A] {State C};
+    \node[state] (D) [below=of B] {State D};
+
+    \path[->]
+        (A) edge[bend left] node {to B} (B)
+        (B) edge[bend left] node {to A} (A)
+        (A) edge[loop above] node {self-loop} (A)
+        (A) edge[->] node {to C} (C)
+        (C) edge[->] node {to D} (D)
+        (D) edge[->] node {to B} (B);
+\end{tikzpicture}
+\end{document}
+",,
+ablation_subset12_20260614::ablate_no_skill::T18::T18-C5,ablation_subset12_20260614,ablate_no_skill,T18,image_to_tikz,Bar chart,target,T18-C5,text,保留关键标签、公式或编号文本：坐标轴、分组柱形和数值刻度。,False,关键标签未完全保留，缺少完整的文本标签。,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\begin{document}
+
+\begin{tikzpicture}
+    % Draw axes
+    \draw[->] (0,0) -- (0,5) node[above] {Values};
+    \draw[->] (0,0) -- (6,0) node[right] {Categories};
+
+    % Draw the bars
+    \fill[blue] (0.5,0) rectangle (1.5,3); % Group 1, Bar 1
+    \fill[red] (1.7,0) rectangle (2.7,4); % Group 1, Bar 2
+    \fill[green] (2.9,0) rectangle (3.9,2); % Group 1, Bar 3
+
+    \fill[blue] (4.5,0) rectangle (5.5,4); % Group 2, Bar 1
+    \fill[red] (5.7,0) rectangle (6.7,3); % Group 2, Bar 2
+    \fill[green] (6.9,0) rectangle (7.9,5); % Group 2, Bar 3
+
+    % Add labels
+    \node at (1, -0.3) {A};
+    \node at (2.2, -0.3) {B};
+    \node at (3.4, -0.3) {C};
+    \node at (5, -0.3) {D};
+    \node at (6.2, -0.3) {E};
+    \node at (7.4, -0.3) {F};
+
+    % Add y-axis ticks
+    \foreach \y in {1,2,3,4} {
+        \draw (-0.1,\y) -- (0,\y) node[left] {\y};
+    }
+\end{tikzpicture}
+
+\end{document}
+",,
+main_subset12_20260614::compile_feedback::T21::T21-C3,main_subset12_20260614,compile_feedback,T21,image_to_tikz,Data flow diagram,unchanged,T21-C3,geometry,保留关键相对位置、对齐关系和布局方向：数据处理模块、输入输出和有向数据流构成的数据流图。,True,相对位置和布局方向未改变,llm_audited,True,True,"\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc}
+
+\begin{document}
+
+\begin{tikzpicture}[
+    node distance=1.5cm,
+    process/.style={rectangle, draw=black, fill=blue!20, rounded corners, minimum width=2cm, minimum height=1cm},
+    input/.style={rectangle, draw=black, fill=orange!20, minimum width=2cm, minimum height=1cm},
+    output/.style={rectangle, draw=black, fill=green!20, minimum width=2cm, minimum height=1cm},
+    arrow/.style={-Stealth, thick}
+]
+
+% Nodes
+\node (input1) [input] {Input 1};
+\node (input2) [input, below=of input1] {Input 2};
+\node (process1) [process, right=of $(input1.east)!0.5!(input2.east)$] {Data Processing Module};
+\node (output1) [output, right=of process1] {Output};
+
+% Arrows
+\draw [arrow] (input1.east) -- (process1.west);
+\draw [arrow] (input2.east) -- (process1.west);
+\draw [arrow] (process1.east) -- (output1.west);
+
+\end{tikzpicture}
+
+\end{document}
+",,

@@ -1,0 +1,13 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{mindmap,trees}
+\begin{document}
+\begin{tikzpicture}
+\path[mindmap, concept color=blue!45, text=white]
+node[concept] {Core}
+  [clockwise from=40]
+  child[concept color=green!50!black] { node[concept] {Data} }
+  child[concept color=orange!80!black] { node[concept] {Metric} }
+  child[concept color=purple!60] { node[concept] {Harness} }
+  child[concept color=red!60] { node[concept] {Repair} };
+\end{tikzpicture}
+\end{document}

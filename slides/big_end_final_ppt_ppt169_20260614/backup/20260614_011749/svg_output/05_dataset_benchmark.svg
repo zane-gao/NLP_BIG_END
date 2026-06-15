@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <clipPath id="galleryClip">
+      <rect x="72" y="418" width="586" height="196" rx="8"/>
+    </clipPath>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="522" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">数据集：36 个 base case，90 个任务</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">覆盖 image-to-TikZ、text-to-TikZ、revision 三类设置，并从 TeXample 图形模式抽象 skill index。</text>
+  </g>
+  <g id="kpi-cases">
+    <rect x="56" y="154" width="270" height="168" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/database" x="82" y="176" width="32" height="32" fill="#1C7ED6" stroke-width="2"/>
+    <text x="82" y="244" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="800" fill="#1D1D1F">36</text>
+    <text x="158" y="244" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#5C6773">base cases</text>
+    <text x="82" y="284" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">TeXample 图形类型与本地目标图</text>
+  </g>
+  <g id="kpi-tasks">
+    <rect x="352" y="154" width="270" height="168" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/checklist" x="378" y="176" width="32" height="32" fill="#1C7ED6" stroke-width="2"/>
+    <text x="378" y="244" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="800" fill="#1D1D1F">90</text>
+    <text x="452" y="244" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#5C6773">benchmark tasks</text>
+    <text x="378" y="284" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">三类输入输出设置</text>
+  </g>
+  <g id="kpi-catalog">
+    <rect x="648" y="154" width="270" height="168" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/file-search" x="674" y="176" width="32" height="32" fill="#0B7285" stroke-width="2"/>
+    <text x="674" y="244" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="800" fill="#1D1D1F">417</text>
+    <text x="778" y="244" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#5C6773">catalog entries</text>
+    <text x="674" y="284" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">TeXample full index</text>
+  </g>
+  <g id="kpi-templates">
+    <rect x="944" y="154" width="280" height="168" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/file-code" x="970" y="176" width="32" height="32" fill="#0B7285" stroke-width="2"/>
+    <text x="970" y="244" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="42" font-weight="800" fill="#1D1D1F">12</text>
+    <text x="1036" y="244" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#5C6773">validated templates</text>
+    <text x="970" y="284" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">本地 TikZ 模板可编译验证</text>
+  </g>
+  <g id="gallery-evidence">
+    <rect x="56" y="376" width="622" height="260" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="80" y="404" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D1D1F">TeXample list 截图证据</text>
+    <image href="../images/texample_gallery_reference.png" x="72" y="418" width="586" height="196" preserveAspectRatio="xMidYMid slice" clip-path="url(#galleryClip)"/>
+    <rect x="72" y="570" width="586" height="44" fill="#FFFFFF" fill-opacity="0.88"/>
+    <text x="92" y="597" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">用于构建 pattern index、full catalog 和模板覆盖计划。</text>
+  </g>
+  <g id="task-split">
+    <rect x="714" y="376" width="510" height="260" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="742" y="408" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">任务拆分</text>
+    <g id="split-image">
+      <text x="742" y="456" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">Image-to-TikZ</text>
+      <rect x="902" y="438" width="250" height="20" rx="10" fill="#D9E2EC"/>
+      <rect x="902" y="438" width="250" height="20" rx="10" fill="#1C7ED6"/>
+      <text x="1170" y="455" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#1C7ED6">36</text>
+    </g>
+    <g id="split-text">
+      <text x="742" y="510" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">Text-to-TikZ</text>
+      <rect x="902" y="492" width="250" height="20" rx="10" fill="#D9E2EC"/>
+      <rect x="902" y="492" width="125" height="20" rx="10" fill="#0B7285"/>
+      <text x="1170" y="509" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#0B7285">18</text>
+    </g>
+    <g id="split-revision">
+      <text x="742" y="564" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">TikZ Revision</text>
+      <rect x="902" y="546" width="250" height="20" rx="10" fill="#D9E2EC"/>
+      <rect x="902" y="546" width="250" height="20" rx="10" fill="#E8590C"/>
+      <text x="1170" y="563" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#E8590C">36</text>
+    </g>
+    <line x1="742" y1="594" x2="1192" y2="594" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="742" y="622" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">输入覆盖参考图、纯文字约束、上一版 TikZ + 修订指令 + 不变量。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Sources: data/metadata/benchmark_cases.json, benchmark_tasks.jsonl, skills/tikz-constraint-harness</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">05 / 18</text>
+  </g>
+</svg>

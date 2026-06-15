@@ -1,0 +1,21 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[x=1.12cm,y=0.82cm, neuron/.style={circle,draw=blue!55!black,fill=blue!12,minimum size=6.5mm,inner sep=0pt}, every node/.style={font=\scriptsize}]
+  \foreach \idx/\y/\name in {1/0/$x_1$,2/1/$x_2$,3/2/$x_3$,4/3/$x_4$}{\node[neuron] (i\idx) at (0,\y) {\name};}
+  \foreach \idx/\y in {1/-0.5,2/0.5,3/1.5,4/2.5,5/3.5}{\node[neuron,fill=green!14,draw=green!45!black] (h1\idx) at (2,\y) {};}
+  \foreach \idx/\y in {1/0,2/1,3/2,4/3}{\node[neuron,fill=orange!18,draw=orange!60!black] (h2\idx) at (4,\y) {};}
+  \foreach \idx/\y/\name in {1/0.75/$y_1$,2/2.25/$y_2$}{\node[neuron,fill=red!12,draw=red!55!black] (o\idx) at (6,\y) {\name};}
+  \foreach \a in {1,2,3,4}{\foreach \b in {1,2,3,4,5}{\draw[blue!38,line width=.35pt] (i\a) -- (h1\b);}}
+  \foreach \a in {1,2,3,4,5}{\foreach \b in {1,2,3,4}{\draw[green!45!black,line width=.35pt] (h1\a) -- (h2\b);}}
+  \foreach \a in {1,2,3,4}{\foreach \b in {1,2}{\draw[orange!55!black,line width=.35pt] (h2\a) -- (o\b);}}
+  \node[above] at (0,4.25) {Input}; \node[above] at (3,4.25) {Hidden layers}; \node[above] at (6,4.25) {Output};
+\end{tikzpicture}
+
+\end{document}

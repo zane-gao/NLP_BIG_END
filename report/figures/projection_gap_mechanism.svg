@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="512.064pt" height="239.616pt" viewBox="0 0 512.064 239.616" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-06-14T20:25:45.291745</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 239.616 
+L 512.064 239.616 
+L 512.064 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 32.0832 92.78208 
+L 121.66272 92.78208 
+L 121.66272 47.73888 
+L 32.0832 47.73888 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #e0f0f0; stroke: #272727; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 156.4992 92.78208 
+L 246.07872 92.78208 
+L 246.07872 47.73888 
+L 156.4992 47.73888 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #e0e0f0; stroke: #272727; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 280.9152 92.78208 
+L 370.49472 92.78208 
+L 370.49472 47.73888 
+L 280.9152 47.73888 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #f0e0d0; stroke: #272727; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 405.3312 92.78208 
+L 479.9808 92.78208 
+L 479.9808 47.73888 
+L 405.3312 47.73888 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #e4ccd8; stroke: #272727; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 96.77952 183.99456 
+C 104.038532 183.99456 111.001211 182.6894 116.134107 180.366527 
+C 121.267004 178.043654 124.15104 174.892719 124.15104 171.60768 
+C 124.15104 168.322641 121.267004 165.171706 116.134107 162.848833 
+C 111.001211 160.52596 104.038532 159.2208 96.77952 159.2208 
+C 89.520508 159.2208 82.557829 160.52596 77.424933 162.848833 
+C 72.292036 165.171706 69.408 168.322641 69.408 171.60768 
+C 69.408 174.892719 72.292036 178.043654 77.424933 180.366527 
+C 82.557829 182.6894 89.520508 183.99456 96.77952 183.99456 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #ffffff; stroke: #0f4d92; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 206.2656 195.25536 
+C 213.524612 195.25536 220.487291 193.9502 225.620187 191.627327 
+C 230.753084 189.304454 233.63712 186.153519 233.63712 182.86848 
+C 233.63712 179.583441 230.753084 176.432506 225.620187 174.109633 
+C 220.487291 171.78676 213.524612 170.4816 206.2656 170.4816 
+C 199.006588 170.4816 192.043909 171.78676 186.911013 174.109633 
+C 181.778116 176.432506 178.89408 179.583441 178.89408 182.86848 
+C 178.89408 186.153519 181.778116 189.304454 186.911013 191.627327 
+C 192.043909 193.9502 199.006588 195.25536 206.2656 195.25536 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #ffffff; stroke: #0f4d92; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 320.72832 183.99456 
+C 327.987332 183.99456 334.950011 182.6894 340.082907 180.366527 
+C 345.215804 178.043654 348.09984 174.892719 348.09984 171.60768 
+C 348.09984 168.322641 345.215804 165.171706 340.082907 162.848833 
+C 334.950011 160.52596 327.987332 159.2208 320.72832 159.2208 
+C 313.469308 159.2208 306.506629 160.52596 301.373733 162.848833 
+C 296.240836 165.171706 293.3568 168.322641 293.3568 171.60768 
+C 293.3568 174.892719 296.240836 178.043654 301.373733 180.366527 
+C 306.506629 182.6894 313.469308 183.99456 320.72832 183.99456 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #ffffff; stroke: #0f4d92; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 405.3312 195.25536 
+C 412.590212 195.25536 419.552891 193.9502 424.685787 191.627327 
+C 429.818684 189.304454 432.70272 186.153519 432.70272 182.86848 
+C 432.70272 179.583441 429.818684 176.432506 424.685787 174.109633 
+C 419.552891 171.78676 412.590212 170.4816 405.3312 170.4816 
+C 398.072188 170.4816 391.109509 171.78676 385.976613 174.109633 
+C 380.843716 176.432506 377.95968 179.583441 377.95968 182.86848 
+C 377.95968 186.153519 380.843716 189.304454 385.976613 191.627327 
+C 391.109509 193.9502 398.072188 195.25536 405.3312 195.25536 
+z
+" clip-path="url(#paaa4ec6fcf)" style="fill: #ffffff; stroke: #0f4d92; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="76.87296" y="72.33048" transform="rotate(-0 76.87296 72.33048)">Task intent\nvisual goal</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="201.28896" y="72.38298" transform="rotate(-0 201.28896 72.38298)">Implicit\nconstraints</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="325.70496" y="72.33048" transform="rotate(-0 325.70496 72.33048)">TikZ token\nprogram</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="442.656" y="72.33048" transform="rotate(-0 442.656 72.33048)">Rendered\nfigure</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 123.665648 70.26048 
+Q 139.082427 70.26048 153.157566 70.26048 
+" style="fill: none; stroke: #606060; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 150.357566 68.86048 
+L 153.157566 70.26048 
+L 150.357566 71.66048 
+" style="fill: none; stroke: #606060; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 248.081647 70.26048 
+Q 263.498427 70.26048 277.573566 70.26048 
+" style="fill: none; stroke: #606060; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 274.773566 68.86048 
+L 277.573566 70.26048 
+L 274.773566 71.66048 
+" style="fill: none; stroke: #606060; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 372.497647 70.26048 
+Q 387.914427 70.26048 401.989566 70.26048 
+" style="fill: none; stroke: #606060; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 399.189566 68.86048 
+L 401.989566 70.26048 
+L 399.189566 71.66048 
+" style="fill: none; stroke: #606060; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b64342" x="263.49696" y="32.3091" transform="rotate(-0 263.49696 32.3091)">Constraint-to-Program Projection Gap</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 204.855161 97.2864 
+Q 263.498107 97.2864 322.141054 97.2864 
+" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #b64342; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 207.655161 98.6864 
+L 204.855161 97.2864 
+L 207.655161 95.8864 
+" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #b64342; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 319.341054 95.8864 
+L 322.141054 97.2864 
+L 319.341054 98.6864 
+" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #b64342; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f4d92" x="96.77952" y="173.210477" transform="rotate(-0 96.77952 173.210477)">Constraint IR\nexternal state</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 96.77952 156.094251 
+Q 96.77952 127.689958 96.77952 100.291897 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 95.37952 103.091897 
+L 96.77952 100.291897 
+L 98.17952 103.091897 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f4d92" x="206.2656" y="184.509058" transform="rotate(-0 206.2656 184.509058)">Skill retrieval\nstructural prior</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 206.2656 167.354089 
+Q 206.2656 133.318829 206.2656 100.289799 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 204.8656 103.089799 
+L 206.2656 100.289799 
+L 207.6656 103.089799 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f4d92" x="320.72832" y="173.248258" transform="rotate(-0 320.72832 173.248258)">Compile/render\nexecution feedback</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 320.72832 156.094251 
+Q 320.72832 127.689958 320.72832 100.291897 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 319.32832 103.091897 
+L 320.72832 100.291897 
+L 322.12832 103.091897 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #0f4d92" x="405.3312" y="184.509058" transform="rotate(-0 405.3312 184.509058)">Verifier + local repair\nconstraint audit</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 405.3312 167.354089 
+Q 405.3312 133.318829 405.3312 100.289799 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 403.9312 103.089799 
+L 405.3312 100.289799 
+L 406.7312 103.089799 
+" style="fill: none; stroke: #0f4d92; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #4d4d4d" x="256.032" y="220.71429" transform="rotate(-0 256.032 220.71429)">Mechanistic view: local token likelihood must be coupled with explicit state, binding checks and execution-grounded feedback.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paaa4ec6fcf">
+   <rect x="7.2" y="7.2" width="497.664" height="225.216"/>
+  </clipPath>
+ </defs>
+</svg>

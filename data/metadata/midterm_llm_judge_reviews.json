@@ -1,0 +1,249 @@
+{
+  "judge_protocol": {
+    "judge_type": "LLM judge with visual evidence",
+    "judge_model": "Codex GPT-5 session, 2026-06-01",
+    "evidence": [
+      "benchmark/targets/*.png",
+      "benchmark/redraws/*.png",
+      "report/figures/target_redraw_grid.png",
+      "data/metadata/tikz_cases.json"
+    ],
+    "rubric": {
+      "semantic_structure": "衡量图类、任务语义和关键说明对象是否保持。",
+      "topology": "衡量节点、边、层级、分支、重复单元和关系类型是否保持。",
+      "geometry": "衡量坐标、比例、间距、曲率、带宽、锚点和整体版面是否接近。",
+      "style": "衡量线宽、颜色、透明度、箭头、节点形状、字体和装饰是否接近。",
+      "text": "衡量文本内容、数学符号、标签位置、字号和换行是否接近。"
+    },
+    "rating_scale": {
+      "1": "基本错误：该维度几乎不能与目标图对应。",
+      "2": "严重缺失：只保留少量表面线索，关键结构或内容明显错误。",
+      "3": "部分正确：主干可辨，但存在明显缺失、错位、简化或摘要化。",
+      "4": "基本保持：主要对象和关系接近，仍有局部偏差或细节缺失。",
+      "5": "高度一致：该维度与目标图基本一致，仅允许不影响判断的细微差异。"
+    },
+    "audit_rule": "五个维度分别评分，不做加权求和；每个样本必须给出主误差、误差层和 harness 修复提示；LLM 分数只评价语义/结构层，不替代像素指标。"
+  },
+  "reviews": [
+    {
+      "id": "T01",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "神经网络层级与全连接关系保留，但原图的输入/输出标签、节点数量感和精细配色没有完全复现。",
+      "error_layers": ["geometry", "style", "text"],
+      "harness_hint": "先抽取层数、每层节点数、节点半径和标签锚点，再对层间距与颜色表做局部搜索。"
+    },
+    {
+      "id": "T02",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "自动机语义成立，但目标图更紧凑，重绘的自环角度、边弯曲和标签位置仍偏离。",
+      "error_layers": ["geometry", "text"],
+      "harness_hint": "把状态机识别为有向多重图，固定端点关系后枚举弯曲方向、曲率和标签锚点。"
+    },
+    {
+      "id": "T03",
+      "semantic_structure": 4,
+      "topology": 3,
+      "geometry": 2,
+      "style": 3,
+      "text": 4,
+      "main_issue": "重绘仍是完全图，但节点数量和线条密度显著低于目标图，导致拓扑规模和覆盖率失真。",
+      "error_layers": ["topology", "geometry", "foreground"],
+      "harness_hint": "先估计圆周节点数与完全图边密度，再约束圆半径、节点大小、线宽和遮挡顺序。"
+    },
+    {
+      "id": "T04",
+      "semantic_structure": 3,
+      "topology": 3,
+      "geometry": 2,
+      "style": 2,
+      "text": 2,
+      "main_issue": "重绘保留了 CONSORT 流程图的大类，但目标图的多段长文本、左右分支和密集框布局被大幅简化。",
+      "error_layers": ["text", "geometry", "topology"],
+      "harness_hint": "先做 OCR 与文本框检测，把每个框作为带宽高的约束对象，再生成流程图 DSL。"
+    },
+    {
+      "id": "T05",
+      "semantic_structure": 4,
+      "topology": 3,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "亲缘树语义清楚，但人物集合、代际结构和配偶/兄弟关系与目标图并不完全一致。",
+      "error_layers": ["topology", "geometry", "text"],
+      "harness_hint": "把人物节点、配偶边、子代超边分别抽取，先验证家族关系图再调整层级布局。"
+    },
+    {
+      "id": "T06",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "基础流程结构可读，但目标图的左右辅助节点、虚线关系和节点比例没有完全恢复。",
+      "error_layers": ["geometry", "style", "text"],
+      "harness_hint": "用流程图语法约束节点形状和连线方向，再由渲染反馈校准框尺寸、虚线和标签。"
+    },
+    {
+      "id": "T07",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "三集合交叠语义保持，但目标图包含两组 Venn 构型，重绘将其合并成一个更简单的全集框图。",
+      "error_layers": ["topology", "style", "geometry"],
+      "harness_hint": "显式检测圆数量、交叠区域和颜色混合块，避免只靠边缘指标忽略透明叠色。"
+    },
+    {
+      "id": "T08",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "状态机主体关系可读，但目标图的红色节点、迁移标签密度和多条大曲率弧未精确复现。",
+      "error_layers": ["geometry", "style", "text"],
+      "harness_hint": "为每条迁移生成候选曲率和标签位置，用局部边缘 Chamfer 与 OCR 匹配选择。"
+    },
+    {
+      "id": "T09",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "纸带、读写头和控制器均存在，但目标图的符号、箭头说明和控制器形状被简化。",
+      "error_layers": ["geometry", "text", "style"],
+      "harness_hint": "先识别表格状重复单元与读写头，再单独处理箭头说明、左右移动标签和控制器轮廓。"
+    },
+    {
+      "id": "T10",
+      "semantic_structure": 3,
+      "topology": 3,
+      "geometry": 2,
+      "style": 3,
+      "text": 2,
+      "main_issue": "重绘表达了量子线路大类，但目标图的门序列、括号分组、测量文本和线路密度明显缺失。",
+      "error_layers": ["topology", "text", "foreground"],
+      "harness_hint": "使用量子线路 DSL 作为中间表示，逐线恢复门类型、控制点、分组括号和测量端。"
+    },
+    {
+      "id": "T11",
+      "semantic_structure": 3,
+      "topology": 3,
+      "geometry": 2,
+      "style": 2,
+      "text": 2,
+      "main_issue": "蝶形网络概念保留，但目标图的节点规模、分级深度、权重标注和线条密度被大幅压缩。",
+      "error_layers": ["topology", "geometry", "text"],
+      "harness_hint": "把 FFT 图转为分级置换网络，先比对连通矩阵和层数，再渲染交叉线与权重标签。"
+    },
+    {
+      "id": "T12",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "决策树结构保留，但目标图的斜向条件边、叶节点文本和横向展开比例没有完全恢复。",
+      "error_layers": ["geometry", "text"],
+      "harness_hint": "对树深、分支条件、叶子类别和节点宽度分别评分，用树布局求解器生成初始坐标。"
+    },
+    {
+      "id": "T13",
+      "semantic_structure": 3,
+      "topology": 3,
+      "geometry": 2,
+      "style": 3,
+      "text": 3,
+      "main_issue": "重绘保留 UML 类框和继承关系，但目标图包含更多类、绿色分区和更密集的关系网络。",
+      "error_layers": ["topology", "foreground", "style"],
+      "harness_hint": "用 UML 语义解析器约束类名、属性、方法、分区和边类型，再让布局器处理层级。"
+    },
+    {
+      "id": "T14",
+      "semantic_structure": 4,
+      "topology": 3,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "实体-关系-属性三层语义清楚，但目标图的属性椭圆数量、径向布局和基数标注更复杂。",
+      "error_layers": ["topology", "geometry", "text"],
+      "harness_hint": "从图像中抽取实体、关系、属性三类节点，先恢复 typed graph 再求解径向布局。"
+    },
+    {
+      "id": "T15",
+      "semantic_structure": 4,
+      "topology": 3,
+      "geometry": 2,
+      "style": 3,
+      "text": 2,
+      "main_issue": "流向关系存在，但目标图的宽带连续分流、汇合曲面和外轮廓复杂度没有复刻。",
+      "error_layers": ["geometry", "style", "foreground"],
+      "harness_hint": "把带宽作为一等约束，从像素宽度反推每条路径的控制点和笔画宽度。"
+    },
+    {
+      "id": "T16",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "红黑树语义和二叉层级可读，但目标图的具体键值、叶子密度和节点间距仍不同。",
+      "error_layers": ["topology", "geometry", "text"],
+      "harness_hint": "先验证红黑树不变量与键值集合，再优化节点间距、NIL 叶子占位和颜色样式。"
+    },
+    {
+      "id": "T17",
+      "semantic_structure": 4,
+      "topology": 4,
+      "geometry": 3,
+      "style": 3,
+      "text": 3,
+      "main_issue": "单位圆核心几何关系保留，但目标图包含更完整的角度刻度、坐标标签和辅助线系统。",
+      "error_layers": ["text", "geometry", "foreground"],
+      "harness_hint": "解析圆、轴、角度射线、投影线和标签集合，以几何 primitive 约束求解。"
+    },
+    {
+      "id": "T18",
+      "semantic_structure": 3,
+      "topology": 3,
+      "geometry": 2,
+      "style": 3,
+      "text": 2,
+      "main_issue": "重绘是柱状图，但目标图更像带类别标注和长数值条的统计表，坐标方向和文本内容差异较大。",
+      "error_layers": ["semantic_structure", "text", "geometry"],
+      "harness_hint": "先判断是坐标柱状图、水平条形图还是表格化统计图，再估计轴、刻度、柱长和图例。"
+    },
+    {
+      "id": "T19",
+      "semantic_structure": 3,
+      "topology": 3,
+      "geometry": 2,
+      "style": 3,
+      "text": 2,
+      "main_issue": "贝叶斯更新链条存在，但目标图的公式文本、说明段落、概率变量和布局密度大量缺失。",
+      "error_layers": ["text", "topology", "foreground"],
+      "harness_hint": "识别概率图中的变量、公式、条件箭头和说明文本块，分离语义骨架与排版装饰。"
+    },
+    {
+      "id": "T20",
+      "semantic_structure": 3,
+      "topology": 3,
+      "geometry": 2,
+      "style": 3,
+      "text": 3,
+      "main_issue": "重绘保持交换图概念，但目标图是立方体式交换图，重绘变成较小的平面有向图。",
+      "error_layers": ["topology", "geometry", "text"],
+      "harness_hint": "先把数学对象图转成 typed edge list，恢复三维/平面嵌入类型后再处理 crossing 和标签。"
+    }
+  ]
+}

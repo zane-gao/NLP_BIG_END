@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="chainGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1C7ED6" />
+      <stop offset="55%" stop-color="#0B7285" />
+      <stop offset="100%" stop-color="#E8590C" />
+    </linearGradient>
+    <marker id="arrowHead" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0B7285" />
+    </marker>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="724" y="0" width="556" height="720" fill="#F6F8FA" />
+    <path d="M 0 662 C 250 620, 460 700, 720 662 S 1050 642, 1280 692 L 1280 720 L 0 720 Z" fill="#E7F5F7" fill-opacity="0.55" />
+  </g>
+  <g id="header">
+    <text x="56" y="74" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">从 Memory Rot 到 Constraint Corruption</text>
+    <text x="56" y="108" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">结题不是换题，而是把长上下文约束遗失问题收缩到可执行图形程序场景。</text>
+  </g>
+  <g id="left-thesis">
+    <text fill="#0B7285" font-weight="800" font-size="42" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" x="72" y="198">核心变化：</text><text fill="#0B7285" font-weight="800" font-size="42" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" x="72" y="252">从“记忆是否丢失”</text><text fill="#0B7285" font-weight="800" font-size="42" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" x="72" y="306">转成“约束是否仍被满足”</text><line x1="72" y1="382" x2="548" y2="382" stroke="#D9E2EC" stroke-width="2" />
+    <text fill="#1D1D1F" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" x="72" y="430">TikZ 图形生成提供了三个关键优点：</text><text fill="#1D1D1F" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" x="72" y="470"><tspan fill="#0B7285" font-weight="700">可执行</tspan><tspan>：LaTeX 编译给出程序层反馈；</tspan>
+      </text><text fill="#1D1D1F" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" x="72" y="504"><tspan fill="#0B7285" font-weight="700">可渲染</tspan><tspan>：PDF/PNG 暴露视觉与空间关系错误；</tspan>
+      </text><text fill="#1D1D1F" font-size="20" font-family="Microsoft YaHei, Arial, sans-serif" x="72" y="538"><tspan fill="#0B7285" font-weight="700">可审计</tspan><tspan>：对象、关系、标签和修订不变量可结构化检查。</tspan>
+    </text></g>
+  <g id="causal-chain">
+    <path d="M 776 174 C 880 150, 942 214, 1024 198 C 1116 180, 1160 246, 1164 324 C 1169 430, 1076 452, 984 436 C 872 417, 798 484, 820 574" fill="none" stroke="url(#chainGrad)" stroke-width="5" stroke-linecap="round" />
+    <g id="node-cli">
+      <circle cx="796" cy="176" r="48" fill="#FFFFFF" stroke="#1C7ED6" stroke-width="3" />
+      
+  <g transform="translate(772.0, 152.0) scale(2.0)" fill="none" stroke="#1C7ED6" stroke-width="2">
+    <path d="M5 7l5 5l-5 5" />
+    <path d="M12 19l7 0" />
+  </g>
+      <text x="796" y="250" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D1D1F">开题</text>
+      <text x="796" y="276" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">CLI 长上下文</text>
+    </g>
+    <g id="node-tikz">
+      <circle cx="1018" cy="204" r="48" fill="#FFFFFF" stroke="#0B7285" stroke-width="3" />
+      
+  <g transform="translate(994.0, 180.0) scale(2.0)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M7 8l-4 4l4 4" />
+    <path d="M17 8l4 4l-4 4" />
+    <path d="M14 4l-4 16" />
+  </g>
+      <text x="1018" y="278" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D1D1F">中期</text>
+      <text x="1018" y="304" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">TikZ 生成/复刻</text>
+    </g>
+    <g id="node-render">
+      <circle cx="1158" cy="324" r="48" fill="#FFFFFF" stroke="#0B7285" stroke-width="3" />
+      
+  <g transform="translate(1134.0, 300.0) scale(2.0)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  </g>
+      <text x="1158" y="398" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#1D1D1F">结题</text>
+      <text x="1158" y="424" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">约束可审计</text>
+    </g>
+    <g id="node-corruption">
+      <circle cx="820" cy="574" r="54" fill="#FFF4E8" stroke="#E8590C" stroke-width="3" />
+      
+  <g transform="translate(793.0, 547.0) scale(2.25)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+      <text x="820" y="654" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#E8590C">Constraint Corruption</text>
+    </g>
+    <line x1="858" y1="536" x2="936" y2="468" stroke="#0B7285" stroke-width="3" marker-end="url(#arrowHead)" />
+    <text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="978" y="486">任务说明</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="978" y="510">程序</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="978" y="534">渲染结果</text></g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Source: project framing and experimental evidence</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">02 / 19</text>
+  </g>
+</svg>

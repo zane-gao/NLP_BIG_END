@@ -1,0 +1,182 @@
+[
+  {
+    "id": "T01",
+    "slug": "neural-network",
+    "title": "Neural network",
+    "category": "layered graph",
+    "page_url": "https://texample.net/neural-network/",
+    "target_url": "https://texample.net/files/neural-network.png",
+    "visual_goal": "多层节点、全连接边与颜色分层的神经网络示意。"
+  },
+  {
+    "id": "T02",
+    "slug": "automata",
+    "title": "Automata",
+    "category": "state machine",
+    "page_url": "https://texample.net/automata/",
+    "target_url": "https://texample.net/files/automata.png",
+    "visual_goal": "带初态、终态、自环和有向迁移标注的自动机。"
+  },
+  {
+    "id": "T03",
+    "slug": "complete-graph",
+    "title": "A complete graph",
+    "category": "graph topology",
+    "page_url": "https://texample.net/complete-graph/",
+    "target_url": "https://texample.net/files/complete-graph.png",
+    "visual_goal": "环形节点布局与密集完全图连边。"
+  },
+  {
+    "id": "T04",
+    "slug": "consort-flowchart",
+    "title": "A CONSORT-style flowchart",
+    "category": "flowchart",
+    "page_url": "https://texample.net/consort-flowchart/",
+    "target_url": "https://texample.net/files/consort-flowchart.png",
+    "visual_goal": "医学试验流程图中的分支、排除框和样本量文字。"
+  },
+  {
+    "id": "T05",
+    "slug": "family-tree",
+    "title": "A family tree",
+    "category": "tree",
+    "page_url": "https://texample.net/family-tree/",
+    "target_url": "https://texample.net/files/family-tree.png",
+    "visual_goal": "层级亲缘树、配偶连线与子代分叉。"
+  },
+  {
+    "id": "T06",
+    "slug": "simple-flow-chart",
+    "title": "Simple flow chart",
+    "category": "flowchart",
+    "page_url": "https://texample.net/simple-flow-chart/",
+    "target_url": "https://texample.net/files/simple-flow-chart.png",
+    "visual_goal": "开始、处理、判断、循环和结束节点组成的基础流程图。"
+  },
+  {
+    "id": "T07",
+    "slug": "venn-diagram",
+    "title": "Venn diagram",
+    "category": "set diagram",
+    "page_url": "https://texample.net/venn-diagram/",
+    "target_url": "https://texample.net/files/venn-diagram.png",
+    "visual_goal": "三集合透明叠加、交集区域和外部全集边界。"
+  },
+  {
+    "id": "T08",
+    "slug": "state-machine",
+    "title": "State machine",
+    "category": "state machine",
+    "page_url": "https://texample.net/state-machine/",
+    "target_url": "https://texample.net/files/state-machine.png",
+    "visual_goal": "多个状态节点、弧形迁移、自环与初始箭头。"
+  },
+  {
+    "id": "T09",
+    "slug": "turing-machine",
+    "title": "Turing machine",
+    "category": "computing diagram",
+    "page_url": "https://texample.net/turing-machine/",
+    "target_url": "https://texample.net/files/turing-machine.png",
+    "visual_goal": "纸带、读写头、控制器和左右移动方向。"
+  },
+  {
+    "id": "T10",
+    "slug": "quantum-circuit",
+    "title": "Quantum circuit",
+    "category": "circuit diagram",
+    "page_url": "https://texample.net/quantum-circuit/",
+    "target_url": "https://texample.net/files/quantum-circuit.png",
+    "visual_goal": "量子线路中的量子线、门、控制点和测量符号。"
+  },
+  {
+    "id": "T11",
+    "slug": "radix2fft",
+    "title": "Radix-2 FFT signal flow",
+    "category": "signal flow",
+    "page_url": "https://texample.net/radix2fft/",
+    "target_url": "https://texample.net/files/radix2fft.png",
+    "visual_goal": "FFT 蝶形网络的分级节点和交叉连边。"
+  },
+  {
+    "id": "T12",
+    "slug": "decision-tree",
+    "title": "Decision tree",
+    "category": "tree",
+    "page_url": "https://texample.net/decision-tree/",
+    "target_url": "https://texample.net/files/decision-tree.png",
+    "visual_goal": "从根节点分裂到叶子的条件树和分类标签。"
+  },
+  {
+    "id": "T13",
+    "slug": "class-diagram",
+    "title": "Class diagram",
+    "category": "software diagram",
+    "page_url": "https://texample.net/class-diagram/",
+    "target_url": "https://texample.net/files/class-diagram.png",
+    "visual_goal": "UML 类框、属性/方法分区、继承和关联箭头。"
+  },
+  {
+    "id": "T14",
+    "slug": "entity-relationship-diagram",
+    "title": "Entity-Relationship diagram",
+    "category": "database diagram",
+    "page_url": "https://texample.net/entity-relationship-diagram/",
+    "target_url": "https://texample.net/files/entity-relationship-diagram.png",
+    "visual_goal": "实体矩形、关系菱形、属性椭圆及基数连线。"
+  },
+  {
+    "id": "T15",
+    "slug": "sankey-diagram",
+    "title": "Sankey diagram",
+    "category": "flow diagram",
+    "page_url": "https://texample.net/sankey-diagram/",
+    "target_url": "https://texample.net/files/sankey-diagram.png",
+    "visual_goal": "不同宽度的流量带、分流和汇合关系。"
+  },
+  {
+    "id": "T16",
+    "slug": "red-black-tree",
+    "title": "Red-black tree",
+    "category": "tree",
+    "page_url": "https://texample.net/red-black-tree/",
+    "target_url": "https://texample.net/files/red-black-tree.png",
+    "visual_goal": "红黑节点、二叉搜索树层级和 NIL 叶子。"
+  },
+  {
+    "id": "T17",
+    "slug": "unit-circle",
+    "title": "Unit circle",
+    "category": "mathematical plot",
+    "page_url": "https://texample.net/unit-circle/",
+    "target_url": "https://texample.net/files/unit-circle.png",
+    "visual_goal": "单位圆、坐标轴、角度弧和三角函数投影。"
+  },
+  {
+    "id": "T18",
+    "slug": "bar-chart",
+    "title": "Bar chart",
+    "category": "statistical plot",
+    "page_url": "https://texample.net/bar-chart/",
+    "target_url": "https://texample.net/files/bar-chart.png",
+    "visual_goal": "坐标轴、分组柱形和数值刻度。"
+  },
+  {
+    "id": "T19",
+    "slug": "bayes",
+    "title": "Bayesian Probability Illustration Diagram",
+    "category": "probability diagram",
+    "page_url": "https://texample.net/bayes/",
+    "target_url": "https://texample.net/files/bayes.png",
+    "visual_goal": "先验、似然、证据、后验之间的概率更新结构。"
+  },
+  {
+    "id": "T20",
+    "slug": "commutative-diagram",
+    "title": "Commutative diagram with crossing edges",
+    "category": "mathematical diagram",
+    "page_url": "https://texample.net/commutative-diagram/",
+    "target_url": "https://texample.net/files/commutative-diagram.png",
+    "visual_goal": "数学对象节点、交换箭头和交叉路径。"
+  }
+]

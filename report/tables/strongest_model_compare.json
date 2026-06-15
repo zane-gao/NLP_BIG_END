@@ -1,0 +1,75 @@
+{
+  "plan": "/Users/zane/Desktop/NLP/HW/BIG_END/docs/strongest_model_compare_plan.json",
+  "rows": [
+    {
+      "family": "OpenAI",
+      "target_model": "gpt-5.5-pro",
+      "fallback_model": "gpt-5.5",
+      "status": "planned",
+      "run_id": "",
+      "used_model": "",
+      "n": 0,
+      "compile": null,
+      "render": null,
+      "csr": null,
+      "rpr": null,
+      "ssim": null
+    },
+    {
+      "family": "Anthropic",
+      "target_model": "claude-fable-5",
+      "fallback_model": "claude-opus-4-8",
+      "status": "planned",
+      "run_id": "",
+      "used_model": "",
+      "n": 0,
+      "compile": null,
+      "render": null,
+      "csr": null,
+      "rpr": null,
+      "ssim": null
+    },
+    {
+      "family": "DeepSeek",
+      "target_model": "deepseek-v4-pro",
+      "fallback_model": "",
+      "status": "planned",
+      "run_id": "",
+      "used_model": "",
+      "n": 0,
+      "compile": null,
+      "render": null,
+      "csr": null,
+      "rpr": null,
+      "ssim": null
+    },
+    {
+      "family": "Gemini",
+      "target_model": "gemini-3.1-pro-preview",
+      "fallback_model": "gemini-3-pro-preview",
+      "status": "planned",
+      "run_id": "",
+      "used_model": "",
+      "n": 0,
+      "compile": null,
+      "render": null,
+      "csr": null,
+      "rpr": null,
+      "ssim": null
+    },
+    {
+      "family": "Qwen",
+      "target_model": "qwen3.7-max",
+      "fallback_model": "qwen3.7-plus",
+      "status": "planned",
+      "run_id": "",
+      "used_model": "",
+      "n": 0,
+      "compile": null,
+      "render": null,
+      "csr": null,
+      "rpr": null,
+      "ssim": null
+    }
+  ]
+}

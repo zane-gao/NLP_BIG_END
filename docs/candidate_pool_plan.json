@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "run_id": "candidate_pool_20260614",
+  "cases": "/Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl",
+  "methods": [
+    "visual_first_harness",
+    "schema_first_harness",
+    "template_first_harness",
+    "two_pass_review_harness",
+    "strict_compile_harness",
+    "repair_heavy_harness"
+  ],
+  "limit": 12,
+  "dry_run": false,
+  "execute": false,
+  "audit": true,
+  "steps": [
+    {
+      "name": "run_benchmark",
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/run_benchmark.py --cases /Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl --limit 12 --methods visual_first_harness,schema_first_harness,template_first_harness,two_pass_review_harness,strict_compile_harness,repair_heavy_harness --run-id candidate_pool_20260614 --max-repair-iters 2 --resume",
+      "status": "planned",
+      "returncode": null,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "aggregate",
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/aggregate_runs.py candidate_pool_20260614",
+      "status": "planned",
+      "returncode": null,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "audit_constraints",
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/audit_constraints.py candidate_pool_20260614 --cases /Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl --methods visual_first_harness,schema_first_harness,template_first_harness,two_pass_review_harness,strict_compile_harness,repair_heavy_harness --limit 12",
+      "status": "planned",
+      "returncode": null,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "name": "leaderboard",
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/build_method_leaderboard.py /Users/zane/Desktop/NLP/HW/BIG_END/runs/main_full36_20260614/aggregate.csv /Users/zane/Desktop/NLP/HW/BIG_END/runs/main_subset12_20260614/aggregate.csv /Users/zane/Desktop/NLP/HW/BIG_END/runs/main_subset12_plan_20260614/aggregate.csv /Users/zane/Desktop/NLP/HW/BIG_END/runs/ablation_subset12_20260614/aggregate.csv /Users/zane/Desktop/NLP/HW/BIG_END/runs/candidate_pool_20260614/aggregate.csv",
+      "status": "planned",
+      "returncode": null,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    }
+  ]
+}

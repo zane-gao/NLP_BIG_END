@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "summary": {
+    "checks": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  "gates": [
+    {
+      "name": "python.compile",
+      "status": "pass",
+      "returncode": 0,
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python -m py_compile /Users/zane/Desktop/NLP/HW/BIG_END/harness/__init__.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/case_loader.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/image_metrics.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/model_client.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/prompting.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/render.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/schema.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/skill_retriever.py /Users/zane/Desktop/NLP/HW/BIG_END/harness/verifier.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/aggregate_runs.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/analyze_human_audit.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/audit_constraints.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/audit_final_deliverables.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_benchmark_manifest.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_human_audit_sample.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_method_leaderboard.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_model_compare_table.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_probe_analysis.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_representative_subset.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_result_tables.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_selector_oracle.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_strongest_model_compare_table.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_strongest_real_table.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_strongest_smoke_table.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_submission_manifest.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/build_texample_skill_index.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/check_human_audit_progress.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/finalize_human_audit.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/generate_ppt_images_polo.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/llm_judge_audit.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/merge_human_blind_audit.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/merge_manual_pptx_edits.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/plot_probe_figures.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/prepare_human_blind_audit.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_benchmark.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_candidate_pool.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_final_gate.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/run_strongest_model_compare.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/serve_human_audit.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/start_human_audit.py /Users/zane/Desktop/NLP/HW/BIG_END/scripts/update_pptx_notes.py",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "human.progress",
+      "status": "pass",
+      "returncode": 0,
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/check_human_audit_progress.py --audit-dir docs/human_audit/subset12_20260614 --require-complete",
+      "stdout": "{\n  \"blind_csv\": \"docs/human_audit/subset12_20260614/human_audit_blind.csv\",\n  \"output_json\": \"docs/human_audit/subset12_20260614/human_audit_progress.json\",\n  \"output_md\": \"docs/human_audit/subset12_20260614/human_audit_progress.md\",\n  \"total\": 80,\n  \"labeled\": 80,\n  \"unlabeled\": 0,\n  \"invalid\": 0,\n  \"labeled_note_rate\": 0.0\n}",
+      "stderr": ""
+    },
+    {
+      "name": "human.finalize",
+      "status": "pass",
+      "returncode": 0,
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/finalize_human_audit.py --audit-dir docs/human_audit/subset12_20260614 --require-complete",
+      "stdout": "{\n  \"status\": {\n    \"total\": 80,\n    \"labeled\": 80,\n    \"unlabeled\": 0,\n    \"invalid\": 0,\n    \"unlabeled_sample_ids\": [],\n    \"invalid_sample_ids\": []\n  },\n  \"merged_csv\": \"docs/human_audit/subset12_20260614/human_audit_labeled.csv\",\n  \"merged_jsonl\": \"docs/human_audit/subset12_20260614/human_audit_labeled.jsonl\",\n  \"agreement_json\": \"docs/human_audit/subset12_20260614/human_audit_agreement.json\",\n  \"agreement_md\": \"docs/human_audit/subset12_20260614/human_audit_agreement.md\",\n  \"overall\": {\n    \"labeled\": 80,\n    \"agreement\": 0.3625,\n    \"cohen_kappa\": 0.0,\n    \"tp\": 0,\n    \"tn\": 29,\n    \"fp\": 51,\n    \"fn\": 0\n  }\n}",
+      "stderr": ""
+    },
+    {
+      "name": "deliverables.audit",
+      "status": "pass",
+      "returncode": 0,
+      "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/audit_final_deliverables.py --require-complete",
+      "stdout": "{\n  \"checks\": 106,\n  \"passed\": 106,\n  \"failed\": 0,\n  \"warnings\": 0,\n  \"status\": \"complete\"\n}",
+      "stderr": ""
+    },
+    {
+      "name": "ui.health",
+      "status": "pass",
+      "returncode": 0,
+      "command": "GET http://127.0.0.1:8765",
+      "stdout": "{\"health\": \"ok\", \"sample_bytes\": 15755, \"rubric\": true}",
+      "stderr": ""
+    }
+  ]
+}

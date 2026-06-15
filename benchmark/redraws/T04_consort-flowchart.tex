@@ -1,0 +1,26 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[>=Stealth,box/.style={draw,rounded corners,align=center,text width=3.1cm,minimum height=.75cm,font=\scriptsize},small/.style={box,text width=2.55cm},arrow/.style={->,line width=.55pt}]
+  \node[box,fill=blue!8] (assess) {Assessed for eligibility\\$n=240$};
+  \node[small,fill=red!7,right=1.3cm of assess] (exclude) {Excluded\\not meeting criteria\\declined};
+  \node[box,fill=green!8,below=.95cm of assess] (random) {Randomized\\$n=180$};
+  \node[small,fill=orange!9,below left=1.0cm and .25cm of random] (allocA) {Allocated to treatment A\\received intervention};
+  \node[small,fill=orange!9,below right=1.0cm and .25cm of random] (allocB) {Allocated to treatment B\\received intervention};
+  \node[small,below=.9cm of allocA] (followA) {Lost to follow-up\\$n=5$};
+  \node[small,below=.9cm of allocB] (followB) {Lost to follow-up\\$n=8$};
+  \node[small,fill=green!8,below=.9cm of followA] (analA) {Analysed\\$n=85$};
+  \node[small,fill=green!8,below=.9cm of followB] (analB) {Analysed\\$n=82$};
+  \draw[arrow] (assess) -- (random); \draw[arrow] (assess) -- (exclude);
+  \draw[arrow] (random) -| (allocA); \draw[arrow] (random) -| (allocB);
+  \draw[arrow] (allocA) -- (followA); \draw[arrow] (allocB) -- (followB);
+  \draw[arrow] (followA) -- (analA); \draw[arrow] (followB) -- (analB);
+\end{tikzpicture}
+
+\end{document}

@@ -1,0 +1,1406 @@
+{
+  "status": "complete",
+  "summary": {
+    "artifacts": 155,
+    "existing": 155,
+    "missing": 0
+  },
+  "missing": [],
+  "artifacts": [
+    {
+      "category": "overview",
+      "path": "README.md",
+      "required": true,
+      "exists": true,
+      "bytes": 8648,
+      "sha256": "4ea2a4057c1572c24e8a1868742b29232557aa6fa9bab1632684ad7ee3617637",
+      "note": "Top-level project entry."
+    },
+    {
+      "category": "report",
+      "path": "report/main.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 25279,
+      "sha256": "3da53eab81e3b2642f651a7e5deb484bdf13c3adf5b0af8631be5c654d11ece2",
+      "note": "LaTeX source."
+    },
+    {
+      "category": "report",
+      "path": "report/main.pdf",
+      "required": true,
+      "exists": true,
+      "bytes": 1198188,
+      "sha256": "04f4d52bb15309d1bdc5e20703001bb60fbeb237dec90227a13802936521e172",
+      "note": "Compiled final report."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/dataset_examples.png",
+      "required": true,
+      "exists": true,
+      "bytes": 102046,
+      "sha256": "69f1fff4f26b2419dbf859b3d002fa1a55d09ac5e09eff033e4db35a57ebb4e3",
+      "note": "Benchmark example figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/target_redraw_grid.png",
+      "required": true,
+      "exists": true,
+      "bytes": 445075,
+      "sha256": "ce9ae2a8257d879aac8d0d08a5f17ac3d45b9760cce61c6543dfb041f3441903",
+      "note": "Inherited midterm target/redraw comparison figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/t02_failure_comparison.png",
+      "required": true,
+      "exists": true,
+      "bytes": 60369,
+      "sha256": "fbc6623c4172afe25fadc8e0a465ad6ff72e156e449f601db62c9be5ab636292",
+      "note": "Failure comparison figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/probe_study_composite.png",
+      "required": true,
+      "exists": true,
+      "bytes": 242344,
+      "sha256": "e7d004bd6a0807d5283a0ee4f27dff21fef911ce6bab542b2f39707c812eee93",
+      "note": "Probe-study composite figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/probe_study_composite.svg",
+      "required": true,
+      "exists": true,
+      "bytes": 45642,
+      "sha256": "b388736992c3c32bdbad1f1a3ade67ab5c11f60041f06e5bd8827fb396b7ae2a",
+      "note": "Editable probe-study composite figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/probe_study_composite.pdf",
+      "required": true,
+      "exists": true,
+      "bytes": 45594,
+      "sha256": "01cf6e5ed2cbdd235ff45bae6fd91253b1f4a7010d83558aed9a4f1fa319f329",
+      "note": "Vector probe-study composite figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/probe_study_composite.tiff",
+      "required": true,
+      "exists": true,
+      "bytes": 66355242,
+      "sha256": "3bddf98d298ebdfa21132f8f4d2ea81e5044a7fab5a811bf45c7524bfaac4e73",
+      "note": "High-resolution probe-study composite figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/projection_gap_mechanism.png",
+      "required": true,
+      "exists": true,
+      "bytes": 122462,
+      "sha256": "b6d8ce848d998987eabb34b27ff80b79dda4753a11cf2587ad94ae4f391135db",
+      "note": "Root-cause mechanism schematic."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/projection_gap_mechanism.svg",
+      "required": true,
+      "exists": true,
+      "bytes": 10854,
+      "sha256": "530e56f0853f56ba7048abf70ef23d7af7cd704e85abb715b3649dc65646f6d0",
+      "note": "Editable root-cause mechanism schematic."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/projection_gap_mechanism.pdf",
+      "required": true,
+      "exists": true,
+      "bytes": 38380,
+      "sha256": "bf53dab0b713a9a29a1209eaa8875553f4c4c0321250e7f761e6f4d5887aed8b",
+      "note": "Vector root-cause mechanism schematic."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/projection_gap_mechanism.tiff",
+      "required": true,
+      "exists": true,
+      "bytes": 34067934,
+      "sha256": "152a98864d2e3eefcc9095b3e8dd4b2a022614acbd396d45f652321677447046",
+      "note": "High-resolution root-cause mechanism schematic."
+    },
+    {
+      "category": "report",
+      "path": "docs/report_outline.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2011,
+      "sha256": "6e1c790054b7de5b3481643e42f19ca3523dd6564b2f57f3c948b5718b221b53",
+      "note": ""
+    },
+    {
+      "category": "slides",
+      "path": "slides/ppt_master_source.md",
+      "required": true,
+      "exists": true,
+      "bytes": 4744,
+      "sha256": "976f60c9659fd561543b834a1607f53ad703c4d82874b0d9fc079673f040f685",
+      "note": ""
+    },
+    {
+      "category": "slides",
+      "path": "slides/final_ppt_outline.md",
+      "required": true,
+      "exists": true,
+      "bytes": 948,
+      "sha256": "e6734f3dc050bb8a445e0277a8b94d40825bf71b9b68b33a40cb056012ce49d0",
+      "note": ""
+    },
+    {
+      "category": "slides",
+      "path": "slides/BIG_END_final_presentation.pptx",
+      "required": true,
+      "exists": true,
+      "bytes": 6346986,
+      "sha256": "4c8e3e02cd286130e341ab761047748d9cdee274df51ff73f26372574de08a88",
+      "note": "Stable final editable PowerPoint delivery."
+    },
+    {
+      "category": "slides",
+      "path": "slides/big_end_final_ppt_ppt169_20260614/design_spec.md",
+      "required": true,
+      "exists": true,
+      "bytes": 29089,
+      "sha256": "b9f0f76922d0c44cd77a46f1141ea73df785ac3156319246aaa8c34a27a8ca91",
+      "note": ""
+    },
+    {
+      "category": "slides",
+      "path": "slides/big_end_final_ppt_ppt169_20260614/spec_lock.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2837,
+      "sha256": "812c3e8e79fe199c018c36ff9303e01f3eec661f0bb2baa31d6f56f1514cae42",
+      "note": ""
+    },
+    {
+      "category": "dataset",
+      "path": "data/metadata/benchmark_cases.json",
+      "required": true,
+      "exists": true,
+      "bytes": 124212,
+      "sha256": "e279f14b69be7e915fc165863b7e678ce1862bf11d9e09578c35c0f9776c3005",
+      "note": ""
+    },
+    {
+      "category": "dataset",
+      "path": "data/metadata/benchmark_tasks.jsonl",
+      "required": true,
+      "exists": true,
+      "bytes": 251245,
+      "sha256": "2000a9ad4c4ba66ef9afc73b21282b760b3cb056b1273a45f9ad2fa28bdd79a6",
+      "note": ""
+    },
+    {
+      "category": "dataset",
+      "path": "data/metadata/benchmark_subset_12.jsonl",
+      "required": true,
+      "exists": true,
+      "bytes": 34101,
+      "sha256": "8327b060741bf0cc3c4d489693cc844bbd1f68c61f6fba7a291251ae08c04b79",
+      "note": ""
+    },
+    {
+      "category": "dataset",
+      "path": "data/metadata/dataset_stats.json",
+      "required": true,
+      "exists": true,
+      "bytes": 178,
+      "sha256": "31470992f30d7ee2406338265ca2db69adffd3cd9f339b8719939f0255b155ef",
+      "note": ""
+    },
+    {
+      "category": "dataset",
+      "path": "data/metadata/strongest_model_matrix.json",
+      "required": true,
+      "exists": true,
+      "bytes": 4570,
+      "sha256": "f22d971a840eac5a35a46cca4b6ed14b7f5ee7100f2424825c4b0b07fd63ca6b",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/benchmark_schema.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2337,
+      "sha256": "ab0c569ac65ae707494e5950a1fa6e8c9cfb7b3913749e38bb314f431277d700",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/experiment_protocol.md",
+      "required": true,
+      "exists": true,
+      "bytes": 4865,
+      "sha256": "fd8d6362a533d3408551a39422ead37f3d16eab94d04fbfbd0ff9bca06e02b05",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/api_experiment_runbook.md",
+      "required": true,
+      "exists": true,
+      "bytes": 14699,
+      "sha256": "d9867defc3acfef4991e72dc5b258cab059972561e0862465e33e7279857ce3d",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/api_runtime.md",
+      "required": true,
+      "exists": true,
+      "bytes": 4728,
+      "sha256": "4eb30fb342809f1bea3cdb873493f975f72787c00db2f4a398f4c60f67a1dd8d",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/llm_judge_protocol.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2307,
+      "sha256": "bb64ae5e48f6374ef736ff5f4455fac1f77797c88b89ea16290efdab70195eff",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/method_leaderboard.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1929,
+      "sha256": "5ad186889ebbcb1913575b7e367435e0ebeda66b15612635a7bbb7874b54d5fe",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/selector_oracle.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2439,
+      "sha256": "b49c76fff4f9ec35ec0789bfbd691d6b5c9d7bd2400f919f88f0087b4ac27dd5",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/selector_oracle.json",
+      "required": true,
+      "exists": true,
+      "bytes": 9471,
+      "sha256": "0febae2c663c090eaee9f78f3c2226ea5973eaf42172ae443ef62ee266fdf1a6",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/probe_analysis/probe_analysis.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1503,
+      "sha256": "611b2b988e70d244a5e59e8c94d26563b3dec2f26f0c9d588693a19be0e5be8b",
+      "note": "Mechanism probe analysis summary."
+    },
+    {
+      "category": "documentation",
+      "path": "docs/probe_analysis/probe_analysis.json",
+      "required": true,
+      "exists": true,
+      "bytes": 11323,
+      "sha256": "93b7e5884e5381a7abbda75b64240ed1ddd2af86eac915295429ea68b98d688d",
+      "note": "Mechanism probe analysis source data."
+    },
+    {
+      "category": "documentation",
+      "path": "docs/candidate_pool_plan.json",
+      "required": true,
+      "exists": true,
+      "bytes": 2374,
+      "sha256": "506ded2912b9dc466fbbc9d005786f45055d4780c8c892fe943ec0aafbd179dd",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/strongest_model_compare_plan.json",
+      "required": true,
+      "exists": true,
+      "bytes": 8401,
+      "sha256": "372805b6199d3a670e8ba24c10f29377015cdabfa9786b4143a1fd1a435a3ed1",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/strongest_model_real.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1273,
+      "sha256": "33b937a4fe28d1bbbef524db9b23cc8f95cf15db77069f11b3bca6cf08a57428",
+      "note": "Completed strongest-model/fallback real-run comparison."
+    },
+    {
+      "category": "documentation",
+      "path": "docs/strongest_model_smoke.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1289,
+      "sha256": "a561fa62b88ba1b3852969d696c9ceb6f390c2c923099c65762cf93809de7dde",
+      "note": "One-case runtime smoke for strongest-model matrix and fallback status."
+    },
+    {
+      "category": "documentation",
+      "path": "docs/requirements_traceability_audit.md",
+      "required": true,
+      "exists": true,
+      "bytes": 5469,
+      "sha256": "9bdc3a37d85cc14ddfbc8a7bea7b50f09780f5f163bb5c09f93819c8c33693d7",
+      "note": "Original requirement to evidence audit."
+    },
+    {
+      "category": "documentation",
+      "path": "report/tables/strongest_model_compare.md",
+      "required": true,
+      "exists": true,
+      "bytes": 757,
+      "sha256": "f5081c11b659d4ad0f6cb68707d151571bfdd86e2a01f7cb9a275b8fee6c99b6",
+      "note": "Strongest-model family comparison plan/result table."
+    },
+    {
+      "category": "documentation",
+      "path": "report/tables/strongest_model_real.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1273,
+      "sha256": "33b937a4fe28d1bbbef524db9b23cc8f95cf15db77069f11b3bca6cf08a57428",
+      "note": "Strongest-model/fallback real-run table."
+    },
+    {
+      "category": "documentation",
+      "path": "report/tables/strongest_model_smoke.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1289,
+      "sha256": "a561fa62b88ba1b3852969d696c9ceb6f390c2c923099c65762cf93809de7dde",
+      "note": "Strongest-model runtime smoke table."
+    },
+    {
+      "category": "documentation",
+      "path": "docs/literature_review.md",
+      "required": true,
+      "exists": true,
+      "bytes": 3820,
+      "sha256": "836bfd511b0ffa93859d2ba8cd0400d39fee598b0180a6dd240340857e248ac5",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/project_handoff.md",
+      "required": true,
+      "exists": true,
+      "bytes": 8890,
+      "sha256": "ef5be63e5deb38d3b82ecb3926a6dabc67393d05e05569e2c332c83a70d01d91",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/completion_audit.md",
+      "required": true,
+      "exists": true,
+      "bytes": 8773,
+      "sha256": "c8a4df67723215cee36a9d6104c14d232aec9776cb23ee80236fe07475171ac9",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/final_deliverable_audit.md",
+      "required": true,
+      "exists": true,
+      "bytes": 12962,
+      "sha256": "860dbf82dee3cbcd2b71e2f80d95f641adc9c517bbf5a04d1e2775bd0f86200a",
+      "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/final_gate_report.md",
+      "required": true,
+      "exists": true,
+      "bytes": 4895,
+      "sha256": "468b744cfb6594ca63dbeb02ed7d7303feb67691da3dde56c74e7d6088030074",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/README.md",
+      "required": true,
+      "exists": true,
+      "bytes": 5889,
+      "sha256": "e952ca8e83bdb8a353a7939b3f2e0619cddad193a4a9ae5f435dfd96d6f4fc9d",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/QUICKSTART.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1702,
+      "sha256": "e708e91d307b147ff40e6092336646f225a2343936f8806f6e40644094f4165c",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/rubric.md",
+      "required": true,
+      "exists": true,
+      "bytes": 3103,
+      "sha256": "fddf296b4fd301a0addd103396b9448b3e60b2b36e7c6f5c09ad0904ad37d082",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/subset12_20260614/human_audit_sample.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 109331,
+      "sha256": "b60649717a4ef0db4e729300f4cec120e228c5f45af7ed7f907752b1a43220d4",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/subset12_20260614/human_audit_blind.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 104067,
+      "sha256": "69ece9690d52fc95783ecad4751ac2daf6e22b0635dda8a1f51f187b2f251fbb",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/subset12_20260614/human_audit_answer_key.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 10249,
+      "sha256": "2791e069e734772b3f1a3b2bd478176443285f63d308a8ee4b2024439133bf4b",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/subset12_20260614/human_audit_progress.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1258,
+      "sha256": "49bb5fe3cf414e575d01f26e528e1337501ff624b64e224232956047e59bbc2b",
+      "note": ""
+    },
+    {
+      "category": "human_audit",
+      "path": "docs/human_audit/subset12_20260614/human_audit_agreement.md",
+      "required": true,
+      "exists": true,
+      "bytes": 874,
+      "sha256": "32973461e19d97ad58c4af53ded52c98b2e8d32d581bd5cdc497c95adfa90ba5",
+      "note": "80 labels completed; agreement report generated."
+    },
+    {
+      "category": "skill",
+      "path": "skills/tikz-constraint-harness/SKILL.md",
+      "required": true,
+      "exists": true,
+      "bytes": 3977,
+      "sha256": "df6325e34918a3b187d1ddd217bd2496b8d1aba904594e6ad1eab99d3d0048c7",
+      "note": ""
+    },
+    {
+      "category": "skill",
+      "path": "skills/tikz-constraint-harness/references/texample_pattern_index.jsonl",
+      "required": true,
+      "exists": true,
+      "bytes": 31987,
+      "sha256": "538f68eb65aad3bc76d443845495e07b4bfc56fe8b237f6558dde6b6a46fb639",
+      "note": ""
+    },
+    {
+      "category": "skill",
+      "path": "skills/tikz-constraint-harness/references/texample_full_index.jsonl",
+      "required": true,
+      "exists": true,
+      "bytes": 87333,
+      "sha256": "6d0c4a73ba3cf43165789e96f76ce4489a669ad4bdc8becec5807cce835a40cd",
+      "note": ""
+    },
+    {
+      "category": "skill",
+      "path": "skills/tikz-constraint-harness/references/workflows.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2970,
+      "sha256": "dc5dec999359c0f60ad83e17a6a31c649c553c3dc4058aa32e0a51c33c854e15",
+      "note": ""
+    },
+    {
+      "category": "skill",
+      "path": "skills/tikz-constraint-harness/references/agent_roles.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2385,
+      "sha256": "d9a4738c6134abf17c82bfb7fbec19b7e66cd774382d5731d751eae377fc128f",
+      "note": ""
+    },
+    {
+      "category": "skill",
+      "path": "skills/tikz-constraint-harness/references/error_taxonomy_repair.md",
+      "required": true,
+      "exists": true,
+      "bytes": 2368,
+      "sha256": "d7502348b6acf8aa75b3cd95e45ecaf5eaf63f7d65de63ef2717d80f6249ac82",
+      "note": ""
+    },
+    {
+      "category": "gate",
+      "path": "docs/final_deliverable_audit.json",
+      "required": true,
+      "exists": true,
+      "bytes": 21039,
+      "sha256": "58878eb4923d737695654733aa56849141d24b7a2d93aec404f2222301258050",
+      "note": ""
+    },
+    {
+      "category": "gate",
+      "path": "docs/final_gate_report.json",
+      "required": true,
+      "exists": true,
+      "bytes": 5214,
+      "sha256": "ccfac34b09c7d0c3971278eb812e0efe7ccb49aa92b97adf18e24c482f316256",
+      "note": ""
+    },
+    {
+      "category": "slides",
+      "path": "slides/big_end_final_ppt_ppt169_20260614/exports/big_end_final_ppt_20260614_225739.pptx",
+      "required": true,
+      "exists": true,
+      "bytes": 2539407,
+      "sha256": "a8edcf8da5affa176249ffaf5ef8270fd4d6a62e7bfc8e468da86c3cac506846",
+      "note": "Latest timestamped editable PPTX export."
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/ablation_subset12_results.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 538,
+      "sha256": "8e892e78ff5d49569f42dee16462ec728343ddee4f8e080b576815c70cd2cf58",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/full36_full_harness_results.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 538,
+      "sha256": "6a7b07c0ee84e1f0431552a495ba781866f0e1ab527b776c1ec93c738fd8460c",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/main_full36_results.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 566,
+      "sha256": "1cd3a172d76ff8cd02543f809f365b21e579212ecf40e72e6ecdfb7f8869ed78",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/main_subset12_results.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 566,
+      "sha256": "02f4d0f151ce7743c78b6bb6123c368e6272535902bc832a4df5498d4bdd3210",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/model_compare_subset12_common.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 394,
+      "sha256": "2009e49ff48b05de2c43ff51acddc46b1353a73df6c5f24dbe3a4c6920fe8b98",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/model_compare_subset12_full.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 396,
+      "sha256": "f9b39524a05de70c89dfb2d0ff5293b0bc26ed0c03fa817152b7177827a56f47",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/model_compare_subset12_summary.md",
+      "required": true,
+      "exists": true,
+      "bytes": 896,
+      "sha256": "2c92b7c6d6be198bbed3b0082e069340064836545b5f29818ef569c13a732dea",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/probe_summary.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 631,
+      "sha256": "5fb5518a06c9822df253a02990975f87fc0cf4dedced59661bbf7d8cf9b4de29",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/result_summary.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1338,
+      "sha256": "feaf4b1e295f1d7e8d9d81b50c280ba5195ed82e5c3405b7e00ecc3f178f2583",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/result_summary_full36.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1344,
+      "sha256": "0fdd4a2ee34ba0e2ae46488de9d4e01dfcf09c39dee9b3a05ac53a036b711c59",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/result_summary_subset12.md",
+      "required": true,
+      "exists": true,
+      "bytes": 1377,
+      "sha256": "2c129c50a9ed228f0a71c75ba937a023768d4bafe39ae7bd3f78b5a9dbed7aa5",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/selector_oracle.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 527,
+      "sha256": "e9403ea190b411950fd3485f9281d601245f1ca7b4e81f6fa4fa057e8ed80ccc",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/strongest_model_compare.json",
+      "required": true,
+      "exists": true,
+      "bytes": 1636,
+      "sha256": "9a24db089ca58d2bb350bd08b3302f8aac3f1565f86f87943313e40f6ed5d51e",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/strongest_model_compare.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 453,
+      "sha256": "9e7abbefbbd0b9b7e3258102ff9b5e679e95516e1edaf68086ea79ab16c2959b",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/strongest_model_real.json",
+      "required": true,
+      "exists": true,
+      "bytes": 2167,
+      "sha256": "31757dcdcf97ff4ba23caed7bb511e56180dbe50ec02f098b2c9f81ebcc2f41b",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/strongest_model_real.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 842,
+      "sha256": "c616ee50fd65faabb835c994141560ba812744d8c9f32539d82253a6eb93b5d7",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/strongest_model_smoke.json",
+      "required": true,
+      "exists": true,
+      "bytes": 1866,
+      "sha256": "d5f18a4e18d7c2566e7f63dcb25f7036e60600e29c0e8a4280d685b7b2d20fbb",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/strongest_model_smoke.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 834,
+      "sha256": "ce03bd9f8e16ea928db4d50a573344e85a4cffe7ce7f08c9b098619bb5cf4e28",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_full36_20260614/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 29009,
+      "sha256": "605a2074d5bd14e6e31d3eefecc70b27e6fc35f066ebad300a02ad5301c762b9",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_full36_20260614/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 107843,
+      "sha256": "afcb07519632efd854e500fa1fa4ed269860ed9f1fb9ca428cf75437ce03d5de",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_full36_20260614/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 290,
+      "sha256": "1ae58f74b68a9f6740a0d5d57300591b5738cecdb7162a8d759be1cbf9d34b49",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_subset12_20260614/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 8175,
+      "sha256": "e6f582660ac9b42d22026601c61c94ea7cc6ad7bf8dcb4e73d9d0c87d3d9d9e2",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_subset12_20260614/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 29913,
+      "sha256": "2f20f7204726bfa40096434cc5687459ae92cff643794d9cf964ae39490df59f",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_subset12_20260614/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 283,
+      "sha256": "ad1a92ab18026b3be5bca595792dae0a60b00a7b50dba3a55b4eddab6687de01",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_subset12_plan_20260614/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 1860,
+      "sha256": "761912e7c8af4ae6c2452bfb13fa3fe65be62545aff99676429ca5b2b851e611",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_subset12_plan_20260614/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 6002,
+      "sha256": "11b090d647edd02d0dcae9c3dc65aad5af9a9c40c9070d78246199f28f16af91",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/main_subset12_plan_20260614/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 302,
+      "sha256": "0c1fb6d46e70e8b0cfd19309df7845714d66473dcc37f46ff16542482f441ff9",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/ablation_subset12_20260614/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 8690,
+      "sha256": "5ae4775c43d3cf3defb5bd13e55c52d103fc284b9edc04d0813da37568e1619e",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/ablation_subset12_20260614/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 30568,
+      "sha256": "2e065322e17b9b9de2a7a53853089709bc8734c1f372ca3962da9f019899662c",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/ablation_subset12_20260614/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 1268,
+      "sha256": "2155eb47a8657dba9c744dbdcca14a0f9412cb5d9fc7809de3342a2585cddc23",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/model_compare_deepseek_subset12_20260614/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 1976,
+      "sha256": "87dbee518ffbb2e256a5d42dc952f595f2ee5fbc493a8509129255454ab4ae09",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/model_compare_deepseek_subset12_20260614/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 6090,
+      "sha256": "7527f9d93004d829b43dc1afec77756adc8524aa1dcbf2d2c86b6ad5917141ee",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/model_compare_deepseek_subset12_20260614/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 320,
+      "sha256": "0346664af340fb3b062cf0e5a70e6841b5a65e2e90601d91549a8e9860354b6b",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/model_compare_claude_subset12_20260614/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 991,
+      "sha256": "69e37a431b8a523e9de6a76b61b7b592691f7e6e640dec2f4ddf7036866a853a",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/model_compare_claude_subset12_20260614/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 2592,
+      "sha256": "3770880d3dca4befd75aff74cc5e29bb901a50aa806d79164fdf3646ec537027",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/smoke_full90_tasks_20260614/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 7289,
+      "sha256": "ddcc41816e70a6421ac5b4cbac402f3679ea60b1d3cffd5e620da4388c0a55de",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/smoke_full90_tasks_20260614/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 43185,
+      "sha256": "d1f017023dd232c8019e44051b79d19e12ecddd9fee7d2f2195ca4b3a60eb668",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/smoke_full90_tasks_20260614/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 294,
+      "sha256": "79534cb33c252ac8bfa6305a62ee13f067c96756fb793ea0c823f27a926f3075",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/__init__.py",
+      "required": true,
+      "exists": true,
+      "bytes": 144,
+      "sha256": "94e6705f55ca4bb366ce8c0b1d5e301022a81d825956f5832fe038f3c35394b4",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/case_loader.py",
+      "required": true,
+      "exists": true,
+      "bytes": 921,
+      "sha256": "2059132e151df37bdf7f10780f71f7594c1a2df56ccccd2afdd38b327919819e",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/image_metrics.py",
+      "required": true,
+      "exists": true,
+      "bytes": 5232,
+      "sha256": "a84c257dcb702b69c0fc53551d778af7544fd3263a0cacdc15b1bcffee5801be",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/model_client.py",
+      "required": true,
+      "exists": true,
+      "bytes": 4522,
+      "sha256": "1980f785866328c5f552ffc06bd6df54ebec2f878200104da5a5dfaab73e4b67",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/prompting.py",
+      "required": true,
+      "exists": true,
+      "bytes": 10397,
+      "sha256": "4d13d20a903a8a6d5d66cc4de3f0658e27fefe800246726b76c4587c389ba3a7",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/render.py",
+      "required": true,
+      "exists": true,
+      "bytes": 2727,
+      "sha256": "90f13bc295314761d573d72afe364dee85ec0d6bf04c4a89d5e1e103b64b5e0b",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/schema.py",
+      "required": true,
+      "exists": true,
+      "bytes": 3620,
+      "sha256": "b3be1a655afd59b014375a92a5abad0878dbec0026150875655f4edaa9689a63",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/skill_retriever.py",
+      "required": true,
+      "exists": true,
+      "bytes": 3487,
+      "sha256": "365fbe2fa35681d3e917be24ffab01f1475ae91c088f6f769d41da96112505c4",
+      "note": ""
+    },
+    {
+      "category": "harness",
+      "path": "harness/verifier.py",
+      "required": true,
+      "exists": true,
+      "bytes": 1271,
+      "sha256": "01dc5c35bae1c0ed08239fe771cc524a2061d534b04de0efe6e5b4da48c42b68",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/aggregate_runs.py",
+      "required": true,
+      "exists": true,
+      "bytes": 3100,
+      "sha256": "57b419233d6c4189e1aca90d73bdda36bb5b51091b45b21c9dd63580560e4602",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/analyze_human_audit.py",
+      "required": true,
+      "exists": true,
+      "bytes": 4537,
+      "sha256": "e70d75730b0f60e39bb80320a887d0f7eecd3e6a3221975d6b4cbde04c22ba11",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/audit_constraints.py",
+      "required": true,
+      "exists": true,
+      "bytes": 13925,
+      "sha256": "1e9692fa42e51c67ac5e74c67a4bf4dbef9127af710d6a7f2784720c0f33290c",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/audit_final_deliverables.py",
+      "required": true,
+      "exists": true,
+      "bytes": 15777,
+      "sha256": "29484283fd6f82619b945c8220ad9cb4c6bd15f945537dec3a9857d31667e7fc",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_benchmark_manifest.py",
+      "required": true,
+      "exists": true,
+      "bytes": 13874,
+      "sha256": "20b35d151d518aaf8db99aacdcfa9faa926fd6633e3653af2c95ad9bfd42fac3",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_human_audit_sample.py",
+      "required": true,
+      "exists": true,
+      "bytes": 8456,
+      "sha256": "573bec578fa593c436d23f042d43daf545b79d7fab397f259147c0fb1cb61ce1",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_method_leaderboard.py",
+      "required": true,
+      "exists": true,
+      "bytes": 9124,
+      "sha256": "81469c996c709c4db1656dd41f18612f0580258d66390230f74ca144b7b9d26e",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_model_compare_table.py",
+      "required": true,
+      "exists": true,
+      "bytes": 6521,
+      "sha256": "73064eae7152341ac11d219b918ddda868983ab0a6a2c8bba81c61ce90885ed3",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_probe_analysis.py",
+      "required": true,
+      "exists": true,
+      "bytes": 11612,
+      "sha256": "9357e4566d29800e9ac7fe3793524c2f13fdf0c28964cc6617671470122006cc",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_representative_subset.py",
+      "required": true,
+      "exists": true,
+      "bytes": 1963,
+      "sha256": "0c382700b68a1bbc096d7a00fa6cb4384707b9ea352822201022b7b416fcacb1",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_result_tables.py",
+      "required": true,
+      "exists": true,
+      "bytes": 10319,
+      "sha256": "d6cdd4d0551286b3e2ae952cb5f984fe3f8d5d4ee1b9ff432e1afd3fc06b09f1",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_selector_oracle.py",
+      "required": true,
+      "exists": true,
+      "bytes": 14695,
+      "sha256": "759bb4ecdc8c455a8f167a80b940ff21df51e1738563996bd1866cd9b73f3197",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_strongest_model_compare_table.py",
+      "required": true,
+      "exists": true,
+      "bytes": 6258,
+      "sha256": "4a76224458ebbe6e8a77300a4fec3af6fe81a7668b95c0e9741d15871fa39415",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_strongest_real_table.py",
+      "required": true,
+      "exists": true,
+      "bytes": 5835,
+      "sha256": "c4c968595854792f07d99e3a98c67fe574c8edc300073c3f46aa95ec8620a330",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_strongest_smoke_table.py",
+      "required": true,
+      "exists": true,
+      "bytes": 5759,
+      "sha256": "966611b976bf5ebcf71a2cddbd7ae753a8b5edade8e9e2b0ecc4e89896b5f3a9",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_submission_manifest.py",
+      "required": true,
+      "exists": true,
+      "bytes": 11426,
+      "sha256": "b17e2eca5af665e08ffc83a0c6813c5e547d99473937332665195da7393de4c6",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/build_texample_skill_index.py",
+      "required": true,
+      "exists": true,
+      "bytes": 2985,
+      "sha256": "0cb29a21a2a899f658d3fa181ea7b66ce9d97cf578a7945892f2286e202a1de4",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/check_human_audit_progress.py",
+      "required": true,
+      "exists": true,
+      "bytes": 6464,
+      "sha256": "bfb9d965f00f781bf3c6948506e1ef52a9989cfc10fc4a2bfcc11ca47e1b8272",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/finalize_human_audit.py",
+      "required": true,
+      "exists": true,
+      "bytes": 5782,
+      "sha256": "1ba94ca7ab24dcc7ec6360a575a4c8dbd2449279dd205d8099ff625980560034",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/generate_ppt_images_polo.py",
+      "required": true,
+      "exists": true,
+      "bytes": 7442,
+      "sha256": "eb9e1bb7ebf4d31a5fc9b4a17cc800607ac140bebde22a0001a73744acddfcdb",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/llm_judge_audit.py",
+      "required": true,
+      "exists": true,
+      "bytes": 6873,
+      "sha256": "0d9c06f91484ed28e15a7f699f448e7262727873713bf86a18d6d360e8c4faa4",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/merge_human_blind_audit.py",
+      "required": true,
+      "exists": true,
+      "bytes": 2023,
+      "sha256": "0aa342b677352a9129f357f14b4f542948e9b3a3593ea47c9e40e9d9c4ad5ae1",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/merge_manual_pptx_edits.py",
+      "required": true,
+      "exists": true,
+      "bytes": 9668,
+      "sha256": "e73f5633d7ccc39f154cb08a87e9b7126f4fe3b80b615b675f5611dc96f14104",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/plot_probe_figures.py",
+      "required": true,
+      "exists": true,
+      "bytes": 9108,
+      "sha256": "b3e9d46b8419c991736f9992835f6dbfc6fd46c255253e37128b02837874e992",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/prepare_human_blind_audit.py",
+      "required": true,
+      "exists": true,
+      "bytes": 3981,
+      "sha256": "7220888a02fb29177ae1ad9ef1790d9bde0c7007d034841167bf6e5546b2edec",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/run_benchmark.py",
+      "required": true,
+      "exists": true,
+      "bytes": 12589,
+      "sha256": "3531b9e27b3eb47b2ed3d70e815e52f510e85ec6325d1015bed45a31f9a4920e",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/run_candidate_pool.py",
+      "required": true,
+      "exists": true,
+      "bytes": 4990,
+      "sha256": "7bada5a70d9f748893104ad8946820383f5e6688d77022e1b23d9ae466d406dc",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/run_final_gate.py",
+      "required": true,
+      "exists": true,
+      "bytes": 5381,
+      "sha256": "e5f9acc85429e9b360a17fc487f13737f9f15f0fd9b177420a67614e82712026",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/run_strongest_model_compare.py",
+      "required": true,
+      "exists": true,
+      "bytes": 7600,
+      "sha256": "0a10eee054a562fd4c36a00a5a19f771982972d2a42a0ba251c5c76a64acb712",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/serve_human_audit.py",
+      "required": true,
+      "exists": true,
+      "bytes": 30629,
+      "sha256": "1502b27ee7b52f4cc6ed8bd0085a6b5db97a581ed7e8c2d60f272e6a31d70c61",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/start_human_audit.py",
+      "required": true,
+      "exists": true,
+      "bytes": 1999,
+      "sha256": "814ccc999dc8259b6d31fb31483a16031589c8aa323588921cf400a9ee699a1e",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/bayesian_network.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 746,
+      "sha256": "d22f7e880d8456ebc88656cdfb40a678125b3e743848122496578f121e63c017",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/dense_grid.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 687,
+      "sha256": "2132a352e9fdf10a0bce733c4cf5e4f00c0969ffe5e796b5bbe1d64483b7ad4c",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/feedback_system.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 823,
+      "sha256": "c322b25b04a321c838b98c40b597910e483c6a8ee9cd3d1a2616631a84a8e7b9",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/flowchart_process.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 861,
+      "sha256": "e234acd59a2b680b335624b385c3201b040e38a84d6e9112f64ffe1c7d380b71",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/geometry_angles.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 668,
+      "sha256": "b16584214768f8496d0892eee65c27788f4204f7ef5dc3f023f3d22d7c3aa8f8",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/graph_network.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 678,
+      "sha256": "cddc212c763ee6742d780cbc60ac9c5860159af0d9d703961ef5f93308f99475",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/logic_circuit.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 649,
+      "sha256": "01b070808f0f2c401f28781fe631fa1c75322009a9354c65c7015afaffd97020",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/mindmap_radial.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 486,
+      "sha256": "73554467366d1ec97641686d59c6a767c405a6ef2fa722dcc8847bff78928e4e",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/pgfplots_chart.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 544,
+      "sha256": "0bfe15ac74773478ae400b91d5cba8f1d7ac568630f0b28db729bccc00fa84df",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/revision_overlay.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 895,
+      "sha256": "13864406b8fdbba2e57018a266fb90c2d3cf66cd2ee445db29f6b588f9cf9ad7",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/state_machine.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 598,
+      "sha256": "c41cf7a530a56f675d968f0cf984bb8155107bd0038860363bab9cae20a86343",
+      "note": ""
+    },
+    {
+      "category": "skill_template",
+      "path": "skills/tikz-constraint-harness/templates/tree_hierarchy.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 511,
+      "sha256": "c03d40c696e353c893d218cccc71e6e75dbedd12a9de07acb2844d5e006be16b",
+      "note": ""
+    }
+  ]
+}

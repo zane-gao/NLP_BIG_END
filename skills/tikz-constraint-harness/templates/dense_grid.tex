@@ -1,0 +1,17 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{matrix,fit}
+\begin{document}
+\begin{tikzpicture}[
+  cell/.style={draw, minimum width=9mm, minimum height=8mm, align=center, font=\scriptsize},
+  groupA/.style={fill=blue!10},
+  groupB/.style={fill=orange!12}
+]
+\matrix[matrix of nodes, nodes={cell}, row sep=-\pgflinewidth, column sep=-\pgflinewidth] (m) {
+  |[groupA]| A1 & |[groupA]| A2 & |[groupB]| B1 & |[groupB]| B2 \\
+  |[groupA]| A3 & |[groupA]| A4 & |[groupB]| B3 & |[groupB]| B4 \\
+  C1 & C2 & D1 & D2 \\
+};
+\node[draw, thick, fit=(m-1-1)(m-2-2), label=above:Group A] {};
+\node[draw, thick, fit=(m-1-3)(m-2-4), label=above:Group B] {};
+\end{tikzpicture}
+\end{document}

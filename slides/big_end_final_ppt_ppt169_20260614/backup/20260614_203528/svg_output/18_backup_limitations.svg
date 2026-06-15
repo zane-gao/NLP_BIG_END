@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="trackGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8590C"/>
+      <stop offset="50%" stop-color="#1C7ED6"/>
+      <stop offset="100%" stop-color="#0B7285"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">Backup：局限与后续工作</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">当前已完成真实主实验、多模型代表子集对照和 LLM 约束审计；人工一致性与任务扩展仍需推进。</text>
+  </g>
+  <g id="vertical-list">
+    <line x1="128" y1="190" x2="128" y2="574" stroke="url(#trackGrad)" stroke-width="4" stroke-linecap="round"/>
+    <g id="item-main-run">
+      <circle cx="128" cy="210" r="28" fill="#FFF4E8" stroke="#E8590C" stroke-width="3"/>
+      <text x="128" y="218" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#E8590C">01</text>
+      <rect x="184" y="172" width="984" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="216" y="204" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">扩展到 text/revision 全任务</text>
+      <text x="216" y="232" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">当前主实验覆盖 36 个 image-to-TikZ base cases；修订和纯文本任务仍需补全。</text>
+    </g>
+    <g id="item-audit">
+      <circle cx="128" cy="328" r="28" fill="#EEF7FF" stroke="#1C7ED6" stroke-width="3"/>
+      <text x="128" y="336" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1C7ED6">02</text>
+      <rect x="184" y="290" width="984" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="216" y="322" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">人工复核一致性待补</text>
+      <text x="216" y="350" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">80 项人工样本包已生成；需要填写 human_satisfied 后计算 agreement/kappa。</text>
+    </g>
+    <g id="item-models">
+      <circle cx="128" cy="446" r="28" fill="#EEF7FF" stroke="#1C7ED6" stroke-width="3"/>
+      <text x="128" y="454" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#1C7ED6">03</text>
+      <rect x="184" y="408" width="984" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="216" y="440" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">更大规模多模型与多模态</text>
+      <text x="216" y="468" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">已补 GPT/DeepSeek/Claude 代表子集；多模态图像输入和更多模型仍可扩展。</text>
+    </g>
+    <g id="item-scale">
+      <circle cx="128" cy="564" r="28" fill="#E7F5F7" stroke="#0B7285" stroke-width="3"/>
+      <text x="128" y="572" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">04</text>
+      <rect x="184" y="526" width="984" height="78" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <text x="216" y="558" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">更大规模 TeXample 覆盖</text>
+      <text x="216" y="586" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">417 catalog 已建索引；后续可把更多例图转成可编译模板和细粒度 constraints。</text>
+    </g>
+  </g>
+  <g id="closing-note">
+    <rect x="56" y="628" width="1168" height="34" rx="8" fill="#1D1D1F"/>
+    <text x="84" y="650" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">答辩口径：完整主实验和多模型代表对照已交付；人工一致性和更大任务覆盖作为后续工作。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Limitations are intentionally explicit to keep claims defensible</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">18 / 18</text>
+  </g>
+</svg>

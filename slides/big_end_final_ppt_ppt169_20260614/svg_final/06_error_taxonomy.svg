@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA" />
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">Taxonomy：错误不是只有编译失败</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">把程序可执行和约束满足拆开，避免用 compile pass 误判模型能力。</text>
+  </g>
+  <g id="taxonomy-grid">
+    <g id="tax-compile">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M64,158 H318 A8,8 0 0 1 326,166 V278 A8,8 0 0 1 318,286 H64 A8,8 0 0 1 56,278 V166 A8,8 0 0 1 64,158 Z" />
+      
+  <g transform="translate(78.0, 180.0) scale(1.3333333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M5 7l5 5l-5 5" />
+    <path d="M12 19l7 0" />
+  </g>
+      <text x="124" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">编译/语法错误</text>
+      <text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="78" y="240">库缺失、括号不匹配、</text><text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="78" y="262">undefined control sequence。</text></g>
+    <g id="tax-object">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M364,158 H618 A8,8 0 0 1 626,166 V278 A8,8 0 0 1 618,286 H364 A8,8 0 0 1 356,278 V166 A8,8 0 0 1 364,158 Z" />
+      
+  <g transform="translate(378.0, 180.0) scale(1.3333333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M9 9v-1a3 3 0 0 1 6 0v1" />
+    <path d="M8 9h8a6 6 0 0 1 1 3v3a5 5 0 0 1 -10 0v-3a6 6 0 0 1 1 -3" />
+    <path d="M3 13l4 0" />
+    <path d="M17 13l4 0" />
+    <path d="M12 20l0 -6" />
+    <path d="M4 19l3.35 -2" />
+    <path d="M20 19l-3.35 -2" />
+    <path d="M4 7l3.75 2.4" />
+    <path d="M20 7l-3.75 2.4" />
+  </g>
+      <text x="424" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">对象遗漏/幻觉</text>
+      <text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="378" y="240">少画关键节点，或多画</text><text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="378" y="262">任务里不存在的元素。</text></g>
+    <g id="tax-style">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M664,158 H918 A8,8 0 0 1 926,166 V278 A8,8 0 0 1 918,286 H664 A8,8 0 0 1 656,278 V166 A8,8 0 0 1 664,158 Z" />
+      
+  <g transform="translate(678.0, 180.0) scale(1.3333333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+    <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" />
+    <path d="M10 13l-1 2l1 2" />
+    <path d="M14 13l1 2l-1 2" />
+  </g>
+      <text x="724" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">属性错误</text>
+      <text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="678" y="240">颜色、形状、线型、箭头</text><text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="678" y="262">方向或节点样式错误。</text></g>
+    <g id="tax-spatial">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M964,158 H1216 A8,8 0 0 1 1224,166 V278 A8,8 0 0 1 1216,286 H964 A8,8 0 0 1 956,278 V166 A8,8 0 0 1 964,158 Z" />
+      
+  <g transform="translate(978.0, 180.0) scale(1.3333333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+    <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  </g>
+      <text x="1024" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">空间关系错误</text>
+      <text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="978" y="240">上下左右、包含、对齐、</text><text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="978" y="262">距离和层级关系错位。</text></g>
+    <g id="tax-label">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M64,318 H418 A8,8 0 0 1 426,326 V438 A8,8 0 0 1 418,446 H64 A8,8 0 0 1 56,438 V326 A8,8 0 0 1 64,318 Z" />
+      
+  <g transform="translate(78.0, 340.0) scale(1.3333333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M7 8l-4 4l4 4" />
+    <path d="M17 8l4 4l-4 4" />
+    <path d="M14 4l-4 16" />
+  </g>
+      <text x="124" y="362" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">文本/标签错误</text>
+      <text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="78" y="400">公式、编号、图例、边标签漂移，</text><text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="78" y="422">或 CJK/数学文本处理错误。</text></g>
+    <g id="tax-visual">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M464,318 H818 A8,8 0 0 1 826,326 V438 A8,8 0 0 1 818,446 H464 A8,8 0 0 1 456,438 V326 A8,8 0 0 1 464,318 Z" />
+      
+  <g transform="translate(478.0, 340.0) scale(1.3333333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M3 3v18h18" />
+    <path d="M7 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M17 7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M12 15a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+    <path d="M10.16 10.62l2.34 2.88" />
+    <path d="M15.088 13.328l2.837 -4.586" />
+  </g>
+      <text x="524" y="362" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">复刻相似度不足</text>
+      <text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="478" y="400">整体结构、比例、前景边缘和</text><text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="478" y="422">视觉布局与目标图偏离。</text></g>
+    <g id="tax-revision">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M864,318 H1216 A8,8 0 0 1 1224,326 V438 A8,8 0 0 1 1216,446 H864 A8,8 0 0 1 856,438 V326 A8,8 0 0 1 864,318 Z" />
+      
+  <g transform="translate(878.0, 340.0) scale(1.3333333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M7 21v-6" />
+    <path d="M20 6l-3 -3l-3 3" />
+    <path d="M10 18l-3 3l-3 -3" />
+    <path d="M7 3v2" />
+    <path d="M7 9v2" />
+    <path d="M17 3v6" />
+    <path d="M17 21v-2" />
+    <path d="M17 15v-2" />
+  </g>
+      <text x="924" y="362" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">修订污染</text>
+      <text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="878" y="400">改 A 时破坏 B，局部修订导致</text><text fill="#5C6773" font-size="14" font-family="Microsoft YaHei, Arial, sans-serif" x="878" y="422">全局退化或不变量丢失。</text></g>
+  </g>
+  <g id="intervention-band">
+    <path fill="#1D1D1F" d="M64,500 H1216 A8,8 0 0 1 1224,508 V588 A8,8 0 0 1 1216,596 H64 A8,8 0 0 1 56,588 V508 A8,8 0 0 1 64,500 Z" />
+    
+  <g transform="translate(84.0, 526.0) scale(1.5)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" />
+    <path d="M10 9v6l5 -3l-5 -3" />
+  </g>
+    <text x="140" y="537" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">工程干预路径</text>
+    <text x="140" y="570" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#D9E2EC">
+      Parser 抽约束 → IR 保留对象/关系/样式 → Verifier 定位失败约束 → Repair Agent 局部修复。
+    </text>
+    <path fill="#FFF4E8" d="M984,526 H1146 A18,18 0 0 1 1164,544 V544 A18,18 0 0 1 1146,562 H984 A18,18 0 0 1 966,544 V544 A18,18 0 0 1 984,526 Z" />
+    <text x="1065" y="550" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="700" fill="#E8590C">compile ≠ constraint</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Taxonomy derived from benchmark error analysis and repair design</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">06 / 19</text>
+  </g>
+</svg>

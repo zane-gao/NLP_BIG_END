@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="methodArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#1C7ED6"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">方法：ConstraintWeave 把隐式图形要求织成闭环反馈</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">不是单个 prompt，而是外部约束状态、skill 先验、执行反馈和局部修复的组合。</text>
+  </g>
+  <g id="pipeline">
+    <rect x="56" y="168" width="1168" height="206" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <g id="step-parser">
+      <rect x="86" y="214" width="176" height="104" rx="8" fill="#EEF7FF" stroke="#1C7ED6" stroke-width="1"/>
+      <use data-icon="tabler-outline/file-search" x="106" y="232" width="28" height="28" fill="#1C7ED6" stroke-width="2"/>
+      <text x="150" y="252" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">1. Parse</text>
+      <text x="108" y="286" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">目标图 / 文本 / 修订</text>
+      <text x="108" y="308" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">抽取对象与关系</text>
+    </g>
+    <g id="step-ir">
+      <rect x="306" y="214" width="176" height="104" rx="8" fill="#E7F5F7" stroke="#0B7285" stroke-width="1"/>
+      <use data-icon="tabler-outline/file-database" x="326" y="232" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+      <text x="370" y="252" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">2. IR</text>
+      <text x="328" y="286" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">object / relation</text>
+      <text x="328" y="308" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">style / invariant</text>
+    </g>
+    <g id="step-skill">
+      <rect x="526" y="214" width="176" height="104" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/route" x="546" y="232" width="28" height="28" fill="#1C7ED6" stroke-width="2"/>
+      <text x="590" y="252" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">3. Skill</text>
+      <text x="548" y="286" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">检索图形模式</text>
+      <text x="548" y="308" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">注入结构先验</text>
+    </g>
+    <g id="step-generate">
+      <rect x="746" y="214" width="176" height="104" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/code" x="766" y="232" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+      <text x="810" y="252" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">4. Generate</text>
+      <text x="768" y="286" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">生成候选 TikZ</text>
+      <text x="768" y="308" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">保留约束映射</text>
+    </g>
+    <g id="step-verify">
+      <rect x="966" y="214" width="198" height="104" rx="8" fill="#FFF4E8" stroke="#E8590C" stroke-width="1"/>
+      <use data-icon="tabler-outline/settings-automation" x="986" y="232" width="28" height="28" fill="#E8590C" stroke-width="2"/>
+      <text x="1030" y="252" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">5. Verify + Repair</text>
+      <text x="988" y="286" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">编译、渲染、约束审计</text>
+      <text x="988" y="308" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">只修失败约束</text>
+    </g>
+    <line x1="262" y1="266" x2="306" y2="266" stroke="#1C7ED6" stroke-width="3" marker-end="url(#methodArrow)"/>
+    <line x1="482" y1="266" x2="526" y2="266" stroke="#1C7ED6" stroke-width="3" marker-end="url(#methodArrow)"/>
+    <line x1="702" y1="266" x2="746" y2="266" stroke="#1C7ED6" stroke-width="3" marker-end="url(#methodArrow)"/>
+    <line x1="922" y1="266" x2="966" y2="266" stroke="#1C7ED6" stroke-width="3" marker-end="url(#methodArrow)"/>
+  </g>
+  <g id="state-loop">
+    <rect x="56" y="408" width="550" height="202" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="84" y="442" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">核心状态：Constraint IR</text>
+    <text x="86" y="482" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">{ object: node, edge, label }</text>
+    <text x="86" y="512" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">{ relation: contains, connects, left-of }</text>
+    <text x="86" y="542" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">{ invariant: preserve unchanged region }</text>
+    <rect x="84" y="566" width="476" height="28" rx="6" fill="#E7F5F7"/>
+    <text x="322" y="586" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#0B7285">把“我要一张图”改写成“哪些约束必须成立”</text>
+  </g>
+  <g id="why-works">
+    <rect x="646" y="408" width="578" height="202" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="674" y="442" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="23" font-weight="800" fill="#1D1D1F">为什么能修复 projection gap</text>
+    <g id="why-1">
+      <circle cx="686" cy="480" r="6" fill="#1C7ED6"/>
+      <text x="704" y="486" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#1D1D1F">外部状态替代模型隐式记忆，降低长程绑定丢失。</text>
+    </g>
+    <g id="why-2">
+      <circle cx="686" cy="522" r="6" fill="#0B7285"/>
+      <text x="704" y="528" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#1D1D1F">模板与 skill 给出坐标系、布局和库使用的结构先验。</text>
+    </g>
+    <g id="why-3">
+      <circle cx="686" cy="564" r="6" fill="#E8590C"/>
+      <text x="704" y="570" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#1D1D1F">执行反馈把 token-level 生成错误接回可观测世界。</text>
+    </g>
+    <path d="M1110,562 C1178,548 1188,474 1124,456" fill="none" stroke="#E8590C" stroke-width="3" stroke-dasharray="7,5" marker-end="url(#methodArrow)"/>
+    <text x="1098" y="594" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#E8590C">repair loop</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">ConstraintWeave method: constraint state, structural prior and execution-grounded repair</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">11 / 19</text>
+  </g>
+</svg>

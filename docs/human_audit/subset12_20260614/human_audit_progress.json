@@ -1,0 +1,105 @@
+{
+  "total": 80,
+  "labeled": 80,
+  "unlabeled": 0,
+  "invalid": 0,
+  "true": 0,
+  "false": 80,
+  "progress": 1.0,
+  "notes_filled": 0,
+  "labeled_notes_filled": 0,
+  "labeled_note_rate": 0.0,
+  "unlabeled_sample_ids": [],
+  "invalid_labels": [],
+  "by_method": {
+    "ablate_no_compile_feedback": {
+      "labeled": 6,
+      "false": 6,
+      "total": 6
+    },
+    "ablate_no_ir": {
+      "labeled": 8,
+      "false": 8,
+      "total": 8
+    },
+    "ablate_no_local_repair": {
+      "labeled": 9,
+      "false": 9,
+      "total": 9
+    },
+    "ablate_no_render_verification": {
+      "labeled": 9,
+      "false": 9,
+      "total": 9
+    },
+    "ablate_no_skill": {
+      "labeled": 7,
+      "false": 7,
+      "total": 7
+    },
+    "compile_feedback": {
+      "labeled": 11,
+      "false": 11,
+      "total": 11
+    },
+    "direct": {
+      "labeled": 6,
+      "false": 6,
+      "total": 6
+    },
+    "full_harness": {
+      "labeled": 7,
+      "false": 7,
+      "total": 7
+    },
+    "ir_skill": {
+      "labeled": 7,
+      "false": 7,
+      "total": 7
+    },
+    "strong_prompt": {
+      "labeled": 10,
+      "false": 10,
+      "total": 10
+    }
+  },
+  "by_layer": {
+    "geometry": {
+      "labeled": 15,
+      "false": 15,
+      "total": 15
+    },
+    "object": {
+      "labeled": 15,
+      "false": 15,
+      "total": 15
+    },
+    "relation": {
+      "labeled": 14,
+      "false": 14,
+      "total": 14
+    },
+    "style": {
+      "labeled": 20,
+      "false": 20,
+      "total": 20
+    },
+    "text": {
+      "labeled": 16,
+      "false": 16,
+      "total": 16
+    }
+  },
+  "by_constraint_kind": {
+    "target": {
+      "labeled": 36,
+      "false": 36,
+      "total": 36
+    },
+    "unchanged": {
+      "labeled": 44,
+      "false": 44,
+      "total": 44
+    }
+  }
+}

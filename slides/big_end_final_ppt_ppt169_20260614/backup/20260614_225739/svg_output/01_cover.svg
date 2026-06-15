@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="coverScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="54%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B7285"/>
+      <stop offset="100%" stop-color="#1C7ED6"/>
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <image href="../images/cover_constraint_corruption.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#coverScrim)"/>
+  </g>
+  <g id="title-block">
+    <rect x="56" y="84" width="126" height="34" rx="17" fill="#E7F5F7" stroke="#0B7285" stroke-width="1"/>
+    <text x="80" y="107" font-family="Consolas, Courier New, monospace" font-size="15" font-weight="700" fill="#0B7285">FINAL PROJECT</text>
+    <text x="56" y="190" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="48" font-weight="800" fill="#1D1D1F">
+      <tspan x="56" dy="0">面向 TikZ 图形生成与</tspan>
+      <tspan x="56" dy="62">复刻修订的约束腐化评测</tspan>
+      <tspan x="56" dy="62">与 Harness 缓解</tspan>
+    </text>
+    <rect x="56" y="407" width="480" height="4" rx="2" fill="url(#titleGradient)"/>
+    <text x="56" y="462" font-family="Microsoft YaHei, Arial, sans-serif" font-size="24" font-weight="600" fill="#0B7285">
+      Benchmark · Taxonomy · Metrics · Harness · Root Cause
+    </text>
+    <text x="56" y="508" font-family="Microsoft YaHei, Arial, sans-serif" font-size="19" fill="#5C6773">
+      <tspan x="56" dy="0">从 CLI Agent 长上下文记忆腐化出发，收缩到可执行、</tspan>
+      <tspan x="56" dy="30">可渲染、可审计的 TikZ 图形约束遵循问题。</tspan>
+    </text>
+  </g>
+  <g id="evidence-strip">
+    <rect x="56" y="594" width="760" height="54" rx="8" fill="#F6F8FA" stroke="#D9E2EC" stroke-width="1"/>
+    <g id="strip-item-1">
+      <use data-icon="tabler-outline/database" x="82" y="608" width="24" height="24" fill="#1C7ED6" stroke-width="2"/>
+      <text x="116" y="627" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">36 base cases</text>
+    </g>
+    <g id="strip-item-2">
+      <use data-icon="tabler-outline/checklist" x="260" y="608" width="24" height="24" fill="#1C7ED6" stroke-width="2"/>
+      <text x="294" y="627" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">90 tasks</text>
+    </g>
+    <g id="strip-item-3">
+      <use data-icon="tabler-outline/settings-automation" x="410" y="608" width="24" height="24" fill="#0B7285" stroke-width="2"/>
+      <text x="444" y="627" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">Full harness</text>
+    </g>
+    <g id="strip-item-4">
+      <use data-icon="tabler-outline/brain" x="590" y="608" width="24" height="24" fill="#E8590C" stroke-width="2"/>
+      <text x="624" y="627" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">Projection gap</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">NLP 课程结题 · 2026-06-14</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">01 / 19</text>
+  </g>
+</svg>

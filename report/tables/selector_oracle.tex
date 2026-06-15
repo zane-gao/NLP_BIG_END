@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+系统 & 样例数 & 综合分 & 编译率 & 渲染率 & CSR & RPR \\
+\midrule
+Oracle upper bound & 12 & 0.9386 & 1.0000 & 1.0000 & 1.0000 & 1.0000 \\
+Best single (plan\_then\_code) & 12 & 0.8385 & 0.9167 & 1.0000 & 0.8167 & 0.9167 \\
+\bottomrule
+\end{tabular}
+
+\par\smallskip\noindent\footnotesize{注：Oracle upper bound 为后验逐样例上界，使用 outcome metrics 选最优结果，不能作为可部署方法；它只用于估计未来无泄漏 ConstraintRouter 的潜在空间。}

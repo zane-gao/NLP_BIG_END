@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="topBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B7285" />
+      <stop offset="100%" stop-color="#1C7ED6" />
+    </linearGradient>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="0" width="1280" height="164" fill="url(#topBand)" />
+    <rect x="0" y="164" width="1280" height="488" fill="#F6F8FA" />
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF">贡献：一个可复现的约束腐化研究闭环</text>
+    <text x="56" y="112" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" fill="#E7F5F7">benchmark、taxonomy、metrics、harness、TikZ skill 和 root-cause probes 形成结题主线。</text>
+  </g>
+  <g id="contribution-grid">
+    <g id="contrib-benchmark">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M64,198 H408 A8,8 0 0 1 416,206 V328 A8,8 0 0 1 408,336 H64 A8,8 0 0 1 56,328 V206 A8,8 0 0 1 64,198 Z" />
+      
+  <g transform="translate(82.0, 222.0) scale(1.4166666666666667)" fill="none" stroke="#1C7ED6" stroke-width="2">
+    <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+    <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+    <path d="M4 12v6a8 3 0 0 0 16 0v-6" />
+  </g>
+      <text x="132" y="246" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Benchmark</text>
+      <text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="82" y="286">36 base cases，90 tasks；</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="82" y="310">覆盖生成、复刻和修订。</text></g>
+    <g id="contrib-taxonomy">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M468,198 H812 A8,8 0 0 1 820,206 V328 A8,8 0 0 1 812,336 H468 A8,8 0 0 1 460,328 V206 A8,8 0 0 1 468,198 Z" />
+      
+  <g transform="translate(486.0, 222.0) scale(1.4166666666666667)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M12 9v4" />
+    <path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" />
+    <path d="M12 16h.01" />
+  </g>
+      <text x="536" y="246" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Taxonomy</text>
+      <text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="486" y="286">7 类错误，把编译失败与</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="486" y="310">约束失败明确区分。</text></g>
+    <g id="contrib-metrics">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M872,198 H1216 A8,8 0 0 1 1224,206 V328 A8,8 0 0 1 1216,336 H872 A8,8 0 0 1 864,328 V206 A8,8 0 0 1 872,198 Z" />
+      
+  <g transform="translate(890.0, 222.0) scale(1.4166666666666667)" fill="none" stroke="#1C7ED6" stroke-width="2">
+    <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
+    <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
+    <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
+    <path d="M4 20h14" />
+  </g>
+      <text x="940" y="246" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Metrics</text>
+      <text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="890" y="286">CSR/RPR 为主指标；视觉</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="890" y="310">指标作为渲染证据。</text></g>
+    <g id="contrib-harness">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M64,368 H408 A8,8 0 0 1 416,376 V498 A8,8 0 0 1 408,506 H64 A8,8 0 0 1 56,498 V376 A8,8 0 0 1 64,368 Z" />
+      
+  <g transform="translate(82.0, 392.0) scale(1.4166666666666667)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" />
+    <path d="M10 9v6l5 -3l-5 -3" />
+  </g>
+      <text x="132" y="416" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">ConstraintWeave</text>
+      <text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="82" y="456">Parser、IR、skill、compile、</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="82" y="480">render、verifier、repair。</text></g>
+    <g id="contrib-skill">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M468,368 H812 A8,8 0 0 1 820,376 V498 A8,8 0 0 1 812,506 H468 A8,8 0 0 1 460,498 V376 A8,8 0 0 1 468,368 Z" />
+      
+  <g transform="translate(486.0, 392.0) scale(1.4166666666666667)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+    <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" />
+    <path d="M10 13l-1 2l1 2" />
+    <path d="M14 13l1 2l-1 2" />
+  </g>
+      <text x="536" y="416" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">TikZ Skill</text>
+      <text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="486" y="456">36 pattern index，417 catalog，</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="486" y="480">12 compile-validated templates。</text></g>
+    <g id="contrib-probe">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M872,368 H1216 A8,8 0 0 1 1224,376 V498 A8,8 0 0 1 1216,506 H872 A8,8 0 0 1 864,498 V376 A8,8 0 0 1 872,368 Z" />
+      
+  <g transform="translate(890.0, 392.0) scale(1.4166666666666667)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M5 21h14" />
+    <path d="M6 18h2" />
+    <path d="M7 18v3" />
+    <path d="M9 11l3 3l6 -6l-3 -3l-6 6" />
+    <path d="M10.5 12.5l-1.5 1.5" />
+    <path d="M17 3l3 3" />
+    <path d="M12 21a6 6 0 0 0 3.715 -10.712" />
+  </g>
+      <text x="940" y="416" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">Root-cause Probes</text>
+      <text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="890" y="456">用探针检验 projection gap，</text><text fill="#5C6773" font-size="15" font-family="Microsoft YaHei, Arial, sans-serif" x="890" y="480">解释 harness 为什么有效。</text></g>
+  </g>
+  <g id="status">
+    <path fill="#1D1D1F" d="M64,548 H1216 A8,8 0 0 1 1224,556 V602 A8,8 0 0 1 1216,610 H64 A8,8 0 0 1 56,602 V556 A8,8 0 0 1 64,548 Z" />
+    
+  <g transform="translate(84.0, 564.0) scale(1.25)" fill="none" stroke="#2F9E44" stroke-width="2">
+    <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+    <path d="M9 12l2 2l4 -4" />
+  </g>
+    <text x="126" y="585" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">已交付工程闭环；真实 API 主实验和 CSR/RPR 审计结果会作为最终数值补入报告与 P10-P12。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Contribution summary grounded in dataset, experiments, report and presentation evidence</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">15 / 19</text>
+  </g>
+</svg>

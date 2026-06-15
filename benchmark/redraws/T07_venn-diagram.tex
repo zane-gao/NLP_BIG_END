@@ -1,0 +1,22 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[every node/.style={font=\scriptsize}]
+  \draw[rounded corners,gray!75] (-2.5,-1.75) rectangle (2.5,1.9);
+  \begin{scope}[blend group=screen]
+    \fill[red!55,opacity=.55] (-.85,0) circle (1.28);
+    \fill[green!55,opacity=.55] (.85,0) circle (1.28);
+    \fill[blue!55,opacity=.55] (0,.92) circle (1.28);
+  \end{scope}
+  \draw (-.85,0) circle (1.28); \draw (.85,0) circle (1.28); \draw (0,.92) circle (1.28);
+  \node at (-1.55,-1.05) {$A$}; \node at (1.55,-1.05) {$B$}; \node at (0,1.9) {$C$};
+  \node at (2.2,1.55) {$U$}; \node at (0,.35) {$A\cap B\cap C$};
+\end{tikzpicture}
+
+\end{document}

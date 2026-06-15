@@ -1,0 +1,22 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[entity/.style={draw,rectangle,fill=blue!8,minimum width=1.35cm,minimum height=.55cm,font=\scriptsize},rel/.style={draw,diamond,aspect=2,fill=orange!12,font=\scriptsize},attr/.style={draw,ellipse,fill=green!8,font=\tiny},line/.style={line width=.5pt}]
+  \node[entity] (student) at (-2,0) {Student};
+  \node[rel] (enroll) at (0,0) {Enrolls};
+  \node[entity] (course) at (2,0) {Course};
+  \node[attr] (sid) at (-3,1) {sid}; \node[attr] (name) at (-2,1.25) {name}; \node[attr] (grade) at (0,-1.25) {grade};
+  \node[attr] (cid) at (3,1) {cid}; \node[attr] (title) at (2,1.25) {title};
+  \draw[line] (student) -- node[above,font=\tiny]{N} (enroll) -- node[above,font=\tiny]{M} (course);
+  \foreach \a in {sid,name}{\draw[line] (student) -- (\a);}
+  \draw[line] (enroll) -- (grade);
+  \foreach \a in {cid,title}{\draw[line] (course) -- (\a);}
+\end{tikzpicture}
+
+\end{document}

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA" />
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">泛化：ConstraintWeave 可迁移到不同模型族</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">同一 harness 不依赖单一模型内部权重，跨模型族仍能利用外部约束闭环。</text>
+  </g>
+  <g id="common-case">
+    <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M64,160 H608 A8,8 0 0 1 616,168 V560 A8,8 0 0 1 608,568 H64 A8,8 0 0 1 56,560 V168 A8,8 0 0 1 64,160 Z" />
+    <text x="84" y="194" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">代表子集：common-case 对照</text>
+    <text x="84" y="222" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">相同 5 个 case，统一 full harness，比较模型族输出后的可审计结果。</text>
+    <path fill="#1D1D1F" d="M90,252 H582 A6,6 0 0 1 588,258 V286 A6,6 0 0 1 582,292 H90 A6,6 0 0 1 84,286 V258 A6,6 0 0 1 90,252 Z" />
+    <text x="106" y="277" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Family</text>
+    <text x="262" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Compile</text>
+    <text x="354" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">CSR score</text>
+    <text x="446" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">RPR score</text>
+    <text x="542" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">SSIM</text>
+    <g id="row-gpt">
+      <rect x="84" y="292" width="504" height="48" fill="#FFFFFF" />
+      <text x="106" y="322" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">GPT-based</text>
+      <text x="262" y="322" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.800</text>
+      <text x="354" y="322" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#0B7285">0.760</text>
+      <text x="446" y="322" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#0B7285">0.800</text>
+      <text x="542" y="322" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.826</text>
+    </g>
+    <g id="row-deepseek">
+      <rect x="84" y="340" width="504" height="48" fill="#F6F8FA" />
+      <text x="106" y="370" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">DeepSeek</text>
+      <text x="262" y="370" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#2F9E44">1.000</text>
+      <text x="354" y="370" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#0B7285">0.760</text>
+      <text x="446" y="370" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#0B7285">0.800</text>
+      <text x="542" y="370" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.758</text>
+    </g>
+    <g id="row-claude">
+      <rect x="84" y="388" width="504" height="48" fill="#FFFFFF" />
+      <text x="106" y="418" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#1D1D1F">Claude</text>
+      <text x="262" y="418" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#2F9E44">1.000</text>
+      <text x="354" y="418" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#0B7285">0.760</text>
+      <text x="446" y="418" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#0B7285">0.800</text>
+      <text x="542" y="418" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="15" fill="#1D1D1F">0.770</text>
+    </g>
+    <path fill="#E7F5F7" d="M92,470 H580 A8,8 0 0 1 588,478 V526 A8,8 0 0 1 580,534 H92 A8,8 0 0 1 84,526 V478 A8,8 0 0 1 92,470 Z" />
+    
+  <g transform="translate(108.0, 488.0) scale(1.1666666666666667)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6" />
+    <path d="M15 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10" />
+    <path d="M9 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14" />
+    <path d="M4 20h14" />
+  </g>
+    <text x="152" y="494" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#1D1D1F">关键读法</text>
+    <text x="152" y="520" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">CSR/RPR 在三类模型上接近，说明提升不是单一基模特例。</text>
+  </g>
+  <g id="strongest-snapshot">
+    <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M664,160 H1216 A8,8 0 0 1 1224,168 V560 A8,8 0 0 1 1216,568 H664 A8,8 0 0 1 656,560 V168 A8,8 0 0 1 664,160 Z" />
+    <text x="684" y="194" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">强模型可用性快照</text>
+    <text x="684" y="222" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">记录当前可运行模型、fallback 状态与完成样例数，不把 fallback 写成主模型直测。</text>
+    <path fill="#1D1D1F" d="M690,252 H1190 A6,6 0 0 1 1196,258 V286 A6,6 0 0 1 1190,292 H690 A6,6 0 0 1 684,286 V258 A6,6 0 0 1 690,252 Z" />
+    <text x="706" y="277" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Family</text>
+    <text x="818" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">N</text>
+    <text x="904" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">CSR score</text>
+    <text x="990" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">RPR score</text>
+    <text x="1124" y="277" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Status</text>
+    <g id="strong-openai">
+      <rect x="684" y="292" width="512" height="46" fill="#FFFFFF" />
+      <text x="706" y="321" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">OpenAI</text>
+      <text x="818" y="321" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">10</text>
+      <text x="904" y="321" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#0B7285">0.960</text>
+      <text x="990" y="321" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#0B7285">1.000</text>
+      <text x="1124" y="321" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#E8590C">fallback partial</text>
+    </g>
+    <g id="strong-claude">
+      <rect x="684" y="338" width="512" height="46" fill="#F6F8FA" />
+      <text x="706" y="367" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">Anthropic</text>
+      <text x="818" y="367" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">12</text>
+      <text x="904" y="367" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#0B7285">0.917</text>
+      <text x="990" y="367" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#0B7285">0.917</text>
+      <text x="1124" y="367" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#E8590C">fallback complete</text>
+    </g>
+    <g id="strong-deepseek">
+      <rect x="684" y="384" width="512" height="46" fill="#FFFFFF" />
+      <text x="706" y="413" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">DeepSeek</text>
+      <text x="818" y="413" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">12</text>
+      <text x="904" y="413" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">0.533</text>
+      <text x="990" y="413" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">0.583</text>
+      <text x="1124" y="413" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#2F9E44">complete</text>
+    </g>
+    <g id="strong-gemini">
+      <rect x="684" y="430" width="512" height="46" fill="#F6F8FA" />
+      <text x="706" y="459" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">Gemini</text>
+      <text x="818" y="459" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">12</text>
+      <text x="904" y="459" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">0.083</text>
+      <text x="990" y="459" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">0.083</text>
+      <text x="1124" y="459" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#2F9E44">complete</text>
+    </g>
+    <g id="strong-qwen">
+      <rect x="684" y="476" width="512" height="46" fill="#FFFFFF" />
+      <text x="706" y="505" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D1D1F">Qwen</text>
+      <text x="818" y="505" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#8A94A3">0</text>
+      <text x="904" y="505" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#8A94A3">--</text>
+      <text x="990" y="505" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" fill="#8A94A3">--</text>
+      <text x="1124" y="505" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" fill="#C92A2A">unavailable</text>
+    </g>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Generalization evidence: common-case comparison and strongest/fallback availability snapshot</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">17 / 19</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[class/.style={draw,rectangle split,rectangle split parts=3,text width=2.25cm,font=\scriptsize,align=left,fill=blue!5},>=Stealth]
+  \node[class] (animal) at (0,2.2) {\centering Animal\nodepart{two}+ name: String\nodepart{three}+ move(): void};
+  \node[class] (dog) at (-1.9,0) {\centering Dog\nodepart{two}+ breed: String\nodepart{three}+ bark(): void};
+  \node[class] (cat) at (1.9,0) {\centering Cat\nodepart{two}+ color: String\nodepart{three}+ meow(): void};
+  \node[class] (owner) at (4,1.1) {\centering Owner\nodepart{two}+ id: int\nodepart{three}+ adopt(): void};
+  \draw[-{Triangle[open]}] (dog) -- (animal);
+  \draw[-{Triangle[open]}] (cat) -- (animal);
+  \draw[->] (owner) -- node[above,font=\tiny]{owns} (cat);
+\end{tikzpicture}
+
+\end{document}

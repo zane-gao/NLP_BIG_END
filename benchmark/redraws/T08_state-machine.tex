@@ -1,0 +1,24 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[>=Stealth,node distance=1.9cm,on grid,every state/.style={draw=black,fill=cyan!10,minimum size=8mm},every node/.style={font=\scriptsize}]
+  \node[state,initial] (s0) {$S_0$};
+  \node[state] (s1) [right=of s0] {$S_1$};
+  \node[state] (s2) [right=of s1] {$S_2$};
+  \node[state,accepting] (s3) [below=of s1] {$S_3$};
+  \path[->]
+    (s0) edge[bend left] node[above] {open} (s1)
+    (s1) edge[bend left] node[below] {close} (s0)
+    (s1) edge node[above] {lock} (s2)
+    (s2) edge[loop right] node {wait} ()
+    (s2) edge[bend left] node[right] {done} (s3)
+    (s3) edge[bend left] node[left] {reset} (s0);
+\end{tikzpicture}
+
+\end{document}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">Backup：case / task / result schema</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">Benchmark 可复现的关键是 case、task、result 三层记录分离。</text>
+  </g>
+  <g id="schema-table">
+    <rect x="56" y="160" width="1168" height="420" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <rect x="56" y="160" width="1168" height="54" rx="8" fill="#1D1D1F"/>
+    <text x="90" y="194" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Layer</text>
+    <text x="260" y="194" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Evidence layer</text>
+    <text x="520" y="194" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Core fields</text>
+    <text x="980" y="194" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Purpose</text>
+    <g id="row-case">
+      <rect x="56" y="214" width="1168" height="112" fill="#FFFFFF"/>
+      <use data-icon="tabler-outline/file-database" x="88" y="252" width="30" height="30" fill="#1C7ED6" stroke-width="2"/>
+      <text x="132" y="272" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Case</text>
+      <text x="260" y="250" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">Case manifest</text>
+      <text x="260" y="274" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">benchmark_cases.json</text>
+      <text x="520" y="242" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">case_id, title, category, source_url</text>
+      <text x="520" y="266" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">target_image, reference_tex, constraints</text>
+      <text x="520" y="290" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">pattern_tags, library_hints</text>
+      <text x="980" y="260" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">定义目标图和可复用图形模式。</text>
+    </g>
+    <g id="row-task">
+      <rect x="56" y="326" width="1168" height="112" fill="#F6F8FA"/>
+      <use data-icon="tabler-outline/checklist" x="88" y="364" width="30" height="30" fill="#0B7285" stroke-width="2"/>
+      <text x="132" y="384" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Task</text>
+      <text x="260" y="362" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">Task manifest</text>
+      <text x="260" y="386" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">benchmark_tasks.jsonl</text>
+      <text x="520" y="354" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">task_id, case_id, task_type, prompt</text>
+      <text x="520" y="378" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">input_image, previous_tex, revision_instruction</text>
+      <text x="520" y="402" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">invariants, expected_outputs</text>
+      <text x="980" y="372" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">把同一 case 展开为三类任务。</text>
+    </g>
+    <g id="row-result">
+      <rect x="56" y="438" width="1168" height="112" fill="#FFFFFF"/>
+      <use data-icon="tabler-outline/file-report" x="88" y="476" width="30" height="30" fill="#0B7285" stroke-width="2"/>
+      <text x="132" y="496" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Result</text>
+      <text x="260" y="474" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">Result record</text>
+      <text x="260" y="498" font-family="Consolas, Courier New, monospace" font-size="14" fill="#1D1D1F">results.jsonl</text>
+      <text x="520" y="466" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">method, provider, model, candidate program</text>
+      <text x="520" y="490" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">compile evidence, render evidence, image metrics</text>
+      <text x="520" y="514" font-family="Consolas, Courier New, monospace" font-size="13" fill="#5C6773">constraint_audit, repair_iters</text>
+      <text x="980" y="484" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">记录模型输出、证据和审计指标。</text>
+    </g>
+    <line x1="232" y1="160" x2="232" y2="580" stroke="#D9E2EC" stroke-width="1"/>
+    <line x1="492" y1="160" x2="492" y2="580" stroke="#D9E2EC" stroke-width="1"/>
+    <line x1="946" y1="160" x2="946" y2="580" stroke="#D9E2EC" stroke-width="1"/>
+  </g>
+  <g id="note-band">
+    <rect x="56" y="604" width="1168" height="44" rx="8" fill="#E7F5F7"/>
+    <text x="86" y="632" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B7285">分层收益：目标定义、任务生成和实验结果可以独立扩展，也便于后续接入自动 CSR/RPR 审计。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Backup schema summary for reproducible benchmark construction</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">15 / 18</text>
+  </g>
+</svg>

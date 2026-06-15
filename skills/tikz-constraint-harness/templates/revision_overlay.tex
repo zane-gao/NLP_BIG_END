@@ -1,0 +1,21 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds}
+\begin{document}
+\begin{tikzpicture}[
+  block/.style={draw, rounded corners, minimum width=20mm, minimum height=8mm, align=center, fill=white},
+  changed/.style={draw=orange!90!black, fill=orange!15, very thick},
+  arrow/.style={-{Latex}, thick}
+]
+\node[block] (a) {Parse};
+\node[block, right=12mm of a] (b) {Generate};
+\node[block, changed, right=12mm of b] (c) {Verify};
+\node[block, right=12mm of c] (d) {Repair};
+\draw[arrow] (a) -- (b);
+\draw[arrow] (b) -- (c);
+\draw[arrow] (c) -- (d);
+\begin{scope}[on background layer]
+  \node[fit=(c), rounded corners, fill=orange!8, inner sep=5pt, label=above:{edited region}] {};
+\end{scope}
+\node[below=8mm of b, align=center, font=\small] {Unchanged constraints: preserve Parse, Generate, Repair nodes and arrows};
+\end{tikzpicture}
+\end{document}

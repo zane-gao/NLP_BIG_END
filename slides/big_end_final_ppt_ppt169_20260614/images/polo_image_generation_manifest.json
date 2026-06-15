@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "filename": "cover_constraint_corruption.png",
+      "output_path": "slides/big_end_final_ppt_ppt169_20260614/images/cover_constraint_corruption.png",
+      "model": "gpt-image-2",
+      "base_url": "https://poloai.top",
+      "api_path": "/v1/images/generations",
+      "size": "2048x1152",
+      "quality": "high",
+      "output_format": "png",
+      "created_at": "2026-06-13T21:47:47.015214+00:00",
+      "status": "skipped_exists"
+    },
+    {
+      "filename": "projection_gap_concept.png",
+      "output_path": "slides/big_end_final_ppt_ppt169_20260614/images/projection_gap_concept.png",
+      "model": "gpt-image-2",
+      "base_url": "https://poloai.top",
+      "api_path": "/v1/images/generations",
+      "size": "2048x1152",
+      "quality": "high",
+      "output_format": "png",
+      "created_at": "2026-06-13T21:47:47.015390+00:00",
+      "status": "skipped_exists"
+    }
+  ]
+}

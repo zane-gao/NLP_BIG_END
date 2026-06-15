@@ -1,0 +1,504 @@
+{
+  "main36_summary": [
+    {
+      "method": "direct",
+      "label": "Direct",
+      "n": 36,
+      "compile_rate": 0.6944,
+      "render_rate": 1.0,
+      "csr": 0.6111,
+      "rpr": 0.6759,
+      "ssim": 0.7885
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "n": 36,
+      "compile_rate": 0.6944,
+      "render_rate": 1.0,
+      "csr": 0.6222,
+      "rpr": 0.6667,
+      "ssim": 0.7873
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "n": 36,
+      "compile_rate": 0.6944,
+      "render_rate": 1.0,
+      "csr": 0.6444,
+      "rpr": 0.6667,
+      "ssim": 0.7868
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "n": 36,
+      "compile_rate": 0.8889,
+      "render_rate": 1.0,
+      "csr": 0.7778,
+      "rpr": 0.8611,
+      "ssim": 0.7662
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "n": 36,
+      "compile_rate": 0.6389,
+      "render_rate": 1.0,
+      "csr": 0.5611,
+      "rpr": 0.6389,
+      "ssim": 0.7953
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "n": 36,
+      "compile_rate": 0.9167,
+      "render_rate": 1.0,
+      "csr": 0.8444,
+      "rpr": 0.9167,
+      "ssim": 0.7881
+    }
+  ],
+  "subset12_summary": [
+    {
+      "method": "direct",
+      "label": "Direct",
+      "n": 12,
+      "compile_rate": 0.6667,
+      "render_rate": 1.0,
+      "csr": 0.6333,
+      "rpr": 0.6667,
+      "ssim": 0.8099
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "n": 12,
+      "compile_rate": 0.5833,
+      "render_rate": 1.0,
+      "csr": 0.4833,
+      "rpr": 0.5,
+      "ssim": 0.812
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "n": 12,
+      "compile_rate": 0.9167,
+      "render_rate": 1.0,
+      "csr": 0.8167,
+      "rpr": 0.9167,
+      "ssim": 0.7606
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "n": 12,
+      "compile_rate": 0.9167,
+      "render_rate": 1.0,
+      "csr": 0.7333,
+      "rpr": 0.8056,
+      "ssim": 0.7955
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "n": 12,
+      "compile_rate": 0.8333,
+      "render_rate": 1.0,
+      "csr": 0.7,
+      "rpr": 0.8333,
+      "ssim": 0.7728
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "n": 12,
+      "compile_rate": 0.8333,
+      "render_rate": 1.0,
+      "csr": 0.7833,
+      "rpr": 0.8333,
+      "ssim": 0.8187
+    }
+  ],
+  "compile_pass_gap": [
+    {
+      "method": "direct",
+      "label": "Direct",
+      "all_n": 36,
+      "compile_rate": 0.6944,
+      "all_csr": 0.6111,
+      "compile_pass_n": 25,
+      "compile_pass_csr": 0.88,
+      "compile_pass_rpr": 0.9733,
+      "compile_pass_low_csr_rate": 0.12
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "all_n": 36,
+      "compile_rate": 0.6944,
+      "all_csr": 0.6222,
+      "compile_pass_n": 25,
+      "compile_pass_csr": 0.896,
+      "compile_pass_rpr": 0.96,
+      "compile_pass_low_csr_rate": 0.08
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "all_n": 36,
+      "compile_rate": 0.6944,
+      "all_csr": 0.6444,
+      "compile_pass_n": 25,
+      "compile_pass_csr": 0.928,
+      "compile_pass_rpr": 0.96,
+      "compile_pass_low_csr_rate": 0.04
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "all_n": 36,
+      "compile_rate": 0.8889,
+      "all_csr": 0.7778,
+      "compile_pass_n": 32,
+      "compile_pass_csr": 0.875,
+      "compile_pass_rpr": 0.9688,
+      "compile_pass_low_csr_rate": 0.1562
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "all_n": 36,
+      "compile_rate": 0.6389,
+      "all_csr": 0.5611,
+      "compile_pass_n": 23,
+      "compile_pass_csr": 0.8783,
+      "compile_pass_rpr": 1.0,
+      "compile_pass_low_csr_rate": 0.087
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "all_n": 36,
+      "compile_rate": 0.9167,
+      "all_csr": 0.8444,
+      "compile_pass_n": 33,
+      "compile_pass_csr": 0.9212,
+      "compile_pass_rpr": 1.0,
+      "compile_pass_low_csr_rate": 0.0303
+    }
+  ],
+  "layer_matrix": [
+    {
+      "method": "direct",
+      "label": "Direct",
+      "layer": "object",
+      "layer_label": "Object",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "direct",
+      "label": "Direct",
+      "layer": "relation",
+      "layer_label": "Relation",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "direct",
+      "label": "Direct",
+      "layer": "geometry",
+      "layer_label": "Geometry",
+      "n": 36,
+      "satisfaction_rate": 0.6944
+    },
+    {
+      "method": "direct",
+      "label": "Direct",
+      "layer": "style",
+      "layer_label": "Style",
+      "n": 36,
+      "satisfaction_rate": 0.3889
+    },
+    {
+      "method": "direct",
+      "label": "Direct",
+      "layer": "text",
+      "layer_label": "Text",
+      "n": 36,
+      "satisfaction_rate": 0.6389
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "layer": "object",
+      "layer_label": "Object",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "layer": "relation",
+      "layer_label": "Relation",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "layer": "geometry",
+      "layer_label": "Geometry",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "layer": "style",
+      "layer_label": "Style",
+      "n": 36,
+      "satisfaction_rate": 0.4444
+    },
+    {
+      "method": "strong_prompt",
+      "label": "Strong Prompt",
+      "layer": "text",
+      "layer_label": "Text",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "layer": "object",
+      "layer_label": "Object",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "layer": "relation",
+      "layer_label": "Relation",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "layer": "geometry",
+      "layer_label": "Geometry",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "layer": "style",
+      "layer_label": "Style",
+      "n": 36,
+      "satisfaction_rate": 0.5556
+    },
+    {
+      "method": "plan_then_code",
+      "label": "Plan-then-Code",
+      "layer": "text",
+      "layer_label": "Text",
+      "n": 36,
+      "satisfaction_rate": 0.6667
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "layer": "object",
+      "layer_label": "Object",
+      "n": 36,
+      "satisfaction_rate": 0.8611
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "layer": "relation",
+      "layer_label": "Relation",
+      "n": 36,
+      "satisfaction_rate": 0.8611
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "layer": "geometry",
+      "layer_label": "Geometry",
+      "n": 36,
+      "satisfaction_rate": 0.8611
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "layer": "style",
+      "layer_label": "Style",
+      "n": 36,
+      "satisfaction_rate": 0.5556
+    },
+    {
+      "method": "compile_feedback",
+      "label": "Compile Feedback",
+      "layer": "text",
+      "layer_label": "Text",
+      "n": 36,
+      "satisfaction_rate": 0.75
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "layer": "object",
+      "layer_label": "Object",
+      "n": 36,
+      "satisfaction_rate": 0.6389
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "layer": "relation",
+      "layer_label": "Relation",
+      "n": 36,
+      "satisfaction_rate": 0.6389
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "layer": "geometry",
+      "layer_label": "Geometry",
+      "n": 36,
+      "satisfaction_rate": 0.6389
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "layer": "style",
+      "layer_label": "Style",
+      "n": 36,
+      "satisfaction_rate": 0.3333
+    },
+    {
+      "method": "ir_skill",
+      "label": "IR + Skill",
+      "layer": "text",
+      "layer_label": "Text",
+      "n": 36,
+      "satisfaction_rate": 0.5556
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "layer": "object",
+      "layer_label": "Object",
+      "n": 36,
+      "satisfaction_rate": 0.9167
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "layer": "relation",
+      "layer_label": "Relation",
+      "n": 36,
+      "satisfaction_rate": 0.9167
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "layer": "geometry",
+      "layer_label": "Geometry",
+      "n": 36,
+      "satisfaction_rate": 0.9167
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "layer": "style",
+      "layer_label": "Style",
+      "n": 36,
+      "satisfaction_rate": 0.5833
+    },
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "layer": "text",
+      "layer_label": "Text",
+      "n": 36,
+      "satisfaction_rate": 0.8889
+    }
+  ],
+  "ablation_probe": [
+    {
+      "method": "full_harness",
+      "label": "ConstraintWeave",
+      "n": 12,
+      "compile_rate": 0.8333,
+      "render_rate": 1.0,
+      "csr": 0.7833,
+      "rpr": 0.8333,
+      "ssim": 0.8187,
+      "delta_csr_vs_full": 0.0
+    },
+    {
+      "method": "ablate_no_ir",
+      "label": "w/o Constraint IR",
+      "n": 12,
+      "compile_rate": 0.8333,
+      "render_rate": 1.0,
+      "csr": 0.7833,
+      "rpr": 0.7778,
+      "ssim": 0.7719,
+      "delta_csr_vs_full": 0.0
+    },
+    {
+      "method": "ablate_no_skill",
+      "label": "w/o Skill Retrieval",
+      "n": 12,
+      "compile_rate": 0.6667,
+      "render_rate": 1.0,
+      "csr": 0.6167,
+      "rpr": 0.6667,
+      "ssim": 0.8001,
+      "delta_csr_vs_full": -0.1666
+    },
+    {
+      "method": "ablate_no_compile_feedback",
+      "label": "w/o Compile Feedback",
+      "n": 12,
+      "compile_rate": 0.5,
+      "render_rate": 1.0,
+      "csr": 0.4667,
+      "rpr": 0.5,
+      "ssim": 0.8317,
+      "delta_csr_vs_full": -0.3166
+    },
+    {
+      "method": "ablate_no_render_verification",
+      "label": "w/o Render Verification",
+      "n": 12,
+      "compile_rate": 0.75,
+      "render_rate": 1.0,
+      "csr": 0.6333,
+      "rpr": 0.6944,
+      "ssim": 0.7963,
+      "delta_csr_vs_full": -0.15
+    },
+    {
+      "method": "ablate_no_local_repair",
+      "label": "w/o Local Repair",
+      "n": 12,
+      "compile_rate": 0.6667,
+      "render_rate": 1.0,
+      "csr": 0.6,
+      "rpr": 0.5833,
+      "ssim": 0.8109,
+      "delta_csr_vs_full": -0.1833
+    }
+  ]
+}

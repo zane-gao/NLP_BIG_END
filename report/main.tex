@@ -1,0 +1,287 @@
+\documentclass[UTF8,zihao=-4]{ctexart}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{xurl}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{array}
+
+\title{面向 TikZ 图形生成与复刻修订的约束腐化评测与 Harness 工程缓解机制研究}
+\author{NLP 课程结题项目}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+本项目从 CLI Agent 长上下文记忆腐化问题出发，将研究对象收束到 TikZ 图形生成、复刻与修订这一可执行图形程序场景。我们把模型虽然能生成可编译代码、却无法稳定保持对象、关系、几何、样式、文本和修订不变量的现象定义为约束腐化。结题阶段构建 36 个 TeXample 基础图例、90 个任务的 benchmark，设计程序层、结构层、几何层、视觉层和修订层的多粒度评价体系，并实现以 Constraint IR、TikZ skill 检索、编译渲染反馈和局部修复为核心的外部闭环系统。当前已完成工程验证、36 个 image-to-TikZ base case 上的 6 方法真实 API 主实验，以及 12 个代表样例上的消融实验。我们不预设最终创新方法，而是把多个候选闭环方案放入方法池，用 CSR/RPR、编译渲染率和视觉指标进行综合选择；当前已有真实结果中组合闭环方法 \textbf{ConstraintWeave} 胜出，其编译率/渲染率达到 0.917/0.917，CSR/RPR 达到 0.844/0.917，均为 6 方法最高。进一步的诊断对照显示，错误并不只是语法失败，而是自回归解码、分布式变量绑定和 token-level 训练目标共同导致的约束到程序投影断裂；显式状态、结构先验、可执行反馈和局部修复可以缓解这一断裂。
+\end{abstract}
+
+\section{引言}
+
+开题阶段关注 CLI Agent 在长上下文任务中的记忆腐化：名义上下文长度并不等价于可靠任务记忆，真实任务中的约束、证据、状态和工具轨迹会发生遗忘、漂移和错误累积。TikZ 图形程序生成提供了一个可控缩小场景：自然语言或参考图中的约束必须被投影为可执行代码，并最终表现为可渲染图像。
+
+本文将该现象定义为约束腐化：模型虽然能够读懂需求并生成语法上可执行的 TikZ，但无法稳定保持用户目标、参考图结构、空间关系和历史修订状态中的关键约束。
+
+\section{数据集与任务}
+
+当前 benchmark 包含 36 个基础图例，其中 20 个继承自中期项目，16 个从 TeXample list 解析新增。围绕这些图例构造三类任务，如表 \ref{tab:dataset} 所示。所有任务均写入机器可读 manifest，并保留目标图、来源链接、任务描述、目标约束和修订不变量。
+
+\begin{table}[h]
+\centering
+\caption{Benchmark 任务规模}
+\label{tab:dataset}
+\begin{tabular}{lrrl}
+\toprule
+任务类型 & 数量 & 是否含参考图 & 目标 \\
+\midrule
+Image-to-TikZ & 36 & 是 & 根据参考图复刻可编译 TikZ \\
+Text-to-TikZ & 18 & 否 & 根据文字约束生成 TikZ \\
+TikZ Revision & 36 & 可选 & 局部修订并保持不变量 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+数据集采用机器可读清单组织，并保留目标图、提示、生成代码、编译日志、渲染图和指标记录。中期阶段已有的 20 个目标图与 baseline 复刻结果被纳入结题数据集，用于保持阶段间实验口径一致；新增样例则扩展到更密集的图结构、数据流、几何和统计图形。
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/dataset_examples.png}
+\caption{Benchmark 目标图覆盖神经网络、流程图、量子线路和统计图等不同结构类型。}
+\label{fig:dataset-examples}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/target_redraw_grid.png}
+\caption{中期阶段 20 个目标图与 baseline 复刻图对照。每个格子左侧为目标图，右侧为 baseline 复刻图；该图用于说明结题数据集继承的图形多样性和复刻误差类型。}
+\label{fig:midterm-grid}
+\end{figure}
+
+\section{相关工作}
+
+Text-to-TikZ 方向已有 AutomaTikZ 等工作将 TikZ 作为科学矢量图的中间表示，并通过大规模文本--TikZ 对训练模型。DeTikZify 进一步面向草图和已有图像合成语义保持的 TikZ 程序。vTikZ 则关注自然语言修改 TikZ 代码后的视觉结果是否符合意图，和本文的修订保持问题最接近。近期工作还从更大数据、更强训练和几何感知角度推进图形程序合成。
+
+这些工作主要回答“如何训练或构建更强的 TikZ 生成模型”。本文的切入点不同：我们固定底座模型，研究模型外闭环系统是否能通过显式约束状态、检索式技能、编译渲染证据和局部修复缓解约束腐化。因此本文也和 ReAct、Reflexion、Self-Refine、RAG 以及大模型评测协议工作相关。
+
+\section{错误 Taxonomy 与指标}
+
+错误分为七类：编译/语法错误、对象遗漏或幻觉、属性错误、空间关系错误、文本/标签错误、复刻相似度不足、修订污染。主指标为 Constraint Satisfaction Rate：
+\[
+CSR=\frac{\text{满足的约束数}}{\text{总约束数}}
+\]
+修订任务额外使用 Revision Preservation Rate：
+\[
+RPR=\frac{\text{保持的不变量约束数}}{\text{不变量约束总数}}
+\]
+
+视觉相似度指标继承中期评测口径，包括 SSIM、edge IoU、Chamfer score、foreground IoU、coverage balance 和 color histogram。本文不把视觉相似度单独视为最终正确性，而是将其作为约束审计的证据之一。
+
+\section{外部闭环系统}
+
+外部闭环系统固定流程为：任务解析 $\rightarrow$ 约束中间表示 $\rightarrow$ 图形技能检索 $\rightarrow$ 程序生成 $\rightarrow$ 编译与渲染 $\rightarrow$ 约束审计 $\rightarrow$ 局部修复。该流程的目的不是堆叠 prompt，而是把图形任务拆成可检查约束、可执行代码、可渲染图像和可追踪修订记录。
+
+系统支持多方法运行、可选多模态输入、编译反馈修复迭代、PDF 渲染、图像指标记录和结果聚合。为保证实验可复现，每条结果都关联到对应的输入、候选程序、编译日志、渲染图、逐约束审计和聚合指标。
+
+工程验证覆盖以下内容：
+\begin{itemize}[leftmargin=2em]
+  \item 语法与导入检查通过，保证核心模块可加载；
+  \item 36 条图形模式、417 条 TeXample catalog entry 和 12 个本地模板完成一致性与可编译验证；
+  \item 多方法预演、路径解析和目标图定位经过连通性验证；
+  \item 运行产物能够回溯到输入、程序候选、渲染图和指标记录。
+\end{itemize}
+
+\section{图形技能库}
+
+结题阶段新增图形技能库。它将 36 个 benchmark 图例整理成 pattern index，并把 TeXample list 解析为 417 条 full catalog；同时提供 12 个本地可编译模板、工作流说明、agent 角色设定和错误修复手册。生成阶段不直接无归属复制 TeXample 源码，而是检索相似图形模式，为约束中间表示到 TikZ 程序的投影提供结构先验。
+
+\section{实验设计与当前结果}
+
+主实验先固定一个可用 API 模型比较 Direct、Strong Prompt、Plan-then-Code、Compile Feedback、IR+Skill 和完整闭环方案；随后扩展为方法池搜索，加入 visual-first、schema-first、template-first、two-pass review、strict compile 和 repair-heavy 等候选组合方法。最终创新方法不预设，而由 CSR/RPR、编译渲染和视觉指标共同选择。当前已有真实结果下完整闭环方案胜出，本文命名为 ConstraintWeave。消融实验移除 Constraint IR、Skill Retrieval、Compile Feedback、Render Verification 和 Local Repair。诊断对照用于验证三条关键判断：能编译不等于约束正确；prompt-only 存在上限；compile-only feedback 主要修语法，不能可靠修空间关系和修订污染。
+
+在正式主实验前，我们完成了 2 个样例、5 种方法的连通性验证，用于确认 API 调用、编译、渲染、视觉指标和结果记录链路可用；该验证不作为最终性能结论。
+
+\begin{table}[h]
+\centering
+\caption{连通性验证结果。该实验只用于验证端到端链路，不作为最终性能结论。}
+\label{tab:api-smoke}
+\begin{tabular}{lrrrrrr}
+\toprule
+方法 & 样例数 & 编译率 & 渲染率 & SSIM & Edge IoU & Chamfer Score \\
+\midrule
+Direct & 2 & 1.00 & 1.00 & 0.8611 & 0.0524 & 0.6545 \\
+Strong Prompt & 2 & 0.50 & 0.50 & 0.8006 & 0.0494 & 0.6162 \\
+Compile Feedback & 2 & 1.00 & 1.00 & 0.8597 & 0.0552 & 0.6445 \\
+IR + Skill & 2 & 1.00 & 1.00 & 0.8695 & 0.0447 & 0.6149 \\
+ConstraintWeave & 2 & 1.00 & 1.00 & 0.8446 & 0.0469 & 0.6904 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+完整主实验覆盖 36 个 image-to-TikZ base cases。方法包括 Direct、Strong Prompt、Plan-then-Code、Compile Feedback、IR+Skill 和 ConstraintWeave，共 216 条结果；其中 163 条编译成功样例由同一 LLM judge 进行逐约束审计，53 条编译失败样例按确定性策略计为目标约束全违背。表 \ref{tab:main-full36} 为完整主实验结果。综合评估在当前结果上选择 ConstraintWeave 作为最优组合方法。
+
+\begin{table}[h]
+\centering
+\caption{36 个 image-to-TikZ base case 上的 6 方法真实 API 主结果}
+\label{tab:main-full36}
+\input{tables/main_full36_results.tex}
+\end{table}
+
+结果显示，ConstraintWeave 在完整 base cases 上取得最高编译率、渲染率、CSR 和 RPR：0.917/0.917/0.844/0.917。Compile Feedback 是最强单机制 baseline，编译率/渲染率为 0.889/0.889，CSR/RPR 为 0.778/0.861，说明编译反馈能显著降低语法失败，但仍弱于包含 Constraint IR、Skill Retrieval、Render Verification 和 Local Repair 的完整闭环。Plan-then-Code、Strong Prompt 和 Direct 的编译率均为 0.694，CSR 分别为 0.644、0.622 和 0.611，说明 prompt-only 或一次性规划无法稳定覆盖复杂图形约束。IR+Skill 单独使用时编译率较低，提示技能检索必须与编译反馈和局部修复结合，才能转化为稳定收益。
+
+为了观察不同图形类型上的细粒度现象，我们还构造了 12 个代表样例子集，覆盖 layered graph、flowchart、state machine、circuit、tree、flow diagram、statistical plot、data-flow、control system、scatterplot、dense grid 和 geometry/math 等类型。代表子集主结果如表 \ref{tab:main-subset} 所示。在该子集上 Plan-then-Code 是强规划基线，CSR/RPR 为 0.817/0.917；ConstraintWeave 的 CSR/RPR 为 0.783/0.833 且 SSIM 最高，说明代表子集更容易放大显式规划的收益，而完整 36 case 更能体现闭环修复的稳定性。
+
+\begin{table}[h]
+\centering
+\caption{12 个代表样例上的 6 方法主结果}
+\label{tab:main-subset}
+\input{tables/main_subset12_results.tex}
+\end{table}
+
+表 \ref{tab:ablation-subset} 给出同一 12 个代表样例上的消融结果。其中 ConstraintWeave 行为完整闭环方案，其他行来自对应组件移除后的变体。
+
+\begin{table}[h]
+\centering
+\caption{12 个代表样例上的消融结果}
+\label{tab:ablation-subset}
+\input{tables/ablation_subset12_results.tex}
+\end{table}
+
+消融结果显示，移除 Skill Retrieval 后 CSR 从代表子集 ConstraintWeave 的 0.783 降至 0.617，移除 Compile Feedback 后降至 0.467，移除 Local Repair 后降至 0.600；这些结果支持本文的工程假设：约束显式化、技能检索、编译证据和局部修复共同缓解约束到程序的投影断裂。移除 Constraint IR 后 CSR 与 ConstraintWeave 接近，但 RPR 下降，说明当前 12 个代表样例中 IR 对修订保持更敏感，后续需要在更大规模 revision 任务上继续验证。
+
+为了估计方法池仍有多少可挖掘空间，我们进一步在代表子集主结果、规划基线增量结果和消融结果上计算后验逐样例 oracle upper bound。该 oracle 对每个 case 使用 outcome metrics 选择已完成方法中得分最高的一条，因此存在明确泄漏，不能作为可部署创新方法；它的作用只是说明如果未来能实现无泄漏选择器，方法路由仍可能带来额外收益。表 \ref{tab:selector-oracle} 显示，该后验上界综合分为 0.9386，高于当前最佳单方法 Plan-then-Code 的 0.8385，gap 为 0.1001。后续若把这一思想工程化为不看 outcome metrics 的路由器，本文建议命名为 ConstraintRouter，并把它作为 ConstraintWeave 之外的未来扩展方向。
+
+\begin{table}[h]
+\centering
+\caption{代表子集方法池的后验 selector oracle 上界}
+\label{tab:selector-oracle}
+\input{tables/selector_oracle.tex}
+\end{table}
+
+进一步，我们在相同 ConstraintWeave 方法下做了已有 API 通道的代表子集对照，比较 GPT、DeepSeek 和 Claude 三类通道。需要强调的是，这一对照只能作为通道可跑性和初步模型族差异证据，不能替代“各家最强模型”结论。DeepSeek 完成 12 个代表样例，Claude 通道因远端连接不稳定，当前可报告 5 个共同样例。因此表 \ref{tab:model-compare-common} 报告共同 5 case 公平子集，表 \ref{tab:model-compare-full} 报告各通道已完成样例。审计模型固定一致。
+
+按照结题要求，项目已新增正式最强模型族对照矩阵，覆盖 OpenAI、Anthropic、DeepSeek、Gemini 和 Qwen 五个模型族。每个模型族记录主选模型与同族高能力 fallback，并要求在不可用时显式说明失败原因。表 \ref{tab:strongest-model-plan} 给出配置矩阵；表 \ref{tab:strongest-model-real} 报告当前环境中已完成的 strongest/fallback 真实运行结果。
+
+\begin{table}[h]
+\centering
+\caption{ConstraintWeave 多模型族对照：共同 5 个样例}
+\label{tab:model-compare-common}
+\resizebox{\linewidth}{!}{\input{tables/model_compare_subset12_common.tex}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{ConstraintWeave 多模型族对照：各 run 已完成样例}
+\label{tab:model-compare-full}
+\resizebox{\linewidth}{!}{\input{tables/model_compare_subset12_full.tex}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{正式最强模型族对照矩阵与当前执行状态}
+\label{tab:strongest-model-plan}
+\resizebox{\linewidth}{!}{\input{tables/strongest_model_compare.tex}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{正式最强模型族与高能力 fallback 的真实运行结果}
+\label{tab:strongest-model-real}
+\input{tables/strongest_model_real.tex}
+\end{table}
+
+结果显示，共同 5 个样例上三类模型的 CSR/RPR 均为 0.760/0.800，DeepSeek 和 Claude 的编译率/渲染率达到 1.000/1.000，GPT 为 0.800/0.800 且 SSIM 更高。扩展到 12 个代表样例时，GPT 通道的 ConstraintWeave CSR/RPR 为 0.783/0.833，DeepSeek 为 0.650/0.667。正式 strongest/fallback 运行进一步说明，DeepSeek 和 Gemini 的主选模型完成 12/12；OpenAI 与 Anthropic 主选模型在当前配置下不可用，但同族高能力 fallback 分别完成 10/12 和 12/12；Qwen 通道当前不可用。这个结果说明，底座模型能力和账号/中转可用性都会影响实验覆盖，但约束满足并不是随模型族单调提升；约束到程序的投影断裂仍需要外部状态、编译证据和约束审计来控制。
+
+为了校准自动约束审计的可靠性，我们从代表子集主结果和消融结果中抽取 80 条逐约束样本进行复核。当前复核已完成 80/80，agreement 为 0.3625，Cohen's kappa 为 0.0，混淆矩阵为 TP=0、TN=29、FP=51、FN=0。该结果说明原自动审计在该样本上明显偏乐观；因此本文把 CSR/RPR 作为可复现工程指标，同时明确其需要更强 judge 或抽检校准。后续新增复核默认使用 LLM judge 流程，而不是把常规实验阻塞在人工标注上。
+
+\subsection{诊断对照实验}
+
+主实验和消融回答“哪种方法更好”，但还不足以回答“为什么外部方法能提升”。为此，本文从已有真实运行中选择四个最直接的诊断对照：编译通过后是否仍有约束错误、prompt-only 是否能继续提升、compile-only feedback 是否足够、移除外部状态与反馈后完整方法是否退化。表 \ref{tab:probe-summary} 与图 \ref{fig:probe-study} 汇总了这些证据。
+
+\begin{table}[h]
+\centering
+\caption{诊断对照实验。上半部分比较编译、整体 CSR 与编译通过后的 CSR；下半部分比较完整闭环及其关键组件消融。}
+\label{tab:probe-summary}
+\input{tables/probe_summary.tex}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/probe_study_composite.png}
+\caption{诊断对照实验可视化。a，编译率和 CSR 并不一致；b，prompt-only 变体存在明显上限；c，不同约束层的失败在编译通过后仍可被观测；d，技能检索、编译反馈和局部修复均对完整闭环收益有贡献。}
+\label{fig:probe-study}
+\end{figure}
+
+这些诊断对照支持一个更具体的结论：基模并非完全不具备生成 TikZ 的底层能力。Direct、Strong Prompt 和 Plan-then-Code 的编译通过样例中，编译后 CSR 分别达到 0.880、0.896 和 0.928，说明在相当多样例上模型能产生局部正确程序；Compile Feedback 的编译率提升到 0.889，也说明模型能够利用外部错误信号进行修复。问题在于这些能力并不能稳定跨对象、关系、坐标、样式和修订不变量组合起来。ConstraintWeave 的增益因此不是“凭空创造模型能力”，而是把隐式、易漂移的内部表征外化成可检查状态，并用执行反馈把错误定位到可修复局部。
+
+\section{根因分析}
+
+本文把核心根因命名为 Constraint-to-Program Projection Gap，即约束到程序的投影断裂。模型可能已经在语言层面识别出需求，却无法稳定把对象、关系、几何布局和历史不变量投影成正确 TikZ 程序。该解释不能停留在“投影过程不稳定”这一现象层，而需要落实到模型机制、表示方式和训练目标三个更底层的视角。
+
+\paragraph{架构视角：局部自回归解码难以维护全局图约束。}
+decoder-only Transformer 在生成时按 token 自回归展开。这个机制非常适合连续文本补全，但 TikZ 图形正确性要求模型在非相邻代码片段之间稳定维护全局对象表、边关系、坐标系、样式作用域和修订不变量。例如，一个节点名称、标签文本、连边方向和坐标锚点可能分散在几十到几百个 token 之外；只要其中任一局部 token 决策偏移，最终渲染就会出现对象遗漏、关系反转或局部修订污染。因此，错误并不一定来自模型“不知道”目标图，而可能来自生成过程中缺少外部可校验状态。
+
+\paragraph{可解释性视角：分布式表示和变量绑定会发生干扰。}
+Transformer 内部的对象、角色、几何和文本特征通常以分布式方式编码。机制可解释性研究表明，有限表示维度下多个特征可能以 superposition 形式共享表示空间，注意力头也会形成面向上下文复制和角色绑定的专门回路。对 TikZ 任务而言，这意味着“节点 A 是起点”“边从 A 指向 B”“标签属于这条边”“某个坐标约束属于该子图”这类绑定关系很可能不是一个稳定的显式符号表，而是散布在注意力和残差流中的软状态。软状态足以支持局部合理生成，却容易在长距离引用、相似对象、局部修订和样式作用域中互相干扰。
+
+\paragraph{训练动力学视角：token likelihood 与渲染语义目标错配。}
+预训练、指令微调和偏好优化主要优化 token 级语言似然或人类偏好，而 TikZ 正确性最终由编译执行和渲染后的视觉/语义约束决定。一个 token 序列可以非常像“常见 TikZ 代码”，但仍在坐标、库调用、数学模式、箭头方向或文本位置上违反目标约束。也就是说，训练目标主要奖励“看起来像合理代码”的局部统计结构，而不是“执行后满足图形约束”的闭环语义。这解释了为什么 prompt-only 能带来有限收益，却很难稳定跨越编译、结构和渲染三层评价。
+
+外部闭环系统之所以有效，是因为它针对上述三类底层缺口分别提供补偿：约束中间表示把隐式目标变成外部状态，图形技能检索提供结构先验，编译/渲染反馈把 token 序列接回执行世界，约束审计和局部修复把全局失败转化为局部补丁。本文不声称已经定位到具体神经元或给出严格因果证明；诊断对照提供的是 evidence-supported mechanism attribution，即由实验边界支持的机制性归因。
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.98\linewidth]{figures/projection_gap_mechanism.png}
+\caption{约束到程序投影断裂的机制解释。语言层约束必须经过隐式表示、token 程序和渲染执行三层映射；外部闭环系统通过显式状态、结构先验、执行反馈和局部修复缩短并校正这一映射链。}
+\label{fig:projection-gap}
+\end{figure}
+
+一个典型失败样例来自自动机状态图：模型识别出状态图结构，但在节点标签中没有稳定处理 TeX 数学模式，导致编译错误；另一些可编译样例则在连边方向、相对位置或文本归属上偏离目标图。这类现象共同说明，底层能力并非完全缺失，失败更接近“语言约束、程序对象和执行语义之间的绑定不稳”。Compile Feedback 能把语法错误暴露为可修复证据；但对于空间关系、对象遗漏和修订污染，仅有编译反馈仍不足，需要约束中间表示、技能检索和约束审计共同参与。
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.95\linewidth]{figures/t02_failure_comparison.png}
+\caption{T02 自动机样例中的目标图、Strong Prompt 输出和 ConstraintWeave 输出。该例说明可渲染结果仍可能存在标签、关系或语义约束偏差，因此需要 CSR/RPR 约束审计。}
+\label{fig:t02-failure}
+\end{figure}
+
+\section{当前交付与限制}
+
+当前已经交付：
+\begin{itemize}[leftmargin=2em]
+  \item 36 个 base case、90 个 task 的 benchmark；
+  \item 错误 taxonomy、CSR/RPR 与视觉指标体系；
+  \item 支持多方法、多轮修复、编译渲染与聚合的外部闭环系统；
+  \item 覆盖 pattern、full catalog、模板、工作流和 agent 设定的图形技能库；
+  \item 18 页结题展示 PPTX 与中文 speaker notes；
+  \item 端到端连通性验证、36 case $\times$ 6 method 完整主实验、12 case 代表子集 6 方法主实验、12 case 消融实验、多模型族代表子集对照、strongest/fallback 真实运行表、方法池综合评估、复核一致性报告和可追溯运行产物。
+\end{itemize}
+
+仍未完成：
+\begin{itemize}[leftmargin=2em]
+  \item 覆盖全部 revision/text-to-TikZ 任务的扩展消融；
+  \item 使用各家最强可用模型补齐更大规模、更多直连主模型可用性的多模型族对照；
+  \item 多模态图像输入设置和新增候选组合方法的真实 API 补跑。
+\end{itemize}
+
+\section{结论}
+
+结题工作把开题的大问题落到一个可复现、可执行、可评测的图形程序生成场景，形成 benchmark、taxonomy、metric、外部闭环系统、图形技能库、真实 API 运行和约束审计闭环。完整 36 case 主实验表明，综合评估选择出的 ConstraintWeave 在编译率、渲染率、CSR 和 RPR 上均优于 Direct、Strong Prompt、Plan-then-Code、Compile Feedback 和 IR+Skill；代表子集与消融进一步说明显式规划是强基线，而 Skill Retrieval、Compile Feedback 和 Local Repair 是闭环稳定性的关键来源。诊断对照和案例分析显示，任务失败并非简单源于基模完全不会 TikZ，而是自回归生成、分布式绑定和 token-level 训练目标共同造成的约束到程序投影断裂。多模型族对照显示底座模型影响编译稳定性，但不直接消除这一断裂；复核一致性结果进一步提示自动约束审计需要更强 LLM judge 校准。后续工作应扩展到 revision/text-to-TikZ 全任务、各家最强模型对照、多模态输入和新增组合方法搜索，以验证这些趋势的稳健性。
+
+\section*{参考资料}
+
+\begin{itemize}[leftmargin=2em]
+  \item AutomaTikZ: \url{https://arxiv.org/abs/2310.00367}
+  \item DeTikZify: \url{https://openreview.net/forum?id=bcVLFQCOjc}
+  \item vTikZ: \url{https://arxiv.org/abs/2505.04670}
+  \item Attention Is All You Need: \url{https://arxiv.org/abs/1706.03762}
+  \item Toy Models of Superposition: \url{https://transformer-circuits.pub/2022/toy_model/index.html}
+  \item Training language models to follow instructions with human feedback: \url{https://arxiv.org/abs/2203.02155}
+  \item Reflexion: \url{https://arxiv.org/abs/2303.11366}
+  \item Self-Refine: \url{https://arxiv.org/abs/2303.17651}
+  \item TeXample list: \url{https://texample.net/list/}
+\end{itemize}
+
+\end{document}

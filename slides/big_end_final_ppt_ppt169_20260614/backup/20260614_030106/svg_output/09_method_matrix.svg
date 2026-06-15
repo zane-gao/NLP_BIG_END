@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">实验矩阵：只改变模型外策略</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">固定同一个 API 模型和温度，把改进归因到 prompt、编译反馈、skill 检索和完整 harness。</text>
+  </g>
+  <g id="matrix">
+    <rect x="56" y="158" width="1168" height="428" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <rect x="56" y="158" width="1168" height="56" rx="8" fill="#1D1D1F"/>
+    <text x="86" y="193" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Capability</text>
+    <text x="292" y="193" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Direct</text>
+    <text x="442" y="193" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Strong Prompt</text>
+    <text x="592" y="193" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Plan / CoT</text>
+    <text x="742" y="193" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Compile FB</text>
+    <text x="892" y="193" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">IR + Skill</text>
+    <text x="1070" y="193" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Full Harness</text>
+    <g id="row-ir">
+      <rect x="56" y="214" width="1168" height="70" fill="#FFFFFF"/>
+      <text x="86" y="253" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">Constraint IR</text>
+      <text x="292" y="255" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="442" y="255" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="592" y="255" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="742" y="255" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <use data-icon="tabler-outline/circle-check" x="878" y="232" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+      <use data-icon="tabler-outline/circle-check" x="1056" y="232" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+    </g>
+    <g id="row-skill">
+      <rect x="56" y="284" width="1168" height="70" fill="#F6F8FA"/>
+      <text x="86" y="323" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">TeXample Skill Retrieval</text>
+      <text x="292" y="325" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="442" y="325" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="592" y="325" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="742" y="325" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <use data-icon="tabler-outline/circle-check" x="878" y="302" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+      <use data-icon="tabler-outline/circle-check" x="1056" y="302" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+    </g>
+    <g id="row-compile">
+      <rect x="56" y="354" width="1168" height="70" fill="#FFFFFF"/>
+      <text x="86" y="393" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">Compile Feedback</text>
+      <text x="292" y="395" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="442" y="395" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="592" y="395" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <use data-icon="tabler-outline/circle-check" x="728" y="372" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+      <use data-icon="tabler-outline/circle-check" x="878" y="372" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+      <use data-icon="tabler-outline/circle-check" x="1056" y="372" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+    </g>
+    <g id="row-render">
+      <rect x="56" y="424" width="1168" height="70" fill="#F6F8FA"/>
+      <text x="86" y="463" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">Render Verification</text>
+      <text x="292" y="465" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="442" y="465" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="592" y="465" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="742" y="465" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="892" y="465" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <use data-icon="tabler-outline/circle-check" x="1056" y="442" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+    </g>
+    <g id="row-repair">
+      <rect x="56" y="494" width="1168" height="70" fill="#FFFFFF"/>
+      <text x="86" y="533" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#1D1D1F">Local Repair Agent</text>
+      <text x="292" y="535" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="442" y="535" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="592" y="535" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="742" y="535" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <text x="892" y="535" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="22" fill="#8A94A3">—</text>
+      <use data-icon="tabler-outline/circle-check" x="1056" y="512" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+    </g>
+    <line x1="252" y1="158" x2="252" y2="586" stroke="#D9E2EC" stroke-width="1"/>
+    <line x1="368" y1="158" x2="368" y2="586" stroke="#D9E2EC" stroke-width="1"/>
+    <line x1="516" y1="158" x2="516" y2="586" stroke="#D9E2EC" stroke-width="1"/>
+    <line x1="666" y1="158" x2="666" y2="586" stroke="#D9E2EC" stroke-width="1"/>
+    <line x1="816" y1="158" x2="816" y2="586" stroke="#D9E2EC" stroke-width="1"/>
+    <line x1="966" y1="158" x2="966" y2="586" stroke="#D9E2EC" stroke-width="1"/>
+  </g>
+  <g id="status-strip">
+    <rect x="56" y="610" width="1168" height="40" rx="8" fill="#E7F5F7"/>
+    <use data-icon="tabler-outline/cpu" x="82" y="618" width="24" height="24" fill="#0B7285" stroke-width="2"/>
+    <text x="118" y="636" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" font-weight="700" fill="#0B7285">控制变量：同一 provider / model / temperature / task set；变动项仅为模型外 harness 策略。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Methods configured in scripts/run_benchmark.py and docs/api_experiment_runbook.md</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">09 / 18</text>
+  </g>
+</svg>

@@ -1,0 +1,152 @@
+{
+  "sample_path": "docs/human_audit/subset12_20260614/human_audit_labeled.csv",
+  "total_rows": 80,
+  "overall": {
+    "labeled": 80,
+    "agreement": 0.3625,
+    "cohen_kappa": 0.0,
+    "tp": 0,
+    "tn": 29,
+    "fp": 51,
+    "fn": 0
+  },
+  "by_method": {
+    "ablate_no_compile_feedback": {
+      "labeled": 6,
+      "agreement": 0.1667,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 1,
+      "fp": 5,
+      "fn": 0
+    },
+    "ablate_no_ir": {
+      "labeled": 8,
+      "agreement": 0.375,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 3,
+      "fp": 5,
+      "fn": 0
+    },
+    "ablate_no_local_repair": {
+      "labeled": 9,
+      "agreement": 0.4444,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 4,
+      "fp": 5,
+      "fn": 0
+    },
+    "ablate_no_render_verification": {
+      "labeled": 9,
+      "agreement": 0.4444,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 4,
+      "fp": 5,
+      "fn": 0
+    },
+    "ablate_no_skill": {
+      "labeled": 7,
+      "agreement": 0.2857,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 2,
+      "fp": 5,
+      "fn": 0
+    },
+    "compile_feedback": {
+      "labeled": 11,
+      "agreement": 0.4545,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 5,
+      "fp": 6,
+      "fn": 0
+    },
+    "direct": {
+      "labeled": 6,
+      "agreement": 0.1667,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 1,
+      "fp": 5,
+      "fn": 0
+    },
+    "full_harness": {
+      "labeled": 7,
+      "agreement": 0.2857,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 2,
+      "fp": 5,
+      "fn": 0
+    },
+    "ir_skill": {
+      "labeled": 7,
+      "agreement": 0.2857,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 2,
+      "fp": 5,
+      "fn": 0
+    },
+    "strong_prompt": {
+      "labeled": 10,
+      "agreement": 0.5,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 5,
+      "fp": 5,
+      "fn": 0
+    }
+  },
+  "by_layer": {
+    "geometry": {
+      "labeled": 15,
+      "agreement": 0.2667,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 4,
+      "fp": 11,
+      "fn": 0
+    },
+    "object": {
+      "labeled": 15,
+      "agreement": 0.3333,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 5,
+      "fp": 10,
+      "fn": 0
+    },
+    "relation": {
+      "labeled": 14,
+      "agreement": 0.2857,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 4,
+      "fp": 10,
+      "fn": 0
+    },
+    "style": {
+      "labeled": 20,
+      "agreement": 0.5,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 10,
+      "fp": 10,
+      "fn": 0
+    },
+    "text": {
+      "labeled": 16,
+      "agreement": 0.375,
+      "cohen_kappa": 0.0,
+      "tp": 0,
+      "tn": 6,
+      "fp": 10,
+      "fn": 0
+    }
+  }
+}

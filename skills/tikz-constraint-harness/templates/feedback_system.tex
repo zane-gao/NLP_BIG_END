@@ -1,0 +1,21 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\begin{document}
+\begin{tikzpicture}[
+  block/.style={draw, minimum width=22mm, minimum height=9mm, align=center, fill=cyan!8},
+  sum/.style={circle, draw, minimum size=7mm, inner sep=0pt},
+  arrow/.style={-{Latex}, thick}
+]
+\node[sum] (sum) {$+$};
+\node[block, right=12mm of sum] (ctrl) {Controller};
+\node[block, right=16mm of ctrl] (plant) {Plant};
+\node[right=14mm of plant] (out) {$y$};
+\node[block, below=12mm of plant] (sensor) {Sensor};
+\draw[arrow] ($(sum.west)+(-12mm,0)$) node[left] {$r$} -- (sum);
+\draw[arrow] (sum) -- (ctrl);
+\draw[arrow] (ctrl) -- (plant);
+\draw[arrow] (plant) -- (out);
+\draw[arrow] (out) |- (sensor);
+\draw[arrow] (sensor) -| node[pos=0.95, left] {$-$} (sum.south);
+\end{tikzpicture}
+\end{document}

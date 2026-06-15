@@ -1,0 +1,1 @@
+ConstraintWeave 的核心是把隐式约束变成可执行反馈。Task Parser 抽取任务信息，Constraint IR 保存对象、关系和不变量，Skill Retrieval 从 TeXample 模式和本地模板中提供结构先验，然后 Generator 生成候选 TikZ。之后通过编译、渲染、verifier 和 repair agent 形成闭环，把失败从“整体重写”变成“按失败约束局部修复”。

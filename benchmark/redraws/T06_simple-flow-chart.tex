@@ -1,0 +1,25 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[>=Stealth,node distance=.85cm,block/.style={draw,rounded corners,fill=blue!7,align=center,text width=2.3cm,minimum height=.7cm,font=\scriptsize},decision/.style={diamond,draw,fill=yellow!16,aspect=2.1,align=center,inner sep=1pt,font=\scriptsize},arrow/.style={->,line width=.55pt}]
+  \node[block] (start) {Start};
+  \node[block,below=of start] (read) {Read input};
+  \node[decision,below=of read] (ok) {valid?};
+  \node[block,below=of ok] (proc) {Process data};
+  \node[decision,below=of proc] (more) {more?};
+  \node[block,below=of more] (stop) {Stop};
+  \draw[arrow] (start) -- (read); \draw[arrow] (read) -- (ok);
+  \draw[arrow] (ok) -- node[right,font=\tiny]{yes} (proc);
+  \draw[arrow] (ok.east) -- ++(1.25,0) node[right,font=\tiny]{no} |- (read.east);
+  \draw[arrow] (proc) -- (more);
+  \draw[arrow] (more) -- node[right,font=\tiny]{no} (stop);
+  \draw[arrow] (more.west) -- ++(-1.25,0) node[left,font=\tiny]{yes} |- (read.west);
+\end{tikzpicture}
+
+\end{document}

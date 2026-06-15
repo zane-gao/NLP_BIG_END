@@ -1,0 +1,7 @@
+method,label,all_n,compile_rate,all_csr,compile_pass_n,compile_pass_csr,compile_pass_rpr,compile_pass_low_csr_rate
+direct,Direct,36,0.6944,0.6111,25,0.88,0.9733,0.12
+strong_prompt,Strong Prompt,36,0.6944,0.6222,25,0.896,0.96,0.08
+plan_then_code,Plan-then-Code,36,0.6944,0.6444,25,0.928,0.96,0.04
+compile_feedback,Compile Feedback,36,0.8889,0.7778,32,0.875,0.9688,0.1562
+ir_skill,IR + Skill,36,0.6389,0.5611,23,0.8783,1.0,0.087
+full_harness,ConstraintWeave,36,0.9167,0.8444,33,0.9212,1.0,0.0303

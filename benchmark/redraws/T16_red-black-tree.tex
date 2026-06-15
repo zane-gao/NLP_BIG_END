@@ -1,0 +1,20 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[level distance=1cm,sibling distance=2.4cm,edge from parent/.style={draw},rb/.style={circle,draw=black,minimum size=6mm,font=\scriptsize},red/.style={rb,fill=red!70,text=white},black/.style={rb,fill=black,text=white},nil/.style={rectangle,draw,fill=gray!15,font=\tiny,inner sep=1.5pt}]
+  \node[black] {10}
+    child {node[red] {5}
+      child {node[black] {2} child {node[nil] {NIL}} child {node[nil] {NIL}}}
+      child {node[black] {7} child {node[nil] {NIL}} child {node[nil] {NIL}}}}
+    child {node[red] {15}
+      child {node[black] {12} child {node[nil] {NIL}} child {node[nil] {NIL}}}
+      child {node[black] {18} child {node[nil] {NIL}} child {node[nil] {NIL}}}};
+\end{tikzpicture}
+
+\end{document}

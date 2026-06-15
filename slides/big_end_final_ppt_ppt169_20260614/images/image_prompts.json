@@ -1,0 +1,41 @@
+{
+  "project": "big_end_final_ppt",
+  "generated_at": "2026-06-14T00:00:00+08:00",
+  "deck_rendering": "vector-illustration",
+  "deck_palette": "cool-corporate",
+  "color_scheme": {
+    "primary": "#0B7285",
+    "secondary": "#F6F8FA",
+    "accent": "#E8590C",
+    "text": "#1D1D1F"
+  },
+  "items": [
+    {
+      "filename": "cover_constraint_corruption.png",
+      "purpose": "Cover background for Slide 01",
+      "page_role": "hero_page",
+      "text_policy": "none",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "prompt": "Clean flat vector illustration with bold geometric shapes and confident solid fills. Crisp outlines at a consistent 2px equivalent stroke weight define every form. No gradients within shapes; color is applied as flat blocks. Subtle shadow only where it adds depth, with soft 8% opacity and no harsh edges. Composition is grid-aware and balanced, with deliberate negative space carrying as much weight as filled areas. Color behavior is restrained-corporate: secondary light gray #F6F8FA carries about 65% of the canvas as calm breathing space, primary teal-blue #0B7285 forms the main system geometry at about 28% area, and accent orange-red #E8590C appears only as small corruption signals under 6% of the canvas. Atmospheric full-bleed backdrop with no central subject: an executable-graphics scene where a constraint graph, code-token blocks, and rendered geometric nodes partially diverge along the right and lower edges; the left-center 60% of the canvas stays calm for an SVG title overlay. Use simplified geometric shapes only: small node circles, connecting lines, bracket-like code blocks, and a few misaligned orange fragments that suggest constraint corruption without becoming busy. Composed as a 1280x720 full-bleed PPT background. NO text of any kind anywhere in the image: no letters, numbers, signs, labels, captions, UI text, watermarks, or written symbols. Color values and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. The image must not depict identifiable brand logos, trademarks, or product likenesses.",
+      "alt_text": "Abstract vector background showing constraint graph, code blocks, and rendered geometry diverging",
+      "status": "Generated",
+      "model": "gpt-image-2-c",
+      "generated_via": "poloapi /v1/images/generations"
+    },
+    {
+      "filename": "projection_gap_concept.png",
+      "purpose": "Root-cause concept image for Slide 13",
+      "type": "framework",
+      "page_role": "local",
+      "text_policy": "none",
+      "aspect_ratio": "16:9",
+      "image_size": "2K",
+      "prompt": "Clean flat vector illustration with bold geometric shapes and confident solid fills. Crisp outlines at a consistent 2px equivalent stroke weight define every form. No gradients within shapes; color is applied as flat blocks. Subtle shadow only where it adds depth, with soft 8% opacity and no harsh edges. Composition is grid-aware and balanced, with deliberate negative space carrying as much weight as filled areas. Color behavior is restrained-corporate: secondary light gray #F6F8FA carries about 60% of the canvas as calm breathing space, primary teal-blue #0B7285 forms the stable system layers and connectors, secondary technical blue #1C7ED6 may appear as a small supporting system accent, and orange-red #E8590C appears only as the broken or misaligned projection segments. Create a local framework-style concept diagram: three horizontal abstract layers from left to right or top to bottom, representing language constraints, program objects, and rendered geometry, but without any text labels. Each layer is a cluster of simple geometric modules connected by projection paths; some paths align cleanly in teal-blue while a few orange-red paths bend or miss their target, visually communicating a projection gap. Keep the center clear enough for native SVG labels and callouts to be drawn over or around the image by the deck. Composed as a 1280x720 local diagram image. NO text of any kind anywhere in the image: no letters, numbers, signs, labels, captions, UI text, watermarks, or written symbols. Color values and color names are rendering guidance only — do NOT display HEX codes, color names, or palette labels as visible text anywhere in the image. The image must not depict identifiable brand logos, trademarks, or product likenesses.",
+      "alt_text": "Abstract framework diagram showing misalignment between constraints, program objects, and rendered geometry",
+      "status": "Generated",
+      "model": "gpt-image-2-c",
+      "generated_via": "poloapi /v1/images/generations"
+    }
+  ]
+}

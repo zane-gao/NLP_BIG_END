@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">探针：失败边界支持 Projection Gap</text>
+    <text x="56" y="104" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">结果显示：能编译、会提示、能修语法，都不足以等价于约束正确。</text>
+  </g>
+  <g id="probe-compile">
+    <rect x="56" y="166" width="360" height="326" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <path d="M 166 166 h 140 a 18 18 0 0 1 18 18 v 28 h -176 v -28 a 18 18 0 0 1 18 -18 Z" fill="#E8590C"/>
+    <text x="236" y="196" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#FFFFFF">Probe 1</text>
+    <use data-icon="tabler-outline/terminal" x="84" y="238" width="46" height="46" fill="#E8590C" stroke-width="2"/>
+    <text x="148" y="258" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">Compile-pass ≠</text>
+    <text x="148" y="288" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">Constraint-pass</text>
+    <line x1="84" y1="318" x2="388" y2="318" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="84" y="350" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">
+      <tspan x="84" dy="0">163 个编译成功样例仍需 LLM</tspan>
+      <tspan x="84" dy="25">逐约束审计；视觉相似和编译</tspan>
+      <tspan x="84" dy="25">通过不能替代 CSR/RPR。</tspan>
+    </text>
+    <rect x="84" y="430" width="280" height="34" rx="17" fill="#FFF4E8"/>
+    <text x="224" y="452" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#E8590C">证据：SSIM 高但 CSR 可低</text>
+  </g>
+  <g id="probe-prompt">
+    <rect x="460" y="166" width="360" height="326" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <path d="M 570 166 h 140 a 18 18 0 0 1 18 18 v 28 h -176 v -28 a 18 18 0 0 1 18 -18 Z" fill="#1C7ED6"/>
+    <text x="640" y="196" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#FFFFFF">Probe 2</text>
+    <use data-icon="tabler-outline/file-code" x="488" y="238" width="46" height="46" fill="#1C7ED6" stroke-width="2"/>
+    <text x="552" y="258" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">Prompt-only</text>
+    <text x="552" y="288" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">有上限</text>
+    <line x1="488" y1="318" x2="792" y2="318" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="488" y="350" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">
+      <tspan x="488" dy="0">strong_prompt 的 compile=0.694，</tspan>
+      <tspan x="488" dy="25">CSR=0.622，仅小幅高于 direct。</tspan>
+      <tspan x="488" dy="25">更强提示没有形成闭环收益。</tspan>
+    </text>
+    <rect x="488" y="430" width="280" height="34" rx="17" fill="#EEF7FF"/>
+    <text x="628" y="452" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#1C7ED6">证据：prompt 增强不单调</text>
+  </g>
+  <g id="probe-feedback">
+    <rect x="864" y="166" width="360" height="326" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+    <path d="M 974 166 h 140 a 18 18 0 0 1 18 18 v 28 h -176 v -28 a 18 18 0 0 1 18 -18 Z" fill="#0B7285"/>
+    <text x="1044" y="196" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" font-weight="700" fill="#FFFFFF">Probe 3</text>
+    <use data-icon="tabler-outline/server" x="892" y="238" width="46" height="46" fill="#0B7285" stroke-width="2"/>
+    <text x="956" y="258" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">Compile-only</text>
+    <text x="956" y="288" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1D1F">主要修语法</text>
+    <line x1="892" y1="318" x2="1196" y2="318" stroke="#D9E2EC" stroke-width="1"/>
+    <text x="892" y="350" font-family="Microsoft YaHei, Arial, sans-serif" font-size="15" fill="#5C6773">
+      <tspan x="892" dy="0">compile_feedback 的 compile=0.889，</tspan>
+      <tspan x="892" dy="25">CSR=0.778，显著强于 prompt，</tspan>
+      <tspan x="892" dy="25">但仍低于 Full Harness 的 0.844。</tspan>
+    </text>
+    <rect x="892" y="430" width="280" height="34" rx="17" fill="#E7F5F7"/>
+    <text x="1032" y="452" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="700" fill="#0B7285">证据：语法修复不等于约束修复</text>
+  </g>
+  <g id="inference-band">
+    <rect x="56" y="526" width="1168" height="86" rx="8" fill="#1D1D1F"/>
+    <use data-icon="tabler-outline/microscope" x="86" y="550" width="36" height="36" fill="#E7F5F7" stroke-width="2"/>
+    <text x="140" y="556" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">解释结论</text>
+    <text x="140" y="582" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#D9E2EC">
+      <tspan x="140" dy="0">核心问题不是“模型完全不会 TikZ”，而是对象、关系、几何、样式与修订不变量</tspan>
+      <tspan x="140" dy="24">从语言约束投影到 TikZ 程序时发生断裂；harness 通过显式状态和外部证据缩短投影链路。</tspan>
+    </text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Evidence from main_full36_20260614 and ablation_subset12_20260614</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">12 / 18</text>
+  </g>
+</svg>

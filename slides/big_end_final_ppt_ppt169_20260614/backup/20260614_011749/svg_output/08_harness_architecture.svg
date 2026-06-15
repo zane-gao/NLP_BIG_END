@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="pipeArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0B7285"/>
+    </marker>
+    <marker id="repairArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#E8590C"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">Harness：把隐式约束变成可执行反馈</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">核心是 Constraint IR + TikZ Skill Retrieval + Compile/Render/Verifier + Local Repair 的闭环。</text>
+  </g>
+  <g id="pipeline">
+    <line x1="130" y1="315" x2="1126" y2="315" stroke="#0B7285" stroke-width="4" marker-end="url(#pipeArrow)"/>
+    <g id="stage-parser">
+      <rect x="56" y="186" width="162" height="230" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/file-search" x="111" y="216" width="50" height="50" fill="#1C7ED6" stroke-width="2"/>
+      <text x="137" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Task Parser</text>
+      <text x="137" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">抽取对象、关系、</text>
+      <text x="137" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">样式与修订目标</text>
+      <rect x="82" y="378" width="110" height="26" rx="13" fill="#EEF7FF"/>
+      <text x="137" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#1C7ED6">task.json</text>
+    </g>
+    <g id="stage-ir">
+      <rect x="254" y="186" width="162" height="230" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/file-database" x="309" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="335" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Constraint IR</text>
+      <text x="335" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">对象、边、空间、</text>
+      <text x="335" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">文本和不变量</text>
+      <rect x="280" y="378" width="110" height="26" rx="13" fill="#E7F5F7"/>
+      <text x="335" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">constraints</text>
+    </g>
+    <g id="stage-skill">
+      <rect x="452" y="186" width="162" height="230" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/route" x="507" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="533" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Skill Retrieval</text>
+      <text x="533" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">检索 TeXample</text>
+      <text x="533" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">pattern 与模板</text>
+      <rect x="478" y="378" width="110" height="26" rx="13" fill="#E7F5F7"/>
+      <text x="533" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">skill.md</text>
+    </g>
+    <g id="stage-generate">
+      <rect x="650" y="186" width="162" height="230" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/code" x="705" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="731" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Generator</text>
+      <text x="731" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">固定模型温度，</text>
+      <text x="731" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">只改变外部策略</text>
+      <rect x="676" y="378" width="110" height="26" rx="13" fill="#E7F5F7"/>
+      <text x="731" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">candidate.tex</text>
+    </g>
+    <g id="stage-render">
+      <rect x="848" y="186" width="162" height="230" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/server" x="903" y="216" width="50" height="50" fill="#1C7ED6" stroke-width="2"/>
+      <text x="929" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Compile + Render</text>
+      <text x="929" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">编译日志、PDF、</text>
+      <text x="929" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">PNG 视觉证据</text>
+      <rect x="874" y="378" width="110" height="26" rx="13" fill="#EEF7FF"/>
+      <text x="929" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#1C7ED6">render.png</text>
+    </g>
+    <g id="stage-verify">
+      <rect x="1046" y="186" width="178" height="230" rx="8" fill="#FFFFFF" stroke="#0B7285" stroke-width="1.5"/>
+      <use data-icon="tabler-outline/shield-check" x="1110" y="216" width="50" height="50" fill="#0B7285" stroke-width="2"/>
+      <text x="1135" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Verifier</text>
+      <text x="1135" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">检查编译、对象、</text>
+      <text x="1135" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">布局、视觉和修订</text>
+      <rect x="1076" y="378" width="118" height="26" rx="13" fill="#E7F5F7"/>
+      <text x="1135" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">audit.json</text>
+    </g>
+  </g>
+  <g id="repair-loop">
+    <path d="M 1135 432 C 1080 542, 758 568, 724 436" fill="none" stroke="#E8590C" stroke-width="3" stroke-dasharray="8,4" marker-end="url(#repairArrow)"/>
+    <rect x="760" y="526" width="314" height="54" rx="8" fill="#FFF4E8" stroke="#E8590C" stroke-width="1"/>
+    <use data-icon="tabler-outline/settings-automation" x="784" y="540" width="26" height="26" fill="#E8590C" stroke-width="2"/>
+    <text x="826" y="559" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8590C">Repair Agent：按失败约束局部修复</text>
+  </g>
+  <g id="output-band">
+    <rect x="56" y="604" width="1168" height="42" rx="8" fill="#1D1D1F"/>
+    <text x="84" y="631" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#FFFFFF">输出：Final TikZ + compile/render artifacts + metrics/report；每一步都可落盘复现。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Implementation: harness/ modules and scripts/run_benchmark.py</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">08 / 18</text>
+  </g>
+</svg>

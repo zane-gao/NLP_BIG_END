@@ -1,0 +1,10 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,RatioSource,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category,ImageArea_SxS,TextArea_SxS
+1,cover_constraint_corruption.png,2048,1152,1.78,1.78,pixel,1,,bitmap,True,True,1682.0,Wide landscape,812x457,328x600
+2,projection_gap_concept.png,1280,720,1.78,1.78,pixel,1,,bitmap,True,True,738.4,Wide landscape,812x457,328x600
+3,redraw_T01_neural_network.png,471,298,1.58,1.58,pixel,1,,bitmap,True,True,40.3,Wide landscape,812x514,328x600
+4,redraw_T04_consort_flowchart.png,627,481,1.30,1.30,pixel,1,,bitmap,True,True,28.5,Standard landscape,782x600,358x600
+5,target_T01_neural_network.png,500,309,1.62,1.62,pixel,1,,bitmap,True,True,45.9,Wide landscape,812x502,328x600
+6,target_T04_consort_flowchart.png,314,500,0.63,0.63,pixel,1,,bitmap,True,True,81.3,Portrait,377x600,763x600
+7,target_T15_sankey_diagram.png,500,431,1.16,1.16,pixel,1,,bitmap,True,True,31.3,Near square,696x600,444x600
+8,target_T31_logic_matrix.png,500,350,1.43,1.43,pixel,1,,bitmap,True,True,39.1,Standard landscape,857x600,283x600
+9,texample_gallery_reference.png,1920,14346,0.13,0.13,pixel,1,,bitmap,True,True,1563.2,Portrait,80x600,1060x600

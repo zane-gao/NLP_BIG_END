@@ -1,0 +1,16 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[every node/.style={circle,draw=blue!60!black,fill=blue!8,minimum size=7mm,font=\scriptsize},scale=1.05]
+  \foreach \i in {1,...,7}{\node (v\i) at ({360/7*(\i-1)+90}:2.1) {\i};}
+  \foreach \i in {1,...,7}{\foreach \j in {1,...,7}{\ifnum\i<\j\draw[gray!65,line width=.35pt] (v\i) -- (v\j);\fi}}
+  \foreach \i in {1,...,7}{\node at (v\i) {\i};}
+\end{tikzpicture}
+
+\end{document}

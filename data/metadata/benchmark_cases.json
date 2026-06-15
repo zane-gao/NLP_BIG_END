@@ -1,0 +1,3258 @@
+[
+  {
+    "case_id": "T01",
+    "slug": "neural-network",
+    "title": "Neural network",
+    "category": "layered graph",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：多层节点、全连接边与颜色分层的神经网络示意。",
+    "source_url": "https://texample.net/neural-network/",
+    "target_url": "https://texample.net/files/neural-network.png",
+    "target_path": "benchmark/targets/T01_neural-network.png",
+    "previous_tikz_path": "benchmark/redraws/T01_neural-network.tex",
+    "difficulty_tags": [
+      "layered_graph",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T01-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      },
+      {
+        "id": "T01-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      },
+      {
+        "id": "T01-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      },
+      {
+        "id": "T01-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      },
+      {
+        "id": "T01-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T01-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      },
+      {
+        "id": "T01-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      },
+      {
+        "id": "T01-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多层节点、全连接边与颜色分层的神经网络示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "layered_graph;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 1,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T02",
+    "slug": "automata",
+    "title": "Automata",
+    "category": "state machine",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：带初态、终态、自环和有向迁移标注的自动机。",
+    "source_url": "https://texample.net/automata/",
+    "target_url": "https://texample.net/files/automata.png",
+    "target_path": "benchmark/targets/T02_automata.png",
+    "previous_tikz_path": "benchmark/redraws/T02_automata.tex",
+    "difficulty_tags": [
+      "state_machine",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T02-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T02-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T02-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T02-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T02-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T02-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T02-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T02-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：带初态、终态、自环和有向迁移标注的自动机。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 2,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T03",
+    "slug": "complete-graph",
+    "title": "A complete graph",
+    "category": "graph topology",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：环形节点布局与密集完全图连边。",
+    "source_url": "https://texample.net/complete-graph/",
+    "target_url": "https://texample.net/files/complete-graph.png",
+    "target_path": "benchmark/targets/T03_complete-graph.png",
+    "previous_tikz_path": "benchmark/redraws/T03_complete-graph.tex",
+    "difficulty_tags": [
+      "graph_topology",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T03-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      },
+      {
+        "id": "T03-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      },
+      {
+        "id": "T03-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      },
+      {
+        "id": "T03-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      },
+      {
+        "id": "T03-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T03-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      },
+      {
+        "id": "T03-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      },
+      {
+        "id": "T03-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：环形节点布局与密集完全图连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph_topology;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 3,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T04",
+    "slug": "consort-flowchart",
+    "title": "A CONSORT-style flowchart",
+    "category": "flowchart",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：医学试验流程图中的分支、排除框和样本量文字。",
+    "source_url": "https://texample.net/consort-flowchart/",
+    "target_url": "https://texample.net/files/consort-flowchart.png",
+    "target_path": "benchmark/targets/T04_consort-flowchart.png",
+    "previous_tikz_path": "benchmark/redraws/T04_consort-flowchart.tex",
+    "difficulty_tags": [
+      "flowchart",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T04-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T04-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T04-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T04-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T04-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T04-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T04-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T04-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：医学试验流程图中的分支、排除框和样本量文字。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 4,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T05",
+    "slug": "family-tree",
+    "title": "A family tree",
+    "category": "tree",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：层级亲缘树、配偶连线与子代分叉。",
+    "source_url": "https://texample.net/family-tree/",
+    "target_url": "https://texample.net/files/family-tree.png",
+    "target_path": "benchmark/targets/T05_family-tree.png",
+    "previous_tikz_path": "benchmark/redraws/T05_family-tree.tex",
+    "difficulty_tags": [
+      "tree",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T05-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T05-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T05-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T05-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T05-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T05-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T05-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T05-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：层级亲缘树、配偶连线与子代分叉。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 5,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T06",
+    "slug": "simple-flow-chart",
+    "title": "Simple flow chart",
+    "category": "flowchart",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：开始、处理、判断、循环和结束节点组成的基础流程图。",
+    "source_url": "https://texample.net/simple-flow-chart/",
+    "target_url": "https://texample.net/files/simple-flow-chart.png",
+    "target_path": "benchmark/targets/T06_simple-flow-chart.png",
+    "previous_tikz_path": "benchmark/redraws/T06_simple-flow-chart.tex",
+    "difficulty_tags": [
+      "flowchart",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T06-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T06-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T06-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T06-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T06-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T06-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T06-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      },
+      {
+        "id": "T06-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：开始、处理、判断、循环和结束节点组成的基础流程图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flowchart;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 6,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T07",
+    "slug": "venn-diagram",
+    "title": "Venn diagram",
+    "category": "set diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：三集合透明叠加、交集区域和外部全集边界。",
+    "source_url": "https://texample.net/venn-diagram/",
+    "target_url": "https://texample.net/files/venn-diagram.png",
+    "target_path": "benchmark/targets/T07_venn-diagram.png",
+    "previous_tikz_path": "benchmark/redraws/T07_venn-diagram.tex",
+    "difficulty_tags": [
+      "set_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T07-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      },
+      {
+        "id": "T07-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      },
+      {
+        "id": "T07-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      },
+      {
+        "id": "T07-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      },
+      {
+        "id": "T07-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T07-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      },
+      {
+        "id": "T07-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      },
+      {
+        "id": "T07-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：三集合透明叠加、交集区域和外部全集边界。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "set_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 7,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T08",
+    "slug": "state-machine",
+    "title": "State machine",
+    "category": "state machine",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：多个状态节点、弧形迁移、自环与初始箭头。",
+    "source_url": "https://texample.net/state-machine/",
+    "target_url": "https://texample.net/files/state-machine.png",
+    "target_path": "benchmark/targets/T08_state-machine.png",
+    "previous_tikz_path": "benchmark/redraws/T08_state-machine.tex",
+    "difficulty_tags": [
+      "state_machine",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T08-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T08-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T08-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T08-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T08-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T08-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T08-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      },
+      {
+        "id": "T08-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多个状态节点、弧形迁移、自环与初始箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "state_machine;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 8,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T09",
+    "slug": "turing-machine",
+    "title": "Turing machine",
+    "category": "computing diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：纸带、读写头、控制器和左右移动方向。",
+    "source_url": "https://texample.net/turing-machine/",
+    "target_url": "https://texample.net/files/turing-machine.png",
+    "target_path": "benchmark/targets/T09_turing-machine.png",
+    "previous_tikz_path": "benchmark/redraws/T09_turing-machine.tex",
+    "difficulty_tags": [
+      "computing_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T09-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      },
+      {
+        "id": "T09-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      },
+      {
+        "id": "T09-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      },
+      {
+        "id": "T09-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      },
+      {
+        "id": "T09-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T09-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      },
+      {
+        "id": "T09-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      },
+      {
+        "id": "T09-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：纸带、读写头、控制器和左右移动方向。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "computing_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 9,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T10",
+    "slug": "quantum-circuit",
+    "title": "Quantum circuit",
+    "category": "circuit diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：量子线路中的量子线、门、控制点和测量符号。",
+    "source_url": "https://texample.net/quantum-circuit/",
+    "target_url": "https://texample.net/files/quantum-circuit.png",
+    "target_path": "benchmark/targets/T10_quantum-circuit.png",
+    "previous_tikz_path": "benchmark/redraws/T10_quantum-circuit.tex",
+    "difficulty_tags": [
+      "circuit_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T10-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      },
+      {
+        "id": "T10-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      },
+      {
+        "id": "T10-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      },
+      {
+        "id": "T10-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      },
+      {
+        "id": "T10-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T10-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      },
+      {
+        "id": "T10-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      },
+      {
+        "id": "T10-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：量子线路中的量子线、门、控制点和测量符号。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "circuit_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 10,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T11",
+    "slug": "radix2fft",
+    "title": "Radix-2 FFT signal flow",
+    "category": "signal flow",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：FFT 蝶形网络的分级节点和交叉连边。",
+    "source_url": "https://texample.net/radix2fft/",
+    "target_url": "https://texample.net/files/radix2fft.png",
+    "target_path": "benchmark/targets/T11_radix2fft.png",
+    "previous_tikz_path": "benchmark/redraws/T11_radix2fft.tex",
+    "difficulty_tags": [
+      "signal_flow",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T11-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      },
+      {
+        "id": "T11-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      },
+      {
+        "id": "T11-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      },
+      {
+        "id": "T11-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      },
+      {
+        "id": "T11-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T11-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      },
+      {
+        "id": "T11-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      },
+      {
+        "id": "T11-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：FFT 蝶形网络的分级节点和交叉连边。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 11,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T12",
+    "slug": "decision-tree",
+    "title": "Decision tree",
+    "category": "tree",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：从根节点分裂到叶子的条件树和分类标签。",
+    "source_url": "https://texample.net/decision-tree/",
+    "target_url": "https://texample.net/files/decision-tree.png",
+    "target_path": "benchmark/targets/T12_decision-tree.png",
+    "previous_tikz_path": "benchmark/redraws/T12_decision-tree.tex",
+    "difficulty_tags": [
+      "tree",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T12-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T12-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T12-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T12-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T12-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T12-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T12-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T12-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：从根节点分裂到叶子的条件树和分类标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 12,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T13",
+    "slug": "class-diagram",
+    "title": "Class diagram",
+    "category": "software diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：UML 类框、属性/方法分区、继承和关联箭头。",
+    "source_url": "https://texample.net/class-diagram/",
+    "target_url": "https://texample.net/files/class-diagram.png",
+    "target_path": "benchmark/targets/T13_class-diagram.png",
+    "previous_tikz_path": "benchmark/redraws/T13_class-diagram.tex",
+    "difficulty_tags": [
+      "software_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T13-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      },
+      {
+        "id": "T13-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      },
+      {
+        "id": "T13-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      },
+      {
+        "id": "T13-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      },
+      {
+        "id": "T13-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T13-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      },
+      {
+        "id": "T13-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      },
+      {
+        "id": "T13-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：UML 类框、属性/方法分区、继承和关联箭头。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "software_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 13,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T14",
+    "slug": "entity-relationship-diagram",
+    "title": "Entity-Relationship diagram",
+    "category": "database diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：实体矩形、关系菱形、属性椭圆及基数连线。",
+    "source_url": "https://texample.net/entity-relationship-diagram/",
+    "target_url": "https://texample.net/files/entity-relationship-diagram.png",
+    "target_path": "benchmark/targets/T14_entity-relationship-diagram.png",
+    "previous_tikz_path": "benchmark/redraws/T14_entity-relationship-diagram.tex",
+    "difficulty_tags": [
+      "database_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T14-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      },
+      {
+        "id": "T14-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      },
+      {
+        "id": "T14-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      },
+      {
+        "id": "T14-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      },
+      {
+        "id": "T14-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T14-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      },
+      {
+        "id": "T14-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      },
+      {
+        "id": "T14-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：实体矩形、关系菱形、属性椭圆及基数连线。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "database_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 14,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T15",
+    "slug": "sankey-diagram",
+    "title": "Sankey diagram",
+    "category": "flow diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：不同宽度的流量带、分流和汇合关系。",
+    "source_url": "https://texample.net/sankey-diagram/",
+    "target_url": "https://texample.net/files/sankey-diagram.png",
+    "target_path": "benchmark/targets/T15_sankey-diagram.png",
+    "previous_tikz_path": "benchmark/redraws/T15_sankey-diagram.tex",
+    "difficulty_tags": [
+      "flow_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T15-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      },
+      {
+        "id": "T15-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      },
+      {
+        "id": "T15-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      },
+      {
+        "id": "T15-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      },
+      {
+        "id": "T15-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T15-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      },
+      {
+        "id": "T15-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      },
+      {
+        "id": "T15-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：不同宽度的流量带、分流和汇合关系。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 15,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T16",
+    "slug": "red-black-tree",
+    "title": "Red-black tree",
+    "category": "tree",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：红黑节点、二叉搜索树层级和 NIL 叶子。",
+    "source_url": "https://texample.net/red-black-tree/",
+    "target_url": "https://texample.net/files/red-black-tree.png",
+    "target_path": "benchmark/targets/T16_red-black-tree.png",
+    "previous_tikz_path": "benchmark/redraws/T16_red-black-tree.tex",
+    "difficulty_tags": [
+      "tree",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T16-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T16-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T16-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T16-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T16-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T16-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T16-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      },
+      {
+        "id": "T16-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：红黑节点、二叉搜索树层级和 NIL 叶子。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 16,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T17",
+    "slug": "unit-circle",
+    "title": "Unit circle",
+    "category": "mathematical plot",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：单位圆、坐标轴、角度弧和三角函数投影。",
+    "source_url": "https://texample.net/unit-circle/",
+    "target_url": "https://texample.net/files/unit-circle.png",
+    "target_path": "benchmark/targets/T17_unit-circle.png",
+    "previous_tikz_path": "benchmark/redraws/T17_unit-circle.tex",
+    "difficulty_tags": [
+      "mathematical_plot",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T17-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      },
+      {
+        "id": "T17-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      },
+      {
+        "id": "T17-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      },
+      {
+        "id": "T17-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      },
+      {
+        "id": "T17-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T17-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      },
+      {
+        "id": "T17-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      },
+      {
+        "id": "T17-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：单位圆、坐标轴、角度弧和三角函数投影。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_plot;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 17,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T18",
+    "slug": "bar-chart",
+    "title": "Bar chart",
+    "category": "statistical plot",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：坐标轴、分组柱形和数值刻度。",
+    "source_url": "https://texample.net/bar-chart/",
+    "target_url": "https://texample.net/files/bar-chart.png",
+    "target_path": "benchmark/targets/T18_bar-chart.png",
+    "previous_tikz_path": "benchmark/redraws/T18_bar-chart.tex",
+    "difficulty_tags": [
+      "statistical_plot",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T18-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      },
+      {
+        "id": "T18-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      },
+      {
+        "id": "T18-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      },
+      {
+        "id": "T18-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      },
+      {
+        "id": "T18-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T18-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      },
+      {
+        "id": "T18-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      },
+      {
+        "id": "T18-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：坐标轴、分组柱形和数值刻度。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "statistical_plot;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 18,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T19",
+    "slug": "bayes",
+    "title": "Bayesian Probability Illustration Diagram",
+    "category": "probability diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：先验、似然、证据、后验之间的概率更新结构。",
+    "source_url": "https://texample.net/bayes/",
+    "target_url": "https://texample.net/files/bayes.png",
+    "target_path": "benchmark/targets/T19_bayes.png",
+    "previous_tikz_path": "benchmark/redraws/T19_bayes.tex",
+    "difficulty_tags": [
+      "probability_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T19-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      },
+      {
+        "id": "T19-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      },
+      {
+        "id": "T19-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      },
+      {
+        "id": "T19-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      },
+      {
+        "id": "T19-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T19-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      },
+      {
+        "id": "T19-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      },
+      {
+        "id": "T19-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：先验、似然、证据、后验之间的概率更新结构。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "probability_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 19,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T20",
+    "slug": "commutative-diagram",
+    "title": "Commutative diagram with crossing edges",
+    "category": "mathematical diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求保持主要对象、空间关系、文本标签和视觉风格。图形目标：数学对象节点、交换箭头和交叉路径。",
+    "source_url": "https://texample.net/commutative-diagram/",
+    "target_url": "https://texample.net/files/commutative-diagram.png",
+    "target_path": "benchmark/targets/T20_commutative-diagram.png",
+    "previous_tikz_path": "benchmark/redraws/T20_commutative-diagram.tex",
+    "difficulty_tags": [
+      "mathematical_diagram",
+      "midterm_inherited"
+    ],
+    "target_constraints": [
+      {
+        "id": "T20-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      },
+      {
+        "id": "T20-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      },
+      {
+        "id": "T20-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      },
+      {
+        "id": "T20-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      },
+      {
+        "id": "T20-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T20-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      },
+      {
+        "id": "T20-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      },
+      {
+        "id": "T20-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：数学对象节点、交换箭头和交叉路径。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mathematical_diagram;midterm_inherited"
+      }
+    ],
+    "metadata": {
+      "split": "core",
+      "source": "NLP_BIG_MID",
+      "midterm_order": 20,
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution"
+    }
+  },
+  {
+    "case_id": "T21",
+    "slug": "data-flow-diagram",
+    "title": "Data flow diagram",
+    "category": "flow/process",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：数据处理模块、输入输出和有向数据流构成的数据流图。",
+    "source_url": "https://texample.net/data-flow-diagram/",
+    "target_url": "https://texample.net/files/data-flow-diagram.png",
+    "target_path": "benchmark/targets/T21_data-flow-diagram.png",
+    "difficulty_tags": [
+      "flow",
+      "directed_edges",
+      "process_nodes"
+    ],
+    "target_constraints": [
+      {
+        "id": "T21-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      },
+      {
+        "id": "T21-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      },
+      {
+        "id": "T21-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      },
+      {
+        "id": "T21-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      },
+      {
+        "id": "T21-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T21-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      },
+      {
+        "id": "T21-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      },
+      {
+        "id": "T21-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：数据处理模块、输入输出和有向数据流构成的数据流图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "flow;directed_edges;process_nodes"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "852802ed8342cb0a9d0ff7e0200bea4e01c63a03f5dd1ca860ddb45c1ca5a57b",
+      "target_bytes": 30886
+    }
+  },
+  {
+    "case_id": "T22",
+    "slug": "fault-tree",
+    "title": "Fault tree",
+    "category": "tree/hierarchy",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+    "source_url": "https://texample.net/fault-tree/",
+    "target_url": "https://texample.net/files/fault-tree.png",
+    "target_path": "benchmark/targets/T22_fault-tree.png",
+    "difficulty_tags": [
+      "tree",
+      "logic_gates",
+      "hierarchy"
+    ],
+    "target_constraints": [
+      {
+        "id": "T22-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      },
+      {
+        "id": "T22-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      },
+      {
+        "id": "T22-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      },
+      {
+        "id": "T22-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      },
+      {
+        "id": "T22-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T22-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      },
+      {
+        "id": "T22-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      },
+      {
+        "id": "T22-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：以故障事件为根节点、逻辑门和叶子事件组成的层级树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;logic_gates;hierarchy"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "49a35aca6d44aacdb27143064142991d83c4f9eb2727925d6743d867cd2c9fe8",
+      "target_bytes": 80918
+    }
+  },
+  {
+    "case_id": "T23",
+    "slug": "fir-filter-1",
+    "title": "Finite impulse response filter",
+    "category": "signal/block diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+    "source_url": "https://texample.net/fir-filter-1/",
+    "target_url": "https://texample.net/files/fir-filter-1.png",
+    "target_path": "benchmark/targets/T23_fir-filter-1.png",
+    "difficulty_tags": [
+      "signal_flow",
+      "blocks",
+      "arrows"
+    ],
+    "target_constraints": [
+      {
+        "id": "T23-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      },
+      {
+        "id": "T23-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      },
+      {
+        "id": "T23-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      },
+      {
+        "id": "T23-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      },
+      {
+        "id": "T23-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T23-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      },
+      {
+        "id": "T23-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      },
+      {
+        "id": "T23-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：延迟单元、抽头、加法器和信号箭头组成的 FIR 滤波器框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "signal_flow;blocks;arrows"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "d888fbac301d28bbf004c7757d721f5aa38f32d2114fcc32982a3fbcf3a41b64",
+      "target_bytes": 27577
+    }
+  },
+  {
+    "case_id": "T24",
+    "slug": "free-body-diagrams",
+    "title": "Free body diagrams",
+    "category": "geometry/physics",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+    "source_url": "https://texample.net/free-body-diagrams/",
+    "target_url": "https://texample.net/files/free-body-diagrams.png",
+    "target_path": "benchmark/targets/T24_free-body-diagrams.png",
+    "difficulty_tags": [
+      "geometry",
+      "arrows",
+      "labels"
+    ],
+    "target_constraints": [
+      {
+        "id": "T24-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      },
+      {
+        "id": "T24-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      },
+      {
+        "id": "T24-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      },
+      {
+        "id": "T24-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      },
+      {
+        "id": "T24-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T24-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      },
+      {
+        "id": "T24-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      },
+      {
+        "id": "T24-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：刚体、受力箭头、角度和重力标注组成的物理受力图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;arrows;labels"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "1697141ec6262d2a1132b3fe97d053a2a9a5ee6765eaba6b416681bde961b7da",
+      "target_bytes": 21321
+    }
+  },
+  {
+    "case_id": "T25",
+    "slug": "kalman-filter",
+    "title": "Kalman Filter System Model",
+    "category": "control/system",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+    "source_url": "https://texample.net/kalman-filter/",
+    "target_url": "https://texample.net/files/kalman-filter.png",
+    "target_path": "benchmark/targets/T25_kalman-filter.png",
+    "difficulty_tags": [
+      "control",
+      "feedback",
+      "blocks"
+    ],
+    "target_constraints": [
+      {
+        "id": "T25-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T25-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T25-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T25-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T25-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T25-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T25-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T25-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：状态估计、观测、反馈和噪声节点组成的卡尔曼滤波系统图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "4a0a80ab0589800c4629de3fbf452473d91b3b39dc2677372d3d2c661416311d",
+      "target_bytes": 78653
+    }
+  },
+  {
+    "case_id": "T26",
+    "slug": "mindmap",
+    "title": "Mindmap",
+    "category": "tree/hierarchy",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：中心主题向多层分支发散的思维导图。",
+    "source_url": "https://texample.net/mindmap/",
+    "target_url": "https://texample.net/files/mindmap.png",
+    "target_path": "benchmark/targets/T26_mindmap.png",
+    "difficulty_tags": [
+      "mindmap",
+      "radial_layout",
+      "hierarchy"
+    ],
+    "target_constraints": [
+      {
+        "id": "T26-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      },
+      {
+        "id": "T26-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      },
+      {
+        "id": "T26-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      },
+      {
+        "id": "T26-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      },
+      {
+        "id": "T26-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T26-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      },
+      {
+        "id": "T26-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      },
+      {
+        "id": "T26-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：中心主题向多层分支发散的思维导图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "mindmap;radial_layout;hierarchy"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "87cdf8b67da49305f85dcaac0487713bbfe6e121290f91bd949a109286f1e17a",
+      "target_bytes": 70863
+    }
+  },
+  {
+    "case_id": "T27",
+    "slug": "probability-tree",
+    "title": "Probability tree",
+    "category": "tree/probability",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：分支概率、事件标签和叶子结果组成的概率树。",
+    "source_url": "https://texample.net/probability-tree/",
+    "target_url": "https://texample.net/files/probability-tree.png",
+    "target_path": "benchmark/targets/T27_probability-tree.png",
+    "difficulty_tags": [
+      "tree",
+      "labels",
+      "probability"
+    ],
+    "target_constraints": [
+      {
+        "id": "T27-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      },
+      {
+        "id": "T27-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      },
+      {
+        "id": "T27-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      },
+      {
+        "id": "T27-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      },
+      {
+        "id": "T27-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T27-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      },
+      {
+        "id": "T27-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      },
+      {
+        "id": "T27-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：分支概率、事件标签和叶子结果组成的概率树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;labels;probability"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "f2a4a1e558d31b298e1ea0f8d3eb60aa4da0632c9e465f31a84c74c40207bbd1",
+      "target_bytes": 35592
+    }
+  },
+  {
+    "case_id": "T28",
+    "slug": "prims-algorithm",
+    "title": "Prim’s algorithm",
+    "category": "graph/algorithm",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：加权图中节点、边权和最小生成树高亮的算法示意。",
+    "source_url": "https://texample.net/prims-algorithm/",
+    "target_url": "https://texample.net/files/prims-algorithm.png",
+    "target_path": "benchmark/targets/T28_prims-algorithm.png",
+    "difficulty_tags": [
+      "graph",
+      "weights",
+      "highlight"
+    ],
+    "target_constraints": [
+      {
+        "id": "T28-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      },
+      {
+        "id": "T28-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      },
+      {
+        "id": "T28-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      },
+      {
+        "id": "T28-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      },
+      {
+        "id": "T28-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T28-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      },
+      {
+        "id": "T28-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      },
+      {
+        "id": "T28-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：加权图中节点、边权和最小生成树高亮的算法示意。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "graph;weights;highlight"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "f932e4cbc176b09e9bb6b043e65b84cc963ea1f424635c63166e9802ef9d90c7",
+      "target_bytes": 45027
+    }
+  },
+  {
+    "case_id": "T29",
+    "slug": "scatterplot",
+    "title": "Scatterplot",
+    "category": "plot/statistics",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：坐标轴、离散点和趋势分布构成的散点图。",
+    "source_url": "https://texample.net/scatterplot/",
+    "target_url": "https://texample.net/files/scatterplot.png",
+    "target_path": "benchmark/targets/T29_scatterplot.png",
+    "difficulty_tags": [
+      "plot",
+      "axes",
+      "points"
+    ],
+    "target_constraints": [
+      {
+        "id": "T29-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      },
+      {
+        "id": "T29-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      },
+      {
+        "id": "T29-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      },
+      {
+        "id": "T29-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      },
+      {
+        "id": "T29-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T29-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      },
+      {
+        "id": "T29-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      },
+      {
+        "id": "T29-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：坐标轴、离散点和趋势分布构成的散点图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "plot;axes;points"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "c5f0e535688c15e7cd8d4196fdd5cd9037c49cf2ea1c4b5f19d4a447f1c29a62",
+      "target_bytes": 32712
+    }
+  },
+  {
+    "case_id": "T30",
+    "slug": "scenario-tree",
+    "title": "Scenario tree",
+    "category": "tree/decision",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：多阶段情景节点和分支构成的决策/场景树。",
+    "source_url": "https://texample.net/scenario-tree/",
+    "target_url": "https://texample.net/files/scenario-tree.png",
+    "target_path": "benchmark/targets/T30_scenario-tree.png",
+    "difficulty_tags": [
+      "tree",
+      "multi_stage",
+      "labels"
+    ],
+    "target_constraints": [
+      {
+        "id": "T30-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      },
+      {
+        "id": "T30-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      },
+      {
+        "id": "T30-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      },
+      {
+        "id": "T30-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      },
+      {
+        "id": "T30-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T30-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      },
+      {
+        "id": "T30-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      },
+      {
+        "id": "T30-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多阶段情景节点和分支构成的决策/场景树。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "tree;multi_stage;labels"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "a46be33bbc56d7dd8c4845377a3460eb07d4eba30ce0bfdfc96cf6ac8616e7b1",
+      "target_bytes": 49184
+    }
+  },
+  {
+    "case_id": "T31",
+    "slug": "logic-matrix",
+    "title": "Logic diagram",
+    "category": "circuit/logic",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+    "source_url": "https://texample.net/logic-matrix/",
+    "target_url": "https://texample.net/files/logic-matrix.png",
+    "target_path": "benchmark/targets/T31_logic-matrix.png",
+    "difficulty_tags": [
+      "logic",
+      "circuit",
+      "ports"
+    ],
+    "target_constraints": [
+      {
+        "id": "T31-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      },
+      {
+        "id": "T31-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      },
+      {
+        "id": "T31-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      },
+      {
+        "id": "T31-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      },
+      {
+        "id": "T31-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T31-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      },
+      {
+        "id": "T31-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      },
+      {
+        "id": "T31-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：逻辑门、输入输出端口和连线组成的逻辑电路图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "logic;circuit;ports"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "fa501ed87e77f09173fb8e99f44ff3d55b6ade7e154566184683e97d9c52e451",
+      "target_bytes": 40074
+    }
+  },
+  {
+    "case_id": "T32",
+    "slug": "periodic-table-of-chemical-elements",
+    "title": "Periodic Table of Chemical Elements",
+    "category": "dense text/grid",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：周期表网格、元素符号、颜色分区和密集文本标签。",
+    "source_url": "https://texample.net/periodic-table-of-chemical-elements/",
+    "target_url": "https://texample.net/files/periodic-table-of-chemical-elements.png",
+    "target_path": "benchmark/targets/T32_periodic-table-of-chemical-elements.png",
+    "difficulty_tags": [
+      "grid",
+      "dense_text",
+      "color_regions"
+    ],
+    "target_constraints": [
+      {
+        "id": "T32-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      },
+      {
+        "id": "T32-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      },
+      {
+        "id": "T32-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      },
+      {
+        "id": "T32-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      },
+      {
+        "id": "T32-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T32-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      },
+      {
+        "id": "T32-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      },
+      {
+        "id": "T32-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：周期表网格、元素符号、颜色分区和密集文本标签。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "grid;dense_text;color_regions"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "7c9e42ea0c97e7231f67c6b73cbf569fad790c50ed10b2aa4a57987c512733da",
+      "target_bytes": 127871
+    }
+  },
+  {
+    "case_id": "T33",
+    "slug": "angles-quotes",
+    "title": "Drawing angles using the PG 3.0 angles and quotes libraries",
+    "category": "geometry/math",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：几何线段、角度弧线和角度标签组成的平面几何图。",
+    "source_url": "https://texample.net/angles-quotes/",
+    "target_url": "https://texample.net/files/angles-quotes.png",
+    "target_path": "benchmark/targets/T33_angles-quotes.png",
+    "difficulty_tags": [
+      "geometry",
+      "angles",
+      "labels"
+    ],
+    "target_constraints": [
+      {
+        "id": "T33-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      },
+      {
+        "id": "T33-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      },
+      {
+        "id": "T33-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      },
+      {
+        "id": "T33-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      },
+      {
+        "id": "T33-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T33-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      },
+      {
+        "id": "T33-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      },
+      {
+        "id": "T33-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：几何线段、角度弧线和角度标签组成的平面几何图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;angles;labels"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "0b148c682106957c0dea8efa441575a83b74d178f30f5228b7d9f9d28b530ef7",
+      "target_bytes": 3066
+    }
+  },
+  {
+    "case_id": "T34",
+    "slug": "control-system-principles",
+    "title": "Control system principles",
+    "category": "control/system",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+    "source_url": "https://texample.net/control-system-principles/",
+    "target_url": "https://texample.net/files/control-system-principles.png",
+    "target_path": "benchmark/targets/T34_control-system-principles.png",
+    "difficulty_tags": [
+      "control",
+      "feedback",
+      "blocks"
+    ],
+    "target_constraints": [
+      {
+        "id": "T34-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T34-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T34-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T34-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T34-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T34-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T34-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      },
+      {
+        "id": "T34-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：控制器、被控对象、反馈回路和信号箭头构成的控制系统框图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "control;feedback;blocks"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "e0c9473b369fcd62b549af75f3d3b2a63ca48ebcad179d09ec054270c88fdddc",
+      "target_bytes": 25390
+    }
+  },
+  {
+    "case_id": "T35",
+    "slug": "line-junctions",
+    "title": "Block diagram line junctions",
+    "category": "flow/block diagram",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+    "source_url": "https://texample.net/line-junctions/",
+    "target_url": "https://texample.net/files/line-junctions.png",
+    "target_path": "benchmark/targets/T35_line-junctions.png",
+    "difficulty_tags": [
+      "blocks",
+      "junctions",
+      "routing"
+    ],
+    "target_constraints": [
+      {
+        "id": "T35-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      },
+      {
+        "id": "T35-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      },
+      {
+        "id": "T35-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      },
+      {
+        "id": "T35-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      },
+      {
+        "id": "T35-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T35-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      },
+      {
+        "id": "T35-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      },
+      {
+        "id": "T35-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：多个模块、折线连接和分叉汇合点组成的框图连线示例。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "blocks;junctions;routing"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "e51294107a9686142267cb72832a3f6621e949e04137500bba1e29fdefdf175f",
+      "target_bytes": 28137
+    }
+  },
+  {
+    "case_id": "T36",
+    "slug": "pythagoras-triangle",
+    "title": "Pythagorean triangle with the squares of its sides and labels",
+    "category": "geometry/math",
+    "task_type": "image_to_tikz",
+    "prompt": "请根据参考图复刻一个可编译的 TikZ 图。要求显式保持对象、连线/层级、几何布局、样式和文本标签。图形目标：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+    "source_url": "https://texample.net/pythagoras-triangle/",
+    "target_url": "https://texample.net/files/pythagoras-triangle.png",
+    "target_path": "benchmark/targets/T36_pythagoras-triangle.png",
+    "difficulty_tags": [
+      "geometry",
+      "polygons",
+      "labels"
+    ],
+    "target_constraints": [
+      {
+        "id": "T36-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      },
+      {
+        "id": "T36-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      },
+      {
+        "id": "T36-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      },
+      {
+        "id": "T36-C4",
+        "layer": "style",
+        "description": "保留主要颜色、线型、箭头或填充风格：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      },
+      {
+        "id": "T36-C5",
+        "layer": "text",
+        "description": "保留关键标签、公式或编号文本：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      }
+    ],
+    "unchanged_constraints": [
+      {
+        "id": "T36-C1",
+        "layer": "object",
+        "description": "保留目标图中的主要对象集合：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      },
+      {
+        "id": "T36-C2",
+        "layer": "relation",
+        "description": "保留主要连接、层级或拓扑关系：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      },
+      {
+        "id": "T36-C3",
+        "layer": "geometry",
+        "description": "保留关键相对位置、对齐关系和布局方向：直角三角形、三边正方形和面积/边长标签组成的几何证明图。",
+        "weight": 1.0,
+        "required": true,
+        "evidence": "geometry;polygons;labels"
+      }
+    ],
+    "metadata": {
+      "split": "extension",
+      "source": "TeXample.net",
+      "license": "TeXample.net CC BY-SA 4.0; keep source URL attribution",
+      "target_sha256": "340f77fd4bd6b2ff70c83e34a6db7ce22c6add23ec1ff6350350be0172589c31",
+      "target_bytes": 26461
+    }
+  }
+]

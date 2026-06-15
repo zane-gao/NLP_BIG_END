@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA"/>
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">Taxonomy：错误不是只有编译失败</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">把程序可执行和约束满足拆开，避免用 compile pass 误判模型能力。</text>
+  </g>
+  <g id="taxonomy-grid">
+    <g id="tax-compile">
+      <rect x="56" y="158" width="270" height="128" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/terminal" x="78" y="180" width="32" height="32" fill="#E8590C" stroke-width="2"/>
+      <text x="124" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">编译/语法错误</text>
+      <text x="78" y="240" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="78" dy="0">库缺失、括号不匹配、</tspan>
+        <tspan x="78" dy="22">undefined control sequence。</tspan>
+      </text>
+    </g>
+    <g id="tax-object">
+      <rect x="356" y="158" width="270" height="128" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/bug" x="378" y="180" width="32" height="32" fill="#E8590C" stroke-width="2"/>
+      <text x="424" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">对象遗漏/幻觉</text>
+      <text x="378" y="240" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="378" dy="0">少画关键节点，或多画</tspan>
+        <tspan x="378" dy="22">任务里不存在的元素。</tspan>
+      </text>
+    </g>
+    <g id="tax-style">
+      <rect x="656" y="158" width="270" height="128" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/file-code" x="678" y="180" width="32" height="32" fill="#E8590C" stroke-width="2"/>
+      <text x="724" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">属性错误</text>
+      <text x="678" y="240" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="678" dy="0">颜色、形状、线型、箭头</tspan>
+        <tspan x="678" dy="22">方向或节点样式错误。</tspan>
+      </text>
+    </g>
+    <g id="tax-spatial">
+      <rect x="956" y="158" width="268" height="128" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/target" x="978" y="180" width="32" height="32" fill="#E8590C" stroke-width="2"/>
+      <text x="1024" y="202" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">空间关系错误</text>
+      <text x="978" y="240" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="978" dy="0">上下左右、包含、对齐、</tspan>
+        <tspan x="978" dy="22">距离和层级关系错位。</tspan>
+      </text>
+    </g>
+    <g id="tax-label">
+      <rect x="56" y="318" width="370" height="128" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/code" x="78" y="340" width="32" height="32" fill="#E8590C" stroke-width="2"/>
+      <text x="124" y="362" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">文本/标签错误</text>
+      <text x="78" y="400" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="78" dy="0">公式、编号、图例、边标签漂移，</tspan>
+        <tspan x="78" dy="22">或 CJK/数学文本处理错误。</tspan>
+      </text>
+    </g>
+    <g id="tax-visual">
+      <rect x="456" y="318" width="370" height="128" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/chart-dots" x="478" y="340" width="32" height="32" fill="#E8590C" stroke-width="2"/>
+      <text x="524" y="362" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">复刻相似度不足</text>
+      <text x="478" y="400" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="478" dy="0">整体结构、比例、前景边缘和</tspan>
+        <tspan x="478" dy="22">视觉布局与目标图偏离。</tspan>
+      </text>
+    </g>
+    <g id="tax-revision">
+      <rect x="856" y="318" width="368" height="128" rx="8" fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1"/>
+      <use data-icon="tabler-outline/arrows-transfer-up-down" x="878" y="340" width="32" height="32" fill="#E8590C" stroke-width="2"/>
+      <text x="924" y="362" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">修订污染</text>
+      <text x="878" y="400" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">
+        <tspan x="878" dy="0">改 A 时破坏 B，局部修订导致</tspan>
+        <tspan x="878" dy="22">全局退化或不变量丢失。</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="intervention-band">
+    <rect x="56" y="500" width="1168" height="96" rx="8" fill="#1D1D1F"/>
+    <use data-icon="tabler-outline/settings-automation" x="84" y="526" width="36" height="36" fill="#0B7285" stroke-width="2"/>
+    <text x="140" y="537" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">工程干预路径</text>
+    <text x="140" y="570" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#D9E2EC">
+      Parser 抽约束 → IR 保留对象/关系/样式 → Verifier 定位失败约束 → Repair Agent 局部修复。
+    </text>
+    <rect x="966" y="526" width="198" height="36" rx="18" fill="#FFF4E8"/>
+    <text x="1065" y="550" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="14" font-weight="700" fill="#E8590C">compile ≠ constraint</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Taxonomy derived from benchmark error analysis and repair design</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">06 / 19</text>
+  </g>
+</svg>

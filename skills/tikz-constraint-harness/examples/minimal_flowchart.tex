@@ -1,0 +1,15 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\begin{document}
+\begin{tikzpicture}[
+  node distance=12mm,
+  block/.style={draw, rounded corners, align=center, minimum width=24mm, minimum height=8mm},
+  arrow/.style={-{Latex}, thick}
+]
+\node[block] (input) {Input};
+\node[block, right=of input] (process) {Process};
+\node[block, right=of process] (output) {Output};
+\draw[arrow] (input) -- (process);
+\draw[arrow] (process) -- (output);
+\end{tikzpicture}
+\end{document}

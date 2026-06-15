@@ -1,0 +1,67 @@
+[
+  {
+    "family": "OpenAI",
+    "target_model": "gpt-5.5-pro",
+    "used_model": "gpt-5.5",
+    "run_id": "strongest_smoke_openai_fallback_proxy_20260614",
+    "status": "fallback_complete",
+    "note": "Primary gpt-5.5-pro returned proxy model_not_found; fallback gpt-5.5 completed one real case.",
+    "n": 1,
+    "compile": 1.0,
+    "render": 1.0,
+    "csr": 1.0,
+    "rpr": 1.0,
+    "ssim": 0.7565
+  },
+  {
+    "family": "Anthropic",
+    "target_model": "claude-fable-5",
+    "used_model": "claude-opus-4-8",
+    "run_id": "strongest_smoke_claude_fallback_20260614",
+    "status": "fallback_complete",
+    "note": "Primary claude-fable-5 returned no available distributor; fallback claude-opus-4-8 completed one real case.",
+    "n": 1,
+    "compile": 1.0,
+    "render": 1.0,
+    "csr": 1.0,
+    "rpr": 1.0,
+    "ssim": 0.8645
+  },
+  {
+    "family": "DeepSeek",
+    "target_model": "deepseek-v4-pro",
+    "used_model": "deepseek-v4-pro",
+    "run_id": "strongest_smoke_deepseek_20260614",
+    "status": "complete",
+    "note": "Official DeepSeek API completed one real case.",
+    "n": 1,
+    "compile": 1.0,
+    "render": 1.0,
+    "csr": 1.0,
+    "rpr": 1.0,
+    "ssim": 0.8331
+  },
+  {
+    "family": "Gemini",
+    "target_model": "gemini-3.1-pro-preview",
+    "used_model": "gemini-3.1-pro-preview",
+    "run_id": "strongest_smoke_gemini_20260614",
+    "status": "complete",
+    "note": "Polo proxy completed one real case; gemini-3-pro-preview fallback was unavailable.",
+    "n": 1,
+    "compile": 1.0,
+    "render": 1.0,
+    "csr": 0.0,
+    "rpr": 0.0,
+    "ssim": 0.8317
+  },
+  {
+    "family": "Qwen",
+    "target_model": "qwen3.7-max",
+    "used_model": "",
+    "run_id": "",
+    "status": "unavailable",
+    "note": "Polo proxy returned model_not_found for qwen3.7-max and qwen3.7-plus; no DashScope key was available in this shell.",
+    "n": 0
+  }
+]

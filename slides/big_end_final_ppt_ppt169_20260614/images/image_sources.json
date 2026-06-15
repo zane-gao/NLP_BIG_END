@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "filename": "texample_gallery_reference.png",
+      "slide": "P05",
+      "purpose": "reference",
+      "search_query": "computer code diagram",
+      "orientation": "landscape",
+      "provider": "wikimedia",
+      "stage": "all",
+      "title": "The computer tree-U.S. Army diagram.png",
+      "author": "Martin H. Weik",
+      "source_page_url": "https://commons.wikimedia.org/wiki/File:The_computer_tree-U.S._Army_diagram.png",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/The_computer_tree-U.S._Army_diagram.png",
+      "license_name": "Public Domain",
+      "license_url": "",
+      "license_tier": "no-attribution",
+      "attribution_required": false,
+      "width": 6601,
+      "height": 3822,
+      "attribution_text": "texample_gallery_reference.png — \"The computer tree-U.S. Army diagram.png\" by Martin H. Weik via Wikimedia Commons — license: Public Domain",
+      "status": "sourced"
+    }
+  ],
+  "generated_at": "2026-06-13T16:32:01.238055Z",
+  "license_verification": "provider metadata used; manual review recommended for external delivery"
+}

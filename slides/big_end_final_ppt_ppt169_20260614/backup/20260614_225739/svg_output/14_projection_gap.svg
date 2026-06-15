@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="leftScrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="54%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+    </linearGradient>
+    <marker id="gapArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#E8590C"/>
+    </marker>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+    <image href="../images/projection_gap_concept.png" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1280" height="720" fill="url(#leftScrim)"/>
+  </g>
+  <g id="header">
+    <text x="56" y="76" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">根因：Constraint-to-Program Projection Gap</text>
+    <text x="56" y="110" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">归因不能停在“投影不稳定”，需要落到架构、表示和训练目标三层。</text>
+  </g>
+  <g id="thesis">
+    <text x="72" y="196" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#0B7285">
+      <tspan x="72" dy="0">Projection Gap 的三层落点</tspan>
+    </text>
+    <text x="72" y="278" font-family="Microsoft YaHei, Arial, sans-serif" font-size="19" fill="#1D1D1F">
+      <tspan x="72" dy="0">1. 架构：自回归解码逐 token 决策，</tspan>
+      <tspan x="72" dy="30">   但图约束要求全局对象表和坐标一致。</tspan>
+      <tspan x="72" dy="34">2. 表示：对象、关系、标签是分布式软绑定，</tspan>
+      <tspan x="72" dy="30">   相似节点和局部修订会引入干扰。</tspan>
+      <tspan x="72" dy="34">3. 训练：token likelihood 奖励“像代码”，</tspan>
+      <tspan x="72" dy="30">   不直接奖励渲染后的语义正确。</tspan>
+    </text>
+  </g>
+  <g id="layer-labels">
+    <rect x="752" y="154" width="366" height="56" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/checklist" x="776" y="168" width="28" height="28" fill="#1C7ED6" stroke-width="2"/>
+    <text x="820" y="189" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">架构层</text>
+    <text x="956" y="189" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">autoregressive decoding</text>
+    <rect x="810" y="322" width="366" height="56" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/code" x="834" y="336" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+    <text x="878" y="357" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">表示层</text>
+    <text x="1014" y="357" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">distributed binding</text>
+    <rect x="720" y="490" width="366" height="56" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#D9E2EC" stroke-width="1"/>
+    <use data-icon="tabler-outline/target" x="744" y="504" width="28" height="28" fill="#0B7285" stroke-width="2"/>
+    <text x="788" y="525" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="20" font-weight="800" fill="#1D1D1F">训练层</text>
+    <text x="924" y="525" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">token objective mismatch</text>
+    <line x1="1094" y1="218" x2="1148" y2="292" stroke="#E8590C" stroke-width="3" stroke-dasharray="8,4" marker-end="url(#gapArrow)"/>
+    <line x1="1118" y1="386" x2="1068" y2="468" stroke="#E8590C" stroke-width="3" stroke-dasharray="8,4" marker-end="url(#gapArrow)"/>
+  </g>
+  <g id="harness-answer">
+    <rect x="72" y="506" width="520" height="92" rx="8" fill="#1D1D1F"/>
+    <use data-icon="tabler-outline/settings-automation" x="96" y="532" width="34" height="34" fill="#0B7285" stroke-width="2"/>
+    <text x="148" y="540" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF">Harness 为什么能修？</text>
+    <text x="148" y="572" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#D9E2EC">显式 IR、外部 skill、可执行反馈和局部修复，分别补足状态、先验、执行和定位。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Mechanism attribution grounded in diagnostic probes and external-feedback ablations</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">14 / 19</text>
+  </g>
+</svg>

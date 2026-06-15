@@ -1,0 +1,8 @@
+{
+  "base_cases": 36,
+  "tasks": 90,
+  "image_to_tikz": 36,
+  "text_to_tikz": 18,
+  "revision": 36,
+  "source": "20 inherited from NLP_BIG_MID; 16 resolved from TeXample list"
+}

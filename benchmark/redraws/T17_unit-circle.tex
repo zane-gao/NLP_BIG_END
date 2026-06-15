@@ -1,0 +1,21 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[scale=1.25,>=Stealth,every node/.style={font=\scriptsize}]
+  \draw[->] (-1.45,0) -- (1.55,0) node[right] {$x$};
+  \draw[->] (0,-1.35) -- (0,1.45) node[above] {$y$};
+  \draw[thick] (0,0) circle (1);
+  \draw[very thick,blue] (0,0) -- (45:1) node[above right] {$(\cos\theta,\sin\theta)$};
+  \draw[dashed] (45:1) -- ({cos(45)},0) node[below] {$\cos\theta$};
+  \draw[dashed] (45:1) -- (0,{sin(45)}) node[left] {$\sin\theta$};
+  \draw[->,orange!80!black] (.35,0) arc (0:45:.35); \node[orange!80!black] at (.48,.18) {$\theta$};
+  \node[below left] at (0,0) {$O$}; \node[below] at (1,0) {$1$}; \node[left] at (0,1) {$1$};
+\end{tikzpicture}
+
+\end{document}

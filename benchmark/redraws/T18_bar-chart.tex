@@ -1,0 +1,21 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[x=.75cm,y=.36cm,every node/.style={font=\scriptsize}]
+  \draw[->] (0,0) -- (7,0) node[right] {group};
+  \draw[->] (0,0) -- (0,8.2) node[above] {value};
+  \foreach \y in {2,4,6,8}{\draw[gray!35] (0,\y) -- (6.6,\y); \node[left] at (0,\y) {\y};}
+  \foreach \x/\h/\c/\lab in {1/5/blue!45/A,2/3/orange!65/B,3/6/green!50/C,4/4/red!45/D,5/7/purple!45/E}{
+    \fill[\c] (\x,-.02) rectangle ++(.55,\h);
+    \draw (\x,0) rectangle ++(.55,\h);
+    \node[below] at (\x+.27,0) {\lab};
+  }
+\end{tikzpicture}
+
+\end{document}

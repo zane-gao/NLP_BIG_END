@@ -1,0 +1,167 @@
+{
+  "status": "plan_ready",
+  "matrix": "/Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/strongest_model_matrix.json",
+  "method": "full_harness",
+  "cases": "/Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl",
+  "limit": 12,
+  "execute": false,
+  "dry_run": false,
+  "blocked_missing_key": [],
+  "runs": [
+    {
+      "family": "OpenAI",
+      "model": "gpt-5.5-pro",
+      "fallback_model": "gpt-5.5",
+      "provider": "openai",
+      "base_url": "https://api.openai.com",
+      "api_path": "/v1/chat/completions",
+      "api_key_env": "OPENAI_API_KEY",
+      "api_key_present": false,
+      "method": "full_harness",
+      "run_id": "strongest_openai_full_harness_20260614",
+      "dry_run": false,
+      "status": "planned",
+      "source_url": "https://developers.openai.com/api/docs/models/gpt-5.5-pro",
+      "source_checked_at": "2026-06-14",
+      "selection_policy": "Use the strongest officially documented OpenAI GPT-5.5 Pro model available to the runner.",
+      "runtime_validation": "If OpenAI-compatible chat completions rejects gpt-5.5-pro, record the exact error and retry only with fallback_model; never silently substitute a mini/nano model.",
+      "note": "The official model-specific page for gpt-5.5-pro returned HTTP 200 and contains the GPT-5.5 Pro model id. Runtime still must confirm account access.",
+      "attempts": [
+        {
+          "model": "gpt-5.5-pro",
+          "run_id": "strongest_openai_full_harness_20260614",
+          "status": "planned",
+          "returncode": null,
+          "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/run_benchmark.py --cases /Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl --limit 12 --methods full_harness --run-id strongest_openai_full_harness_20260614 --max-repair-iters 2 --resume",
+          "stdout_tail": "",
+          "stderr_tail": "",
+          "aggregate": null
+        }
+      ]
+    },
+    {
+      "family": "Anthropic",
+      "model": "claude-fable-5",
+      "fallback_model": "claude-opus-4-8",
+      "provider": "polo",
+      "base_url": "https://poloai.top",
+      "api_path": "/v1/chat/completions",
+      "api_key_env": "POLO_CLAUDE_API_KEY",
+      "api_key_present": false,
+      "method": "full_harness",
+      "run_id": "strongest_anthropic_full_harness_20260614",
+      "dry_run": false,
+      "status": "planned",
+      "source_url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "source_checked_at": "2026-06-14",
+      "selection_policy": "Use Anthropic's strongest widely released Claude model available through the configured OpenAI-compatible proxy.",
+      "runtime_validation": "If the proxy does not expose claude-fable-5, record the proxy error and retry with claude-opus-4-8 only as an explicit fallback.",
+      "note": "Anthropic docs identify claude-fable-5 as the most capable widely released model and suggest Opus 4.8 for very complex tasks when unsure.",
+      "attempts": [
+        {
+          "model": "claude-fable-5",
+          "run_id": "strongest_anthropic_full_harness_20260614",
+          "status": "planned",
+          "returncode": null,
+          "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/run_benchmark.py --cases /Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl --limit 12 --methods full_harness --run-id strongest_anthropic_full_harness_20260614 --max-repair-iters 2 --resume",
+          "stdout_tail": "",
+          "stderr_tail": "",
+          "aggregate": null
+        }
+      ]
+    },
+    {
+      "family": "DeepSeek",
+      "model": "deepseek-v4-pro",
+      "fallback_model": null,
+      "provider": "deepseek",
+      "base_url": "https://api.deepseek.com",
+      "api_path": "/chat/completions",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "api_key_present": false,
+      "method": "full_harness",
+      "run_id": "strongest_deepseek_full_harness_20260614",
+      "dry_run": false,
+      "status": "planned",
+      "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "source_checked_at": "2026-06-14",
+      "selection_policy": "Use the Pro tier model in the official DeepSeek API model table.",
+      "runtime_validation": "Do not use deepseek-v4-flash for final multi-family comparison; deprecated deepseek-chat/deepseek-reasoner aliases are only compatibility routes.",
+      "note": "DeepSeek API docs list deepseek-v4-pro and deepseek-v4-flash; deepseek-v4-pro is the stronger Pro tier.",
+      "attempts": [
+        {
+          "model": "deepseek-v4-pro",
+          "run_id": "strongest_deepseek_full_harness_20260614",
+          "status": "planned",
+          "returncode": null,
+          "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/run_benchmark.py --cases /Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl --limit 12 --methods full_harness --run-id strongest_deepseek_full_harness_20260614 --max-repair-iters 2 --resume",
+          "stdout_tail": "",
+          "stderr_tail": "",
+          "aggregate": null
+        }
+      ]
+    },
+    {
+      "family": "Gemini",
+      "model": "gemini-3.1-pro-preview",
+      "fallback_model": "gemini-3-pro-preview",
+      "provider": "polo",
+      "base_url": "https://poloai.top",
+      "api_path": "/v1/chat/completions",
+      "api_key_env": "POLO_API_KEY",
+      "api_key_present": false,
+      "method": "full_harness",
+      "run_id": "strongest_gemini_full_harness_20260614",
+      "dry_run": false,
+      "status": "planned",
+      "source_url": "https://ai.google.dev/gemini-api/docs/models",
+      "source_checked_at": "2026-06-14",
+      "selection_policy": "Use the strongest Gemini Pro model documented for advanced reasoning, coding, and agentic workflows and exposed by the OpenAI-compatible proxy.",
+      "runtime_validation": "If gemini-3.1-pro-preview is not exposed by the proxy, record the error and retry with a Pro-tier fallback only; do not substitute flash/lite models.",
+      "note": "Google documents gemini-3.1-pro-preview as improving the Gemini 3 Pro series for thinking, software engineering, and agentic workflows; final run must use a Pro model, not flash/lite.",
+      "attempts": [
+        {
+          "model": "gemini-3.1-pro-preview",
+          "run_id": "strongest_gemini_full_harness_20260614",
+          "status": "planned",
+          "returncode": null,
+          "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/run_benchmark.py --cases /Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl --limit 12 --methods full_harness --run-id strongest_gemini_full_harness_20260614 --max-repair-iters 2 --resume",
+          "stdout_tail": "",
+          "stderr_tail": "",
+          "aggregate": null
+        }
+      ]
+    },
+    {
+      "family": "Qwen",
+      "model": "qwen3.7-max",
+      "fallback_model": "qwen3.7-plus",
+      "provider": "dashscope",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "api_path": "/chat/completions",
+      "api_key_env": "DASHSCOPE_API_KEY",
+      "api_key_present": false,
+      "method": "full_harness",
+      "run_id": "strongest_qwen_full_harness_20260614",
+      "dry_run": false,
+      "status": "planned",
+      "source_url": "https://help.aliyun.com/zh/model-studio/models",
+      "source_checked_at": "2026-06-14",
+      "selection_policy": "Use the top Qwen text-generation model shown in Alibaba Model Studio's model list.",
+      "runtime_validation": "If qwen3.7-max is unavailable in the current DashScope account or region, record the error and retry with qwen3.7-plus only as an explicit fallback.",
+      "note": "Alibaba Model Studio model list places qwen3.7-max first under text generation, described as ordered from strongest capability to lowest cost.",
+      "attempts": [
+        {
+          "model": "qwen3.7-max",
+          "run_id": "strongest_qwen_full_harness_20260614",
+          "status": "planned",
+          "returncode": null,
+          "command": "/Users/zane/.codex/venvs/codex311/bin/python scripts/run_benchmark.py --cases /Users/zane/Desktop/NLP/HW/BIG_END/data/metadata/benchmark_subset_12.jsonl --limit 12 --methods full_harness --run-id strongest_qwen_full_harness_20260614 --max-repair-iters 2 --resume",
+          "stdout_tail": "",
+          "stderr_tail": "",
+          "aggregate": null
+        }
+      ]
+    }
+  ]
+}

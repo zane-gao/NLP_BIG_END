@@ -1,0 +1,19 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{angles,quotes,calc,arrows.meta}
+\begin{document}
+\begin{tikzpicture}[
+  force/.style={-{Latex}, thick, red!70!black},
+  edge/.style={thick}
+]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (C) at (1.2,2.2);
+\draw[edge] (A) -- (B) -- (C) -- cycle;
+\pic[draw, "$\theta$", angle eccentricity=1.35, angle radius=8mm] {angle=B--A--C};
+\draw[force] (C) -- ++(0,1.2) node[above] {$F$};
+\draw[force] (C) -- ++(0,-1.2) node[below] {$mg$};
+\node[below] at ($(A)!0.5!(B)$) {$a$};
+\node[above left] at ($(A)!0.5!(C)$) {$b$};
+\node[above right] at ($(B)!0.5!(C)$) {$c$};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,20 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usetikzlibrary{arrows.meta,positioning,trees}
+\begin{document}
+\begin{tikzpicture}[
+  level distance=14mm,
+  sibling distance=28mm,
+  every node/.style={draw, rounded corners, align=center, fill=green!8, minimum width=18mm},
+  edge from parent/.style={draw, -{Latex}}
+]
+\node {Root}
+  child { node {Left}
+    child { node {L1} }
+    child { node {L2} }
+  }
+  child { node {Right}
+    child { node {R1} }
+    child { node {R2} }
+  };
+\end{tikzpicture}
+\end{document}

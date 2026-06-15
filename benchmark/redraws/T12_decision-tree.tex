@@ -1,0 +1,17 @@
+
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,automata,backgrounds,calc,decorations.pathmorphing,fit,matrix,positioning,shadows,shapes,shapes.geometric,shapes.multipart}
+\begin{document}
+
+\begin{tikzpicture}[level distance=1.05cm,sibling distance=2.6cm,edge from parent/.style={draw,-Stealth},every node/.style={draw,rounded corners,fill=green!8,align=center,font=\scriptsize,text width=1.2cm}]
+  \node {Outlook}
+    child {node {Sunny} child {node {Humid\\no}} child {node {Normal\\yes}}}
+    child {node {Overcast\\yes}}
+    child {node {Rain} child {node {Wind\\no}} child {node {Calm\\yes}}};
+\end{tikzpicture}
+
+\end{document}

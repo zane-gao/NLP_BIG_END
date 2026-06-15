@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <marker id="pipeArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0B7285" />
+    </marker>
+    <marker id="repairArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#E8590C" />
+    </marker>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+    <rect x="0" y="132" width="1280" height="520" fill="#F6F8FA" />
+  </g>
+  <g id="header">
+    <text x="56" y="72" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="36" font-weight="800" fill="#1D1D1F">Harness：把隐式约束变成可执行反馈</text>
+    <text x="56" y="106" font-family="Microsoft YaHei, Arial, sans-serif" font-size="17" fill="#5C6773">核心是 Constraint IR + TikZ Skill Retrieval + Compile/Render/Verifier + Local Repair 的闭环。</text>
+  </g>
+  <g id="pipeline">
+    <line x1="130" y1="315" x2="1126" y2="315" stroke="#0B7285" stroke-width="4" marker-end="url(#pipeArrow)" />
+    <g id="stage-parser">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M64,186 H210 A8,8 0 0 1 218,194 V408 A8,8 0 0 1 210,416 H64 A8,8 0 0 1 56,408 V194 A8,8 0 0 1 64,186 Z" />
+      
+  <g transform="translate(111.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#1C7ED6" stroke-width="2">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+    <path d="M12 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v4.5" />
+    <path d="M14 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0" />
+    <path d="M18.5 19.5l2.5 2.5" />
+  </g>
+      <text x="137" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Task Parser</text>
+      <text x="137" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">抽取对象、关系、</text>
+      <text x="137" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">样式与修订目标</text>
+      <path fill="#EEF7FF" d="M95,378 H179 A13,13 0 0 1 192,391 V391 A13,13 0 0 1 179,404 H95 A13,13 0 0 1 82,391 V391 A13,13 0 0 1 95,378 Z" />
+      <text x="137" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#1C7ED6">Task</text>
+    </g>
+    <g id="stage-ir">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M262,186 H408 A8,8 0 0 1 416,194 V408 A8,8 0 0 1 408,416 H262 A8,8 0 0 1 254,408 V194 A8,8 0 0 1 262,186 Z" />
+      
+  <g transform="translate(309.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M8 12.75a4 1.75 0 1 0 8 0a4 1.75 0 1 0 -8 0" />
+    <path d="M8 12.5v3.75c0 .966 1.79 1.75 4 1.75s4 -.784 4 -1.75v-3.75" />
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+    <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" />
+  </g>
+      <text x="335" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Constraint IR</text>
+      <text x="335" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">对象、边、空间、</text>
+      <text x="335" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">文本和不变量</text>
+      <path fill="#E7F5F7" d="M293,378 H377 A13,13 0 0 1 390,391 V391 A13,13 0 0 1 377,404 H293 A13,13 0 0 1 280,391 V391 A13,13 0 0 1 293,378 Z" />
+      <text x="335" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">constraints</text>
+    </g>
+    <g id="stage-skill">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M460,186 H606 A8,8 0 0 1 614,194 V408 A8,8 0 0 1 606,416 H460 A8,8 0 0 1 452,408 V194 A8,8 0 0 1 460,186 Z" />
+      
+  <g transform="translate(507.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+    <path d="M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4" />
+    <path d="M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5" />
+  </g>
+      <text x="533" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Skill Retrieval</text>
+      <text x="533" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">检索 TeXample</text>
+      <text x="533" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">pattern 与模板</text>
+      <path fill="#E7F5F7" d="M491,378 H575 A13,13 0 0 1 588,391 V391 A13,13 0 0 1 575,404 H491 A13,13 0 0 1 478,391 V391 A13,13 0 0 1 491,378 Z" />
+      <text x="533" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">Skill</text>
+    </g>
+    <g id="stage-generate">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M658,186 H804 A8,8 0 0 1 812,194 V408 A8,8 0 0 1 804,416 H658 A8,8 0 0 1 650,408 V194 A8,8 0 0 1 658,186 Z" />
+      
+  <g transform="translate(705.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M7 8l-4 4l4 4" />
+    <path d="M17 8l4 4l-4 4" />
+    <path d="M14 4l-4 16" />
+  </g>
+      <text x="731" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Generator</text>
+      <text x="731" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">固定模型温度，</text>
+      <text x="731" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">只改变外部策略</text>
+      <path fill="#E7F5F7" d="M689,378 H773 A13,13 0 0 1 786,391 V391 A13,13 0 0 1 773,404 H689 A13,13 0 0 1 676,391 V391 A13,13 0 0 1 689,378 Z" />
+      <text x="731" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">TikZ</text>
+    </g>
+    <g id="stage-render">
+      <path fill="#FFFFFF" stroke="#D9E2EC" stroke-width="1" d="M856,186 H1002 A8,8 0 0 1 1010,194 V408 A8,8 0 0 1 1002,416 H856 A8,8 0 0 1 848,408 V194 A8,8 0 0 1 856,186 Z" />
+      
+  <g transform="translate(903.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#1C7ED6" stroke-width="2">
+    <path d="M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3" />
+    <path d="M3 15a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2" />
+    <path d="M7 8l0 .01" />
+    <path d="M7 16l0 .01" />
+  </g>
+      <text x="929" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Compile + Render</text>
+      <text x="929" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">编译日志、PDF、</text>
+      <text x="929" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">PNG 视觉证据</text>
+      <path fill="#EEF7FF" d="M887,378 H971 A13,13 0 0 1 984,391 V391 A13,13 0 0 1 971,404 H887 A13,13 0 0 1 874,391 V391 A13,13 0 0 1 887,378 Z" />
+      <text x="929" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#1C7ED6">render.png</text>
+    </g>
+    <g id="stage-verify">
+      <path fill="#FFFFFF" stroke="#0B7285" stroke-width="1.5" d="M1054,186 H1216 A8,8 0 0 1 1224,194 V408 A8,8 0 0 1 1216,416 H1054 A8,8 0 0 1 1046,408 V194 A8,8 0 0 1 1054,186 Z" />
+      
+  <g transform="translate(1110.0, 216.0) scale(2.0833333333333335)" fill="none" stroke="#0B7285" stroke-width="2">
+    <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+    <path d="M15 19l2 2l4 -4" />
+  </g>
+      <text x="1135" y="298" text-anchor="middle" font-family="SimHei, Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="800" fill="#1D1D1F">Verifier</text>
+      <text x="1135" y="330" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">检查编译、对象、</text>
+      <text x="1135" y="352" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="14" fill="#5C6773">布局、视觉和修订</text>
+      <path fill="#E7F5F7" d="M1089,378 H1181 A13,13 0 0 1 1194,391 V391 A13,13 0 0 1 1181,404 H1089 A13,13 0 0 1 1076,391 V391 A13,13 0 0 1 1089,378 Z" />
+      <text x="1135" y="396" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="700" fill="#0B7285">Audit</text>
+    </g>
+  </g>
+  <g id="repair-loop">
+    <path d="M 1135 432 C 1080 542, 758 568, 724 436" fill="none" stroke="#E8590C" stroke-width="3" stroke-dasharray="8,4" marker-end="url(#repairArrow)" />
+    <path fill="#FFF4E8" stroke="#E8590C" stroke-width="1" d="M768,526 H1066 A8,8 0 0 1 1074,534 V572 A8,8 0 0 1 1066,580 H768 A8,8 0 0 1 760,572 V534 A8,8 0 0 1 768,526 Z" />
+    
+  <g transform="translate(784.0, 540.0) scale(1.0833333333333333)" fill="none" stroke="#E8590C" stroke-width="2">
+    <path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" />
+    <path d="M10 9v6l5 -3l-5 -3" />
+  </g>
+    <text x="826" y="559" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" font-weight="700" fill="#E8590C">Repair Agent：按失败约束局部修复</text>
+  </g>
+  <g id="output-band">
+    <path fill="#1D1D1F" d="M64,604 H1216 A8,8 0 0 1 1224,612 V638 A8,8 0 0 1 1216,646 H64 A8,8 0 0 1 56,638 V612 A8,8 0 0 1 64,604 Z" />
+    <text x="84" y="631" font-family="Microsoft YaHei, Arial, sans-serif" font-size="16" fill="#FFFFFF">输出：最终程序 + 编译/渲染证据 + 指标报告；每一步都可复现。</text>
+  </g>
+  <g id="footer">
+    <text x="56" y="690" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">Architecture: explicit constraints, retrieval priors, executable feedback and local repair</text>
+    <text x="1224" y="690" text-anchor="end" font-family="Microsoft YaHei, Arial, sans-serif" font-size="12" fill="#8A94A3">08 / 19</text>
+  </g>
+</svg>
