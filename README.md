@@ -155,15 +155,24 @@ PYTHONPATH=. python3 scripts/aggregate_runs.py api_smoke_YYYYMMDD
 
 如果所选模型支持 OpenAI-compatible `image_url` 多模态消息，可额外加 `--include-image-url`；否则任务会使用文字约束、TeXample 来源和 pattern 检索进行复刻。
 
-PPT 位图资产可用 PoloAPI 图片接口重生成；提示词位于 `slides/big_end_final_ppt_ppt169_20260614/images/image_prompts.json`：
+PPT 位图资产可用 `yunwu.ai` 图片接口重生成；提示词位于 `slides/big_end_final_ppt_ppt169_20260614/images/image_prompts.json`：
+
+当前用户已明确：`gpt-image-2` 可能等待很久，后续默认不再自动调用 API 生图；需要替换报告主图或根因机制图时，优先使用 `docs/report_concept_image_prompts.md` 中的文字描述交给外部生图流程。下面命令仅作为可复现实验记录保留。
 
 ```bash
-export POLO_IMAGE_API_KEY="<runtime-only>"
-~/.codex/venvs/codex311/bin/python scripts/generate_ppt_images_polo.py --dry-run
-~/.codex/venvs/codex311/bin/python scripts/generate_ppt_images_polo.py --overwrite
+export YUNWU_API_KEY="<runtime-only>"
+export BIG_END_IMAGE_BASE_URL=https://yunwu.ai/v1
+export BIG_END_IMAGE_API_PATH=/images/generations
+export BIG_END_IMAGE_API_KEY_ENV=YUNWU_API_KEY
+export BIG_END_IMAGE_MODEL=gpt-image-2-all
+export BIG_END_IMAGE_SIZE=1024x1024
+export BIG_END_IMAGE_QUALITY=low
+export BIG_END_IMAGE_OUTPUT_FORMAT=png
+export BIG_END_IMAGE_AUTH_SCHEME=raw
+~/.codex/venvs/codex311/bin/python scripts/generate_report_concept_images_yunwu.py --only projection_gap_mechanism.png --overwrite
 ```
 
-默认模型为 `gpt-image-2`，接口为 `https://poloai.top/v1/images/generations`。如通道要求 Bearer 鉴权，加 `--auth-scheme bearer`。
+默认模型为 `gpt-image-2-all`，接口为 `https://yunwu.ai/v1/images/generations`。本仓库当前报告图成功口径为 `size=1024x1024`、`quality=low`、`output_format=png`，鉴权使用原始 key 作为 `Authorization` 头，不加 OpenAI 风格鉴权前缀。
 
 ## 核心指标
 

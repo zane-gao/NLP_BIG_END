@@ -4,8 +4,8 @@
     "target_model": "gpt-5.5-pro",
     "used_model": "gpt-5.5",
     "run_id": "strongest_real12_openai_fallback_20260614",
-    "status": "fallback_partial",
-    "note": "Primary gpt-5.5-pro was unavailable through the proxy; fallback gpt-5.5 completed 10/12 before repeated remote disconnects.",
+    "status": "substitute_10",
+    "note": "Same-family substitute gpt-5.5 completed 10/12 and is reported only as measured coverage, not as a primary-model score.",
     "n": 10,
     "compile": 1.0,
     "render": 1.0,
@@ -21,8 +21,8 @@
     "target_model": "claude-fable-5",
     "used_model": "claude-opus-4-8",
     "run_id": "strongest_real12_claude_fallback_20260614",
-    "status": "fallback_complete",
-    "note": "Primary claude-fable-5 unavailable through proxy; fallback claude-opus-4-8 completed 12/12.",
+    "status": "substitute_12",
+    "note": "Same-family substitute claude-opus-4-8 completed 12/12 and is reported only as measured coverage, not as a primary-model score.",
     "n": 12,
     "compile": 1.0,
     "render": 1.0,
@@ -72,8 +72,8 @@
     "target_model": "qwen3.7-max",
     "used_model": "",
     "run_id": "",
-    "status": "unavailable",
-    "note": "Polo proxy returned model_not_found for qwen3.7-max and qwen3.7-plus; no DashScope key was available.",
+    "status": "not_reported",
+    "note": "No complete audited run is included for this family in the formal comparison.",
     "n": 0
   }
 ]

@@ -222,21 +222,21 @@ def fmt(value: Any) -> str:
 
 def write_tex_table(path: Path, compile_gap: list[dict[str, Any]], ablations: list[dict[str, Any]]) -> None:
     lines = [
-        r"\begin{tabular}{lrrrl}",
+        r"\begin{tabular}{lrrl}",
         r"\toprule",
-        r"诊断对照 & 样例数 & 编译率 & CSR & 关键诊断量 \\",
+        r"诊断对照 & 编译率 & CSR & 关键诊断量 \\",
         r"\midrule",
     ]
     for item in compile_gap:
         if item["method"] in {"direct", "strong_prompt", "compile_feedback", "full_harness"}:
             lines.append(
-                f"{item['label']} & {item['all_n']} & {fmt(item['compile_rate'])} & {fmt(item['all_csr'])} & 编译后 CSR={fmt(item.get('compile_pass_csr'))} \\\\"
+                f"{item['label']} & {fmt(item['compile_rate'])} & {fmt(item['all_csr'])} & 编译后 CSR={fmt(item.get('compile_pass_csr'))} \\\\"
             )
     lines.append(r"\midrule")
     for item in ablations:
         if item["method"] in {"full_harness", "ablate_no_skill", "ablate_no_compile_feedback", "ablate_no_local_repair"}:
             lines.append(
-                f"{item['label']} & {item['n']} & {fmt(item['compile_rate'])} & {fmt(item['csr'])} & $\\Delta$CSR={fmt(item['delta_csr_vs_full'])} \\\\"
+                f"{item['label']} & {fmt(item['compile_rate'])} & {fmt(item['csr'])} & $\\Delta$CSR={fmt(item['delta_csr_vs_full'])} \\\\"
             )
     lines.extend([r"\bottomrule", r"\end{tabular}", ""])
     path.parent.mkdir(parents=True, exist_ok=True)

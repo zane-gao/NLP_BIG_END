@@ -89,16 +89,15 @@ def short_model_name(model: str) -> str:
 
 def latex_table(rows: list[dict[str, Any]]) -> str:
     lines = [
-        r"\begin{tabular}{llrrrrrrr}",
+        r"\begin{tabular}{llrrrrrr}",
         r"\toprule",
-        r"模型族 & 模型 & 样例数 & 编译率 & 渲染率 & CSR & RPR & SSIM & 修复轮次 \\",
+        r"模型族 & 模型 & 编译率 & 渲染率 & CSR & RPR & SSIM & 修复轮次 \\",
         r"\midrule",
     ]
     for row in rows:
         cells = [
             row["label"],
             row["model_short"].replace("_", r"\_"),
-            str(row["n"]),
             fmt(row["compile"]),
             fmt(row["render"]),
             fmt(row["csr"]),

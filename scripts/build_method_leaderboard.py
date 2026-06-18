@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rank candidate TikZ harness methods and select the innovation method."""
+"""Rank TikZ harness methods while preserving the report's evidence scope."""
 
 from __future__ import annotations
 
@@ -15,6 +15,15 @@ from typing import Any
 
 DEFAULT_OUTPUT_JSON = Path("docs/method_leaderboard.json")
 DEFAULT_OUTPUT_MD = Path("docs/method_leaderboard.md")
+REPORTED_PRIMARY_METHOD = "full_harness"
+EXPLORATORY_METHODS = {
+    "visual_first_harness",
+    "schema_first_harness",
+    "template_first_harness",
+    "two_pass_review_harness",
+    "strict_compile_harness",
+    "repair_heavy_harness",
+}
 
 COMBINATION_METHOD_NAMES = {
     "full_harness": "ConstraintWeave",
@@ -188,11 +197,20 @@ def build_leaderboard(paths: list[Path]) -> dict[str, Any]:
         reverse=True,
     )
     winner = methods[0] if methods else None
+    primary = next((item for item in methods if item.method == REPORTED_PRIMARY_METHOD), None)
+    exploratory = [item for item in methods if item.method in EXPLORATORY_METHODS]
+    exploratory_winner = exploratory[0] if exploratory else None
     return {
         "status": "complete" if winner else "empty",
         "selection_rule": "0.34*CSR + 0.22*RPR + 0.18*Compile + 0.16*Render + 0.10*VisualMean(SSIM,EdgeIoU,ForegroundIoU,ColorHist)",
         "sources": sources,
         "winner": None if winner is None else winner.as_dict(),
+        "reported_primary_method": None if primary is None else primary.as_dict(),
+        "exploratory_candidate_winner": None if exploratory_winner is None else exploratory_winner.as_dict(),
+        "scope_note": (
+            "ConstraintWeave remains the report's primary method because it has the complete 36-case main comparison. "
+            "Exploratory candidate-pool methods are 12-case audited results and require full-task revalidation before replacing the primary method."
+        ),
         "leaderboard": [item.as_dict() for item in methods],
     }
 
@@ -201,16 +219,31 @@ def markdown_report(result: dict[str, Any]) -> str:
     lines = ["# Method Leaderboard", "", f"Overall status: **{result['status']}**", ""]
     lines.append(f"Selection rule: `{result['selection_rule']}`")
     lines.append("")
-    if result["winner"]:
-        winner = result["winner"]
+    if result.get("reported_primary_method"):
+        primary = result["reported_primary_method"]
         lines.extend(
             [
-                "## Selected Innovation Method",
+                "## Reported Primary Method",
                 "",
-                f"- Raw method id: `{winner['method']}`",
-                f"- Proposed method name: **{winner['proposed_name']}**",
-                f"- Composite score: `{winner['composite_score']}`",
-                f"- Rationale: {winner['note']}",
+                f"- Raw method id: `{primary['method']}`",
+                f"- Report name: **{primary['proposed_name']}**",
+                f"- Composite score over currently merged evidence: `{primary['composite_score']}`",
+                f"- Scope: complete 36-case main comparison plus available representative-subset evidence.",
+                "",
+            ]
+        )
+    if result.get("exploratory_candidate_winner"):
+        candidate = result["exploratory_candidate_winner"]
+        lines.extend(
+            [
+                "## Exploratory Candidate-pool Winner",
+                "",
+                f"- Raw method id: `{candidate['method']}`",
+                f"- Proposed method name: **{candidate['proposed_name']}**",
+                f"- Composite score: `{candidate['composite_score']}`",
+                f"- Scope: audited 12-case candidate-pool run; requires full 36-case and task family revalidation before replacing the primary method.",
+                "",
+                f"Scope note: {result['scope_note']}",
                 "",
             ]
         )

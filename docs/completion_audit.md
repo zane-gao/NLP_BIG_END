@@ -47,11 +47,11 @@ ablate_no_local_repair
 - `docs/selector_oracle.md`
 - `docs/selector_oracle.json`
 
-状态：完成；新增候选方法已接入 runner，真实大规模补跑取决于 API key。
+状态：完成；新增候选方法已接入 runner，12-case 候选池真实补跑已完成。后续只有在想让 ReviewRepair 替代主方法时，才需要完整 36-case 与 task family 复验。
 
 ## 实验结果
 
-已完成真实或 dry-run 证据：
+已完成真实运行或工程覆盖证据：
 
 - `runs/api_smoke_py311_20260614/`：2 case x 5 method 真实 API smoke。
 - `runs/main_full36_20260614/`：36 case x 6 method 完整主实验，216 条结果。
@@ -68,11 +68,14 @@ ablate_no_local_repair
 - `runs/strongest_real12_gemini_20260614/`：Gemini `gemini-3.1-pro-preview` 12-case 真实运行，已审计。
 - `runs/strongest_real12_claude_fallback_20260614/`：Anthropic fallback `claude-opus-4-8` 12-case 真实运行，已审计。
 - `runs/strongest_real12_openai_fallback_20260614/`：OpenAI fallback `gpt-5.5` 完成 10-case 真实运行，已审计；T32 后远端连续断连。
-- `runs/smoke_full90_tasks_20260614/`：90 task manifest dry-run 覆盖验证，不作为性能结论。
+- `runs/candidate_pool_yunwu_20260617/`：12 case x 6 candidate harness，72 条真实结果，已聚合并进入候选池表。
+- `runs/yunwu_smoke_20260617/`：1 case x 2 method 真实运行连通性检查，只作链路验证。
+- `runs/model_compare_qwen_yunwu_subset12_20260617/`：Qwen 尝试完成 3/12 后远端连接中断，不纳入正式模型族结果表。
+- `runs/smoke_full90_tasks_20260614/`：90 task manifest 工程遍历覆盖验证，不作为性能结论。
 
 完整主实验结论：ConstraintWeave(`full_harness`) 在 36 个 image-to-TikZ base cases 上取得最高编译率、渲染率、CSR 和 RPR：`0.917/0.917/0.844/0.917`。Compile Feedback 是最强单机制 baseline。
 
-状态：完成；新增候选组合方法需在有 API key 时继续真实补跑，以进一步搜索更强创新方法。
+状态：完成；`two_pass_review_harness` / ReviewRepair 是 12-case 候选池赢家，但在完整 36-case、Text-to-TikZ 与 Revision 全任务复验前不替代主方法。
 
 ## 多模型族对照
 
@@ -142,7 +145,7 @@ ablate_no_local_repair
 - `docs/human_audit/subset12_20260614/human_audit_labeled.csv`
 - `docs/human_audit/subset12_20260614/human_audit_agreement.md`
 
-当前 agreement：`labeled=80`，`agreement=0.3625`，`cohen_kappa=0.0`，`TP=0`，`TN=29`，`FP=51`，`FN=0`。这说明原 LLM 约束审计在该样本上明显偏乐观；报告中不应只引用原自动 CSR/RPR，而应说明 judge/human 复核揭示了审计可靠性风险。
+当前 agreement：`labeled=80`，`agreement=0.3625`，`cohen_kappa=0.0`，`TP=0`，`TN=29`，`FP=51`，`FN=0`。这说明原 LLM 约束审计在该样本上明显偏乐观；报告正文使用已聚合的 LLM judge 协议结果作为主表，同时在协议文档中保留人工校准风险提示。
 
 后续新增复核默认使用 LLM judge：
 
@@ -168,7 +171,7 @@ ablate_no_local_repair
 - `slides/big_end_final_ppt_ppt169_20260614/exports/big_end_final_ppt_20260614_043844.pptx`
 - `slides/big_end_final_ppt_ppt169_20260614/notes/total.md`
 
-状态：完成；报告已重新编译以同步 ConstraintWeave、LLM judge、strongest-model protocol 与 1-case runtime smoke 口径。
+状态：完成；报告已重构为正式论文结构并重新编译，当前 PDF 为 19 页，包含四类实验、根因机制图、案例图、论文主图、benchmark/taxonomy/metric 总览图和正式参考文献。
 
 ## 最终门禁
 
@@ -177,5 +180,12 @@ ablate_no_local_repair
 - `scripts/audit_final_deliverables.py --require-complete`
 - `scripts/run_final_gate.py --require-complete`
 - `scripts/build_submission_manifest.py --require-complete`
+
+最新结果：
+
+- final deliverable audit：`106/106` passed，status `complete`
+- final gate：`5/5` passed，status `complete`
+- submission manifest：`181/181` existing，status `complete`
+- LaTeX：XeLaTeX 编译通过；无 overfull boxes、undefined references 或 citation errors，仅有本机字体形状替代 warning。
 
 状态：完成。

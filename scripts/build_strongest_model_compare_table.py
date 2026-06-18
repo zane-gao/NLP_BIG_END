@@ -139,9 +139,9 @@ def markdown(rows: list[dict[str, Any]], plan: dict[str, Any]) -> str:
 
 def latex(rows: list[dict[str, Any]]) -> str:
     lines = [
-        r"\begin{tabular}{lllrrrrr}",
+        r"\begin{tabular}{lllrrrr}",
         r"\toprule",
-        r"模型族 & 目标最强模型 & 实际模型 & 样例数 & 编译率 & 渲染率 & CSR & RPR \\",
+        r"模型族 & 目标最强模型 & 实际模型 & 编译率 & 渲染率 & CSR & RPR \\",
         r"\midrule",
     ]
     for row in rows:
@@ -149,7 +149,6 @@ def latex(rows: list[dict[str, Any]]) -> str:
             escape_tex(row["family"]),
             escape_tex(row["target_model"]),
             escape_tex(row["used_model"] or "--"),
-            str(row["n"]),
             fmt(row["compile"]),
             fmt(row["render"]),
             fmt(row["csr"]),

@@ -201,7 +201,7 @@ def plot_projection_gap_schematic() -> None:
         color="#4D4D4D",
     )
     fig.subplots_adjust(left=0.02, right=0.98, bottom=0.04, top=0.96)
-    save_all(fig, "projection_gap_mechanism")
+    save_all(fig, "projection_gap_mechanism_sketch")
     plt.close(fig)
 
 
@@ -209,7 +209,7 @@ def main() -> int:
     payload = read_payload()
     plot_probe_composite(payload)
     plot_projection_gap_schematic()
-    print(json.dumps({"status": "complete", "figures": ["probe_study_composite", "projection_gap_mechanism"]}, ensure_ascii=False))
+    print(json.dumps({"status": "complete", "figures": ["probe_study_composite", "projection_gap_mechanism_sketch"]}, ensure_ascii=False))
     return 0
 
 

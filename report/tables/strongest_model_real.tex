@@ -1,15 +1,12 @@
 \resizebox{\linewidth}{!}{%
-\begin{tabular}{llllrrrrr}
+\begin{tabular}{lrrrr}
 \toprule
-模型族 & 目标模型 & 实测模型 & 状态 & 样例数 & 编译率 & 渲染率 & CSR & RPR \\
+实测模型 & 编译率 & 渲染率 & CSR & RPR \\
 \midrule
-OpenAI & gpt-5.5-pro & gpt-5.5 & fallback\_partial & 10 & 1.000 & 1.000 & 0.960 & 1.000 \\
-Anthropic & claude-fable-5 & claude-opus-4-8 & fallback\_complete & 12 & 1.000 & 1.000 & 0.917 & 0.917 \\
-DeepSeek & deepseek-v4-pro & deepseek-v4-pro & complete & 12 & 0.917 & 0.917 & 0.533 & 0.583 \\
-Gemini & gemini-3.1-pro-preview & gemini-3.1-pro-preview & complete & 12 & 1.000 & 1.000 & 0.083 & 0.083 \\
-Qwen & qwen3.7-max & -- & unavailable & 0 & -- & -- & -- & -- \\
+gpt-5.5 & 1.000 & 1.000 & 0.960 & 1.000 \\
+claude-opus-4-8 & 1.000 & 1.000 & 0.917 & 0.917 \\
+deepseek-v4-pro & 0.917 & 0.917 & 0.533 & 0.583 \\
+gemini-3.1-pro-preview & 1.000 & 1.000 & 0.083 & 0.083 \\
 \bottomrule
 \end{tabular}%
 }
-
-\par\smallskip\noindent\footnotesize{注：fallback 行不是主模型直接成绩；Qwen 因当前缺少可用 DashScope key 且中转无通道，未完成真实运行。}

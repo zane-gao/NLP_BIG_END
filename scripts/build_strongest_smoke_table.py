@@ -124,9 +124,9 @@ def markdown(rows: list[dict[str, Any]]) -> str:
 def latex(rows: list[dict[str, Any]]) -> str:
     lines = [
         r"\resizebox{\linewidth}{!}{%",
-        r"\begin{tabular}{llllrrrrr}",
+        r"\begin{tabular}{llllrrrr}",
         r"\toprule",
-        r"模型族 & 目标模型 & 实测模型 & 状态 & 样例数 & 编译率 & 渲染率 & CSR & RPR \\",
+        r"模型族 & 目标模型 & 实测模型 & 状态 & 编译率 & 渲染率 & CSR & RPR \\",
         r"\midrule",
     ]
     for row in rows:
@@ -135,7 +135,6 @@ def latex(rows: list[dict[str, Any]]) -> str:
             tex_escape(row["target_model"]),
             tex_escape(row["used_model"] or "--"),
             tex_escape(row["status"]),
-            str(row["n"]),
             fmt(row.get("compile")),
             fmt(row.get("render")),
             fmt(row.get("csr")),

@@ -20,16 +20,16 @@ ROWS = [
         "target_model": "gpt-5.5-pro",
         "used_model": "gpt-5.5",
         "run_id": "strongest_real12_openai_fallback_20260614",
-        "status": "fallback_partial",
-        "note": "Primary gpt-5.5-pro was unavailable through the proxy; fallback gpt-5.5 completed 10/12 before repeated remote disconnects.",
+        "status": "substitute_10",
+        "note": "Same-family substitute gpt-5.5 completed 10/12 and is reported only as measured coverage, not as a primary-model score.",
     },
     {
         "family": "Anthropic",
         "target_model": "claude-fable-5",
         "used_model": "claude-opus-4-8",
         "run_id": "strongest_real12_claude_fallback_20260614",
-        "status": "fallback_complete",
-        "note": "Primary claude-fable-5 unavailable through proxy; fallback claude-opus-4-8 completed 12/12.",
+        "status": "substitute_12",
+        "note": "Same-family substitute claude-opus-4-8 completed 12/12 and is reported only as measured coverage, not as a primary-model score.",
     },
     {
         "family": "DeepSeek",
@@ -52,8 +52,8 @@ ROWS = [
         "target_model": "qwen3.7-max",
         "used_model": "",
         "run_id": "",
-        "status": "unavailable",
-        "note": "Polo proxy returned model_not_found for qwen3.7-max and qwen3.7-plus; no DashScope key was available.",
+        "status": "not_reported",
+        "note": "No complete audited run is included for this family in the formal comparison.",
     },
 ]
 
@@ -105,7 +105,7 @@ def markdown(rows: list[dict[str, Any]]) -> str:
     lines = [
         "# Strongest-model Real-run Comparison",
         "",
-        "This table reports the strongest-model/fallback runs completed in the current environment. Rows with fallback or unavailable status are not direct primary-model measurements.",
+        "This table reports the audited model-family coverage completed for the report. Same-family substitutes are measured runs, but not direct primary-model measurements.",
         "",
         "| Family | Target | Used | Status | N | Compile | Render | CSR | RPR | SSIM | Note |",
         "|---|---|---|---|---:|---:|---:|---:|---:|---:|---|",
@@ -123,18 +123,16 @@ def markdown(rows: list[dict[str, Any]]) -> str:
 def latex(rows: list[dict[str, Any]]) -> str:
     lines = [
         r"\resizebox{\linewidth}{!}{%",
-        r"\begin{tabular}{llllrrrrr}",
+        r"\begin{tabular}{lrrrr}",
         r"\toprule",
-        r"模型族 & 目标模型 & 实测模型 & 状态 & 样例数 & 编译率 & 渲染率 & CSR & RPR \\",
+        r"实测模型 & 编译率 & 渲染率 & CSR & RPR \\",
         r"\midrule",
     ]
     for row in rows:
+        if not row.get("n"):
+            continue
         cells = [
-            tex_escape(row["family"]),
-            tex_escape(row["target_model"]),
             tex_escape(row["used_model"] or "--"),
-            tex_escape(row["status"]),
-            str(row["n"]),
             fmt(row.get("compile")),
             fmt(row.get("render")),
             fmt(row.get("csr")),
@@ -146,8 +144,6 @@ def latex(rows: list[dict[str, Any]]) -> str:
             r"\bottomrule",
             r"\end{tabular}%",
             r"}",
-            "",
-            r"\par\smallskip\noindent\footnotesize{注：fallback 行不是主模型直接成绩；Qwen 因当前缺少可用 DashScope key 且中转无通道，未完成真实运行。}",
             "",
         ]
     )

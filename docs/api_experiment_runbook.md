@@ -48,7 +48,7 @@ PoloAPI 文档要点（2026-06-14 复查）：
 - 模型名必须从模型广场复制，不能手写近似名称。
 - Claude 模型也可能支持原生 `v1/messages`，但本项目 runner 只走 OpenAI-compatible chat completions。
 
-## 3b. PPT 生图接口
+## 3b. 图像资产生成口径
 
 `ppt-master` 使用到的封面/概念图提示词位于：
 
@@ -56,21 +56,31 @@ PoloAPI 文档要点（2026-06-14 复查）：
 slides/big_end_final_ppt_ppt169_20260614/images/image_prompts.json
 ```
 
-如果需要用 `gpt-image-2` 重新生成 PPT 位图资产：
+报告主图和根因机制图的文字描述位于：
 
-```bash
-export POLO_IMAGE_API_KEY="<runtime-only>"
-export BIG_END_IMAGE_BASE_URL=https://poloai.top
-export BIG_END_IMAGE_API_PATH=/v1/images/generations
-export BIG_END_IMAGE_API_KEY_ENV=POLO_IMAGE_API_KEY
-export BIG_END_IMAGE_MODEL=gpt-image-2
-export BIG_END_IMAGE_AUTH_SCHEME=raw
-
-~/.codex/venvs/codex311/bin/python scripts/generate_ppt_images_polo.py --dry-run
-~/.codex/venvs/codex311/bin/python scripts/generate_ppt_images_polo.py --overwrite
+```text
+docs/report_concept_image_prompts.md
 ```
 
-`--auth-scheme raw` 对齐 PoloAPI 图片生成文档示例；如果具体中转通道要求 `Authorization: Bearer <key>`，改为 `--auth-scheme bearer`。脚本支持 `b64_json` 和 `url` 两类返回，不保存明文 key 或原始 base64 响应。
+当前用户已明确：`gpt-image-2` 通过 API 生图可能等待数十分钟，后续默认不再从 Codex 中调用图片 API。需要替换报告主图或根因机制图时，优先把 `docs/report_concept_image_prompts.md` 中的文字描述交给外部专业生图流程，生成后覆盖 `report/figures/paper_main_concept.png` 或 `report/figures/projection_gap_mechanism.png` 并重新编译报告。
+
+下面命令仅作为可复现实验记录保留，不作为默认执行步骤：
+
+```bash
+export YUNWU_API_KEY="<runtime-only>"
+export BIG_END_IMAGE_BASE_URL=https://yunwu.ai/v1
+export BIG_END_IMAGE_API_PATH=/images/generations
+export BIG_END_IMAGE_API_KEY_ENV=YUNWU_API_KEY
+export BIG_END_IMAGE_MODEL=gpt-image-2-all
+export BIG_END_IMAGE_SIZE=1024x1024
+export BIG_END_IMAGE_QUALITY=low
+export BIG_END_IMAGE_OUTPUT_FORMAT=png
+export BIG_END_IMAGE_AUTH_SCHEME=raw
+
+~/.codex/venvs/codex311/bin/python scripts/generate_report_concept_images_yunwu.py --only projection_gap_mechanism.png --overwrite
+```
+
+本仓库当前报告图成功口径为 `https://yunwu.ai/v1/images/generations`、`model=gpt-image-2-all`、`size=1024x1024`、`quality=low`、`output_format=png`，鉴权使用原始 key 作为 `Authorization` 头，不加 `Bearer` 前缀。脚本支持 `b64_json` 和 `url` 两类返回，不保存明文 key 或原始 base64 响应。
 
 ## 4. API Smoke Test
 

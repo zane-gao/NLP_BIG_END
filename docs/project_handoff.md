@@ -4,9 +4,9 @@
 
 结题工程主体已经完成：benchmark、harness、TikZ skill、报告、PPT、结果表、复核样本、final gate 和 submission manifest 均已落地。当前门禁通过，密钥不落盘。
 
-当前主创新方法不是预设的 `full_harness` 名称，而是通过 leaderboard 从方法池中选择。已有真实结果下 `full_harness` 组合闭环得分最高，报告命名为 **ConstraintWeave**。若后续新增组合方法真实实验得分更高，以 `docs/method_leaderboard.md` 为准替换主方法名。
+当前报告主方法为 **ConstraintWeave**（原始 method id: `full_harness`），因为它完成了完整 36-case 主实验并在该主实验上胜出。2026-06-17 新增的 12-case 候选方法池中，`two_pass_review_harness` / **ReviewRepair Harness** 得分最高；它是后续扩展优先候选，但在完整 36-case、Text-to-TikZ 与 Revision 全任务复验前，不替代报告主方法。
 
-2026-06-14 后续修订已把“投影不稳定”的根因叙事下沉到三层：自回归解码难维护全局图约束、分布式表示/变量绑定干扰、token-level 训练目标与渲染语义错配。报告和 PPT 的探针页已同步采用这一叙事，最终呈现层不再暴露脚本名、run id、路径名或 API 地址。
+2026-06-17 报告已按正式学术论文风格重构，主线升级为 TikZ 是跨语言、程序、几何、拓扑、视觉和文字渲染的二维约束投影任务，核心根因命名为 **Constraint-to-Program Projection Gap**。根因叙事落到三层：自回归解码难维护全局图约束、分布式表示/变量绑定干扰、token-level 训练目标与渲染语义错配。
 
 ## 核心交付
 
@@ -18,8 +18,14 @@
 - `harness/`：case loader、schema、prompting、retriever、render、image metrics、verifier、model client。
 - `skills/tikz-constraint-harness/`：36 pattern、417 TeXample full catalog、12 个本地模板、workflow、agent roles、taxonomy/repair docs。
 - `report/main.pdf`：结题报告。
+- `report/figures/benchmark_metric_taxonomy_overview.*`：benchmark、错误 taxonomy 与 metric 体系总览图。
+- `report/figures/four_experiment_overview.*`：四类实验证据链总览图。
+- `report/figures/constraintweave_flow.*`：ConstraintWeave 方法流程图。
+- `report/figures/paper_main_concept.png`：使用图像模型生成的论文主概念图。
 - `report/figures/probe_study_composite.*`：诊断探针综合图。
-- `report/figures/projection_gap_mechanism.*`：底层机制归因图。
+- `report/figures/projection_gap_mechanism.*`：底层机制归因正式图；当前成功口径为 `https://yunwu.ai/v1/images/generations`、`size=1024x1024`、`quality=low`、原始 key 鉴权。后续默认不再从 Codex 中调用生图 API，替换图时优先使用 `docs/report_concept_image_prompts.md` 的文字描述交给外部生图流程；`plot_probe_figures.py` 另保留 `projection_gap_mechanism_sketch.*` 作为可编辑草图备份。
+- `docs/report_concept_image_prompts.md`：报告主图和根因机制图的外部生图提示词。
+- `report/tables/candidate_pool_yunwu_results.tex`：12-case 候选 harness 方法池真实审计结果表。
 - `docs/probe_analysis/`：探针分析源数据、表格和摘要。
 - `slides/BIG_END_final_presentation.pptx`：最终稳定交付的 19 页可编辑 PowerPoint，已加入 ConstraintWeave 方法页、数据集 schema 页、多模型泛化页和放大失败案例页。
 - `slides/big_end_final_ppt_ppt169_20260614/exports/big_end_final_ppt_20260614_043844.pptx`：ppt-master 带时间戳导出版。
@@ -45,8 +51,11 @@
 - `runs/strongest_real12_claude_fallback_20260614/`：Anthropic fallback `claude-opus-4-8` 12-case 真实运行，已审计。
 - `runs/strongest_real12_openai_fallback_20260614/`：OpenAI fallback `gpt-5.5` 完成 10-case 真实运行，已审计；T32 后远端连续断连。
 - `runs/smoke_full90_tasks_20260614/`：90 task manifest dry-run 覆盖验证。
+- `runs/yunwu_smoke_20260617/`：1 case x 2 method 真实运行连通性检查，结果只作链路验证。
+- `runs/candidate_pool_yunwu_20260617/`：12 case x 6 candidate harness，72 条真实结果，已聚合并进入候选池表。
+- `runs/model_compare_qwen_yunwu_subset12_20260617/`：Qwen 尝试完成 3/12 后远端连接中断；未进入正式模型族结果表。
 
-完整 36 case 主实验中，ConstraintWeave(`full_harness`) 的编译率/渲染率/CSR/RPR 为 `0.917/0.917/0.844/0.917`，为当前 leaderboard 最高。
+完整 36 case 主实验中，ConstraintWeave(`full_harness`) 的编译率/渲染率/CSR/RPR 为 `0.917/0.917/0.844/0.917`，是报告正文的主方法结论。12-case 候选方法池中，ReviewRepair Harness 的编译率/渲染率/CSR/RPR/SSIM 为 `1.000/1.000/0.900/0.944/0.765`，是后续扩展优先方向。
 
 ## 方法池与命名
 
@@ -68,13 +77,19 @@ leaderboard：
   runs/main_full36_20260614/aggregate.csv \
   runs/main_subset12_20260614/aggregate.csv \
   runs/main_subset12_plan_20260614/aggregate.csv \
-  runs/ablation_subset12_20260614/aggregate.csv
+  runs/ablation_subset12_20260614/aggregate.csv \
+  runs/candidate_pool_yunwu_20260617/aggregate.csv
 ```
 
 当前输出：
 
 - `docs/method_leaderboard.md`
 - `docs/method_leaderboard.json`
+
+leaderboard 现在区分两层口径：
+
+- `reported_primary_method`：报告主方法，当前为 `full_harness` / ConstraintWeave。
+- `exploratory_candidate_winner`：12-case 候选池赢家，当前为 `two_pass_review_harness` / ReviewRepair Harness。
 
 候选池一键运行入口：
 
@@ -86,7 +101,13 @@ leaderboard：
   --refresh-leaderboard
 ```
 
-当前已生成非执行计划 `docs/candidate_pool_plan.json`。由于当前 shell 没有 API key，新增候选组合方法只完成 dry-run/计划验证，不能写成真实指标。
+候选池真实补跑已完成并聚合：
+
+- `runs/candidate_pool_yunwu_20260617/aggregate.csv`
+- `runs/candidate_pool_yunwu_20260617/aggregate.json`
+- `report/tables/candidate_pool_yunwu_results.tex`
+
+候选池结果可写成“12-case 探索性候选池发现”，不能直接写成完整 36-case 主方法替代结论。
 
 方法池后验上界：
 
@@ -135,12 +156,52 @@ leaderboard：
 
 通道状态：DeepSeek `deepseek-v4-pro` 与 Gemini `gemini-3.1-pro-preview` 可运行；OpenAI `gpt-5.5-pro` 与 Anthropic `claude-fable-5` 在当前中转配置下主模型不可用，但 fallback `gpt-5.5` 与 `claude-opus-4-8` 可运行；Qwen `qwen3.7-max/qwen3.7-plus` 当前中转不可用，且本 shell 没有 DashScope key。当前已完成 strongest/fallback 真实运行表，但不能写成“五家主模型均已直测”的完整性能结论。若某家最强模型在中转站不可用，必须记录 fallback 模型名、失败原因和完成样例数。
 
-当前已完成 strongest/fallback 真实运行表：
+当前已完成模型族真实运行表：
 
 - `docs/strongest_model_real.md`
 - `report/tables/strongest_model_real.{md,tex,json}`
 
-结果：DeepSeek `deepseek-v4-pro`、Gemini `gemini-3.1-pro-preview` 和 fallback `claude-opus-4-8` 完成 12/12；fallback `gpt-5.5` 完成 10/12 后远端连续断连；Qwen 因中转无通道且缺 DashScope key 未完成。OpenAI/Anthropic 主模型不可用行不能写成主模型直接成绩，只能写 fallback 结果。
+结果：DeepSeek `deepseek-v4-pro`、Gemini `gemini-3.1-pro-preview` 和同族替代 `claude-opus-4-8` 完成 12/12；同族替代 `gpt-5.5` 完成 10/12；Qwen 只有 3/12 尝试结果，不纳入正式模型族性能表。OpenAI/Anthropic 的 substitute 行不能写成目标主模型直接成绩。
+
+## 2026-06-17 报告出版级重构
+
+本轮把 `report/main.tex` 从项目汇报式稿件重写为正式学术论文结构：
+
+- 摘要、引言、相关工作、问题定义、Benchmark/Metric/Taxonomy、ConstraintWeave 方法、四类实验、案例分析、根因分析、训练范式展望、结论、参考文献。
+- 删除项目交付式限制章节，正文不放缺少完整真实证据的实验成绩。
+- 引入 `Constraint-to-Program Projection Gap`、Point-Line-Face TikZ 训练范式、Pointer-CAD 类比和 NeRF/神经场启发。
+- 参考文献改为正式 `thebibliography`，补入 TikZ 生成、agent harness、evaluation harness、constraint following、Pointer-CAD、NeRF 等来源。
+
+新增/更新脚本：
+
+- `scripts/plot_report_figures.py`：生成 benchmark/metric/taxonomy 总览图、四类实验总览图、方法流程图。
+- `scripts/build_candidate_pool_table.py`：从候选池真实 aggregate 生成报告表。
+- `scripts/generate_report_concept_images_yunwu.py`：通过 OpenAI-compatible image API 生成论文概念图；只读取运行时环境变量，不写密钥。当前用户已要求后续默认不再从 Codex 调用该接口，优先使用 `docs/report_concept_image_prompts.md` 做外部生图。
+- `scripts/build_method_leaderboard.py`：更新为区分报告主方法与探索性候选池赢家。
+
+常用重建命令：
+
+```bash
+~/.codex/venvs/codex311/bin/python scripts/build_candidate_pool_table.py
+~/.codex/venvs/codex311/bin/python scripts/build_strongest_real_table.py
+PYTHONPATH=. ~/.codex/venvs/codex311/bin/python scripts/plot_report_figures.py
+~/.codex/venvs/codex311/bin/python scripts/build_method_leaderboard.py \
+  runs/main_full36_20260614/aggregate.csv \
+  runs/main_subset12_20260614/aggregate.csv \
+  runs/main_subset12_plan_20260614/aggregate.csv \
+  runs/ablation_subset12_20260614/aggregate.csv \
+  runs/candidate_pool_yunwu_20260617/aggregate.csv
+python3 /Users/zane/.codex/plugins/cache/openai-bundled/latex/0.2.2/scripts/compile_latex.py \
+  /Users/zane/Desktop/NLP/HW/BIG_END/report/main.tex --compiler texlive --engine xelatex --json
+```
+
+最终报告口径：
+
+- `report/main.pdf` 为 19 页。
+- 正式主方法：ConstraintWeave，完整 36-case 主实验 `0.917/0.917/0.844/0.917`。
+- 探索性候选池发现：ReviewRepair Harness，12-case 候选池 `1.000/1.000/0.900/0.944`。
+- Qwen 仅 3/12 运行尝试，不进入正式模型族结果表。
+- 报告含两处可替换概念图：`paper_main_concept.png` 与 `projection_gap_mechanism.png`；若后续改图，使用 `docs/report_concept_image_prompts.md` 的文字描述生成后覆盖同名文件即可。
 
 ## 复核与 LLM Judge
 
@@ -197,7 +258,7 @@ LLM judge 协议与脚本：
   --output slides/recovery_manual_edits/merged_preserve_manual_requested_edits.pptx
 ```
 
-最终正式文件 `slides/BIG_END_final_presentation.pptx` 已替换为合并版。验证结果：PPTX 包扫描为 19 slides / 19 notes / 13 media / 0 empty media；要求关键词均存在，旧 TeXample list 页标题、旧 `xx / 18` 页码和工程 trace 均未命中；LibreOffice 可转 19 页 PDF；第 5、11、17、18、19 页已渲染抽查；`audit_final_deliverables.py --require-complete` 为 106/106，通过；`run_final_gate.py --require-complete` 为 5/5，通过；`build_submission_manifest.py --require-complete` 为 155/155，通过。
+最终正式文件 `slides/BIG_END_final_presentation.pptx` 已替换为合并版。验证结果：PPTX 包扫描为 19 slides / 19 notes / 13 media / 0 empty media；要求关键词均存在，旧 TeXample list 页标题、旧 `xx / 18` 页码和工程 trace 均未命中；LibreOffice 可转 19 页 PDF；第 5、11、17、18、19 页已渲染抽查；`audit_final_deliverables.py --require-complete` 为 106/106，通过；`run_final_gate.py --require-complete` 为 5/5，通过；`build_submission_manifest.py --require-complete` 为 181/181，通过。
 
 ## PPT 口播稿增强
 
@@ -220,3 +281,29 @@ LLM judge 协议与脚本：
 - 不要把 dry-run 的 CSR/RPR 当真实性能。
 - 不要把 LLM judge 输出写成人工标签，除非明确标注是 judge-compatible output。
 - TeXample 只作为来源索引、pattern 和模板先验，不把其源码当无归属私有素材。
+
+## 2026-06-18 报告版面微调
+
+按用户反馈完成 `report/main.tex` 的版面与图表调整：
+
+- 目录字号和行距已收窄为论文目录尺度，section 不再使用过大的 `\Large`。
+- 正文图 1 改为 `report/figures/主图.png`。
+- 原 `dataset_examples.png` 图已从正文删除；文件仍保留在交付清单中作为可追溯素材。
+- ConstraintWeave 方法流程图改为正文内 TikZ 矢量图，节点、连线和注释使用固定宽度与避让折线，避免重叠或出界。
+- 表 7 `report/tables/probe_summary.tex` 删除“样例数”列；生成逻辑同步更新在 `scripts/build_probe_analysis.py`。
+- 表 8 `report/tables/strongest_model_real.tex` 删除“注、模型簇、目标模型、状态、样例数”相关内容，只保留实测模型和核心指标；生成逻辑同步更新在 `scripts/build_strongest_real_table.py`。
+- T02 案例分析图 `report/figures/t02_failure_comparison.png` 用 `scripts/plot_report_figures.py` 重绘为大字版；删除原图 3 后它在当前 PDF 中编号为图 7，根因机制图为图 8。
+
+本轮验证命令均已通过：
+
+```bash
+~/.codex/venvs/codex311/bin/python scripts/build_probe_analysis.py
+~/.codex/venvs/codex311/bin/python scripts/build_strongest_real_table.py
+~/.codex/venvs/codex311/bin/python scripts/plot_report_figures.py
+latexmk -xelatex -interaction=nonstopmode -halt-on-error main.tex  # 在 report/ 下执行
+~/.codex/venvs/codex311/bin/python scripts/audit_final_deliverables.py --require-complete
+~/.codex/venvs/codex311/bin/python scripts/build_submission_manifest.py --require-complete
+~/.codex/venvs/codex311/bin/python scripts/run_final_gate.py --python ~/.codex/venvs/codex311/bin/python --require-complete
+```
+
+`report/main.pdf` 当前为 18 页；`run_final_gate.py` 为 `5/5 complete`，`build_submission_manifest.py` 为 `181/181 complete`。

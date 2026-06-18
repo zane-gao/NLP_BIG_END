@@ -30,8 +30,8 @@
 | 后续人工审核改为 LLM judge | 完成 | `docs/llm_judge_protocol.md`；`scripts/llm_judge_audit.py`；human audit retained only as completed calibration sample |
 | 多模型族对照用各家最强模型 | 尽当前通道完成 | `data/metadata/strongest_model_matrix.json`；`docs/strongest_model_smoke.md`；`docs/strongest_model_real.md`；Qwen and primary OpenAI/Anthropic availability caveats documented |
 | PPT 使用 ppt-master 并积极使用图片资源 | 完成 | `slides/big_end_final_ppt_ppt169_20260614/` project；`images/image_prompts.json`；`images/image_sources.json`；generated/search images under `images/` |
-| PPT 最终交付 PPT 格式 | 完成 | `slides/BIG_END_final_presentation.pptx` is stable final PPTX; package check shows 18 slides, 18 notes, 7 media |
-| LaTeX 报告 | 完成 | `report/main.tex`；`report/main.pdf` compiled with XeLaTeX |
+| PPT 最终交付 PPT 格式 | 完成 | `slides/BIG_END_final_presentation.pptx` is stable final PPTX; final gate shows UI/package health passed; PPT package audit in `docs/final_deliverable_audit.md` |
+| LaTeX 报告 | 完成 | `report/main.tex`；`report/main.pdf` compiled with XeLaTeX；PDF is 19 A4 pages |
 | 项目交接文档持续维护 | 完成 | `docs/project_handoff.md`；`docs/completion_audit.md`；this traceability audit |
 
 ## 当前验证结果
@@ -48,9 +48,9 @@
 
 - final deliverable audit：`106/106` passed，status `complete`
 - final gate：`5/5` passed，status `complete`
-- submission manifest：`154/154` existing，status `complete`
-- PPTX structure：18 slides、18 notes、7 media、0 empty media
-- secret scan：0 hits
+- submission manifest：`181/181` existing，status `complete`
+- PDF：19 A4 pages；LaTeX log has no overfull boxes, undefined references, or citation errors; only local font-shape substitution warnings remain.
+- PDF text scan：0 hits for delivery-risk token classes, including project-style limitation heading, temporary figure text, to-do markers and secret-like key patterns.
 
 ## 不作为当前完成声明的内容
 

@@ -3,27 +3,43 @@
   "selection_rule": "0.34*CSR + 0.22*RPR + 0.18*Compile + 0.16*Render + 0.10*VisualMean(SSIM,EdgeIoU,ForegroundIoU,ColorHist)",
   "sources": [
     {
-      "path": "/Users/zane/Desktop/NLP/HW/BIG_END/runs/main_full36_20260614/aggregate.csv",
+      "path": "runs/main_full36_20260614/aggregate.csv",
       "rows": 216
     },
     {
-      "path": "/Users/zane/Desktop/NLP/HW/BIG_END/runs/main_subset12_20260614/aggregate.csv",
+      "path": "runs/main_subset12_20260614/aggregate.csv",
       "rows": 60
     },
     {
-      "path": "/Users/zane/Desktop/NLP/HW/BIG_END/runs/main_subset12_plan_20260614/aggregate.csv",
+      "path": "runs/main_subset12_plan_20260614/aggregate.csv",
       "rows": 12
     },
     {
-      "path": "/Users/zane/Desktop/NLP/HW/BIG_END/runs/ablation_subset12_20260614/aggregate.csv",
+      "path": "runs/ablation_subset12_20260614/aggregate.csv",
       "rows": 60
     },
     {
-      "path": "/Users/zane/Desktop/NLP/HW/BIG_END/runs/candidate_pool_dryrun_20260614/aggregate.csv",
-      "rows": 6
+      "path": "runs/candidate_pool_yunwu_20260617/aggregate.csv",
+      "rows": 72
     }
   ],
   "winner": {
+    "method": "two_pass_review_harness",
+    "proposed_name": "ReviewRepair Harness",
+    "note": "self-review + local repair",
+    "n": 12,
+    "compile_rate": 1.0,
+    "render_rate": 1.0,
+    "csr": 0.9,
+    "rpr": 0.9444,
+    "ssim": 0.7651,
+    "edge_iou": 0.0333,
+    "foreground_iou": 0.1123,
+    "color_histogram": 0.534,
+    "repair_iters": 0.3333,
+    "composite_score": 0.8899
+  },
+  "reported_primary_method": {
     "method": "full_harness",
     "proposed_name": "ConstraintWeave",
     "note": "combined IR + skill + compile feedback + local repair",
@@ -39,7 +55,72 @@
     "repair_iters": 0.4792,
     "composite_score": 0.8344
   },
+  "exploratory_candidate_winner": {
+    "method": "two_pass_review_harness",
+    "proposed_name": "ReviewRepair Harness",
+    "note": "self-review + local repair",
+    "n": 12,
+    "compile_rate": 1.0,
+    "render_rate": 1.0,
+    "csr": 0.9,
+    "rpr": 0.9444,
+    "ssim": 0.7651,
+    "edge_iou": 0.0333,
+    "foreground_iou": 0.1123,
+    "color_histogram": 0.534,
+    "repair_iters": 0.3333,
+    "composite_score": 0.8899
+  },
+  "scope_note": "ConstraintWeave remains the report's primary method because it has the complete 36-case main comparison. Exploratory candidate-pool methods are 12-case audited results and require full-task revalidation before replacing the primary method.",
   "leaderboard": [
+    {
+      "method": "two_pass_review_harness",
+      "proposed_name": "ReviewRepair Harness",
+      "note": "self-review + local repair",
+      "n": 12,
+      "compile_rate": 1.0,
+      "render_rate": 1.0,
+      "csr": 0.9,
+      "rpr": 0.9444,
+      "ssim": 0.7651,
+      "edge_iou": 0.0333,
+      "foreground_iou": 0.1123,
+      "color_histogram": 0.534,
+      "repair_iters": 0.3333,
+      "composite_score": 0.8899
+    },
+    {
+      "method": "template_first_harness",
+      "proposed_name": "TemplateAnchor Harness",
+      "note": "template anchoring + skill retrieval + repair",
+      "n": 12,
+      "compile_rate": 1.0,
+      "render_rate": 1.0,
+      "csr": 0.8667,
+      "rpr": 0.9444,
+      "ssim": 0.7655,
+      "edge_iou": 0.0323,
+      "foreground_iou": 0.0977,
+      "color_histogram": 0.534,
+      "repair_iters": 0.25,
+      "composite_score": 0.8782
+    },
+    {
+      "method": "schema_first_harness",
+      "proposed_name": "SchemaLock Harness",
+      "note": "intermediate graph schema + skill retrieval + repair",
+      "n": 12,
+      "compile_rate": 1.0,
+      "render_rate": 1.0,
+      "csr": 0.8333,
+      "rpr": 0.8333,
+      "ssim": 0.7668,
+      "edge_iou": 0.03,
+      "foreground_iou": 0.1114,
+      "color_histogram": 0.5181,
+      "repair_iters": 0.3333,
+      "composite_score": 0.8423
+    },
     {
       "method": "full_harness",
       "proposed_name": "ConstraintWeave",
@@ -55,6 +136,22 @@
       "color_histogram": 0.4748,
       "repair_iters": 0.4792,
       "composite_score": 0.8344
+    },
+    {
+      "method": "strict_compile_harness",
+      "proposed_name": "CompileGuard Harness",
+      "note": "compile-conservative generation + repair",
+      "n": 12,
+      "compile_rate": 1.0,
+      "render_rate": 1.0,
+      "csr": 0.7833,
+      "rpr": 0.8333,
+      "ssim": 0.7592,
+      "edge_iou": 0.0284,
+      "foreground_iou": 0.1041,
+      "color_histogram": 0.5293,
+      "repair_iters": 0.1667,
+      "composite_score": 0.8252
     },
     {
       "method": "compile_feedback",
@@ -73,6 +170,22 @@
       "composite_score": 0.8024
     },
     {
+      "method": "repair_heavy_harness",
+      "proposed_name": "RepairCascade Harness",
+      "note": "repair-oriented code structure + repair",
+      "n": 12,
+      "compile_rate": 1.0,
+      "render_rate": 1.0,
+      "csr": 0.7333,
+      "rpr": 0.75,
+      "ssim": 0.7578,
+      "edge_iou": 0.0312,
+      "foreground_iou": 0.1143,
+      "color_histogram": 0.5375,
+      "repair_iters": 0.0,
+      "composite_score": 0.7903
+    },
+    {
       "method": "ablate_no_ir",
       "proposed_name": "ablate_no_ir",
       "note": "candidate method",
@@ -87,6 +200,22 @@
       "color_histogram": 0.4793,
       "repair_iters": 0.0,
       "composite_score": 0.7814
+    },
+    {
+      "method": "visual_first_harness",
+      "proposed_name": "VisionTrace Harness",
+      "note": "visual decomposition + skill retrieval + repair",
+      "n": 12,
+      "compile_rate": 1.0,
+      "render_rate": 1.0,
+      "csr": 0.7,
+      "rpr": 0.7222,
+      "ssim": 0.7662,
+      "edge_iou": 0.0252,
+      "foreground_iou": 0.0821,
+      "color_histogram": 0.6119,
+      "repair_iters": 0.0833,
+      "composite_score": 0.774
     },
     {
       "method": "plan_then_code",

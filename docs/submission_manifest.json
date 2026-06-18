@@ -1,8 +1,8 @@
 {
   "status": "complete",
   "summary": {
-    "artifacts": 155,
-    "existing": 155,
+    "artifacts": 181,
+    "existing": 181,
     "missing": 0
   },
   "missing": [],
@@ -12,8 +12,8 @@
       "path": "README.md",
       "required": true,
       "exists": true,
-      "bytes": 8648,
-      "sha256": "4ea2a4057c1572c24e8a1868742b29232557aa6fa9bab1632684ad7ee3617637",
+      "bytes": 9374,
+      "sha256": "e5b852c95ae955569a25f9dc3a8f86c127d8f9dbb51405dadbb2ad9948951c7a",
       "note": "Top-level project entry."
     },
     {
@@ -21,8 +21,8 @@
       "path": "report/main.tex",
       "required": true,
       "exists": true,
-      "bytes": 25279,
-      "sha256": "3da53eab81e3b2642f651a7e5deb484bdf13c3adf5b0af8631be5c654d11ece2",
+      "bytes": 34353,
+      "sha256": "148294af434deb6c034c2f47985aa8d2c345447fd91d4a948db8117dde164c3b",
       "note": "LaTeX source."
     },
     {
@@ -30,8 +30,8 @@
       "path": "report/main.pdf",
       "required": true,
       "exists": true,
-      "bytes": 1198188,
-      "sha256": "04f4d52bb15309d1bdc5e20703001bb60fbeb237dec90227a13802936521e172",
+      "bytes": 4630094,
+      "sha256": "ca7334aba114566177d24770d6ebc5cd996f03ec5c20ba6dc92e86dedba7eac5",
       "note": "Compiled final report."
     },
     {
@@ -57,9 +57,117 @@
       "path": "report/figures/t02_failure_comparison.png",
       "required": true,
       "exists": true,
-      "bytes": 60369,
-      "sha256": "fbc6623c4172afe25fadc8e0a465ad6ff72e156e449f601db62c9be5ab636292",
+      "bytes": 306299,
+      "sha256": "e7d0cd1d1185c84fe5b55f19e5327fe1f55aedec5973e0042ee459405f3d47f1",
       "note": "Failure comparison figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/benchmark_metric_taxonomy_overview.png",
+      "required": true,
+      "exists": true,
+      "bytes": 315332,
+      "sha256": "ff9f899ea60b5dbf05e2fe820cf6bfa81ad00646f2944af5f52899aee79c2fd1",
+      "note": "Benchmark, taxonomy and metric overview figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/benchmark_metric_taxonomy_overview.svg",
+      "required": true,
+      "exists": true,
+      "bytes": 57988,
+      "sha256": "ec940735c8125ac201206cfd03e6ba0433c5ae814a943ce6f04c2d28b6b858a4",
+      "note": "Editable benchmark, taxonomy and metric overview figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/benchmark_metric_taxonomy_overview.pdf",
+      "required": true,
+      "exists": true,
+      "bytes": 47488,
+      "sha256": "8c6d0d38bc9247098aad8e9fac414979e6f5952a728ad6ae5234b8f25f91bb17",
+      "note": "Vector benchmark, taxonomy and metric overview figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/four_experiment_overview.png",
+      "required": true,
+      "exists": true,
+      "bytes": 283194,
+      "sha256": "491c21f2247509ebb40f535b3338225532c8970a2885c20fef260879d55a9131",
+      "note": "Four experiment groups overview figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/four_experiment_overview.svg",
+      "required": true,
+      "exists": true,
+      "bytes": 52813,
+      "sha256": "329773316a047bada567627512351ac273966c1480577f0efda1fec5800b1bb6",
+      "note": "Editable four experiment groups overview figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/four_experiment_overview.pdf",
+      "required": true,
+      "exists": true,
+      "bytes": 47081,
+      "sha256": "9578b17eb734393a41e1698911f7290a583b97f16f25ae9ab54607b67a7ccc0f",
+      "note": "Vector four experiment groups overview figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/constraintweave_flow.png",
+      "required": true,
+      "exists": true,
+      "bytes": 127496,
+      "sha256": "779e6f615d9e696d07236d72ef70354c704e0f1655f4a82283f78d943fa6589e",
+      "note": "ConstraintWeave method flow figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/constraintweave_flow.svg",
+      "required": true,
+      "exists": true,
+      "bytes": 12836,
+      "sha256": "9bc572e02a6df0816f1d15deaee8c424eeef7fe67e829421198381890da80113",
+      "note": "Editable ConstraintWeave method flow figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/constraintweave_flow.pdf",
+      "required": true,
+      "exists": true,
+      "bytes": 37775,
+      "sha256": "617a0157d189103a8350accf8ff06394b71a3c3126bed4d439f6e6995ddeb33a",
+      "note": "Vector ConstraintWeave method flow figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/paper_main_concept.png",
+      "required": true,
+      "exists": true,
+      "bytes": 1084436,
+      "sha256": "8f5221b97d55d856d9cdf5d0d7fa5e0edc53529bd08af02e3fd201d8a487198e",
+      "note": "AI-generated main concept figure."
+    },
+    {
+      "category": "report",
+      "path": "report/figures/report_concept_image_manifest.json",
+      "required": true,
+      "exists": true,
+      "bytes": 1038,
+      "sha256": "027a2bf08400101f1596cec7646c5dd7594f24701b6225455f70223e9e58397e",
+      "note": "Concept-image generation manifest without secrets."
+    },
+    {
+      "category": "documentation",
+      "path": "docs/report_concept_image_prompts.md",
+      "required": true,
+      "exists": true,
+      "bytes": 3461,
+      "sha256": "f3170337508a8037079e2478d811a20a82eba6b4f15485fd660f19e72d4b45b9",
+      "note": "Prompt descriptions for externally regenerating report concept figures."
     },
     {
       "category": "report",
@@ -76,7 +184,7 @@
       "required": true,
       "exists": true,
       "bytes": 45642,
-      "sha256": "b388736992c3c32bdbad1f1a3ade67ab5c11f60041f06e5bd8827fb396b7ae2a",
+      "sha256": "c36fc93ebd509fa85b085c1cdcef50acbfd3414ebde9d1f6a9a4106da2eaae05",
       "note": "Editable probe-study composite figure."
     },
     {
@@ -85,7 +193,7 @@
       "required": true,
       "exists": true,
       "bytes": 45594,
-      "sha256": "01cf6e5ed2cbdd235ff45bae6fd91253b1f4a7010d83558aed9a4f1fa319f329",
+      "sha256": "59cde22b5a49465defeaf226811969495cab1ed90a22cfacdd3810159c1504fe",
       "note": "Vector probe-study composite figure."
     },
     {
@@ -102,8 +210,8 @@
       "path": "report/figures/projection_gap_mechanism.png",
       "required": true,
       "exists": true,
-      "bytes": 122462,
-      "sha256": "b6d8ce848d998987eabb34b27ff80b79dda4753a11cf2587ad94ae4f391135db",
+      "bytes": 1155975,
+      "sha256": "11dc7df95e9eaf94bb5de81052af6eee42e7cf297e8dce0b5f1a0dc272723479",
       "note": "Root-cause mechanism schematic."
     },
     {
@@ -112,7 +220,7 @@
       "required": true,
       "exists": true,
       "bytes": 10854,
-      "sha256": "530e56f0853f56ba7048abf70ef23d7af7cd704e85abb715b3649dc65646f6d0",
+      "sha256": "5d92b5962689c92378c26e2d64e1c4cbbe420d0913a68753d2d5d01af720376b",
       "note": "Editable root-cause mechanism schematic."
     },
     {
@@ -121,7 +229,7 @@
       "required": true,
       "exists": true,
       "bytes": 38380,
-      "sha256": "bf53dab0b713a9a29a1209eaa8875553f4c4c0321250e7f761e6f4d5887aed8b",
+      "sha256": "f913dc2ad4a7928125bf7dd08f2efc4c8710c1765652a4678888166109a0479d",
       "note": "Vector root-cause mechanism schematic."
     },
     {
@@ -165,8 +273,8 @@
       "path": "slides/BIG_END_final_presentation.pptx",
       "required": true,
       "exists": true,
-      "bytes": 6346986,
-      "sha256": "4c8e3e02cd286130e341ab761047748d9cdee274df51ff73f26372574de08a88",
+      "bytes": 2978566,
+      "sha256": "07f7228e44c6da506ae198923fd64b4659be14d267cde5dca0483077b08a2814",
       "note": "Stable final editable PowerPoint delivery."
     },
     {
@@ -255,8 +363,8 @@
       "path": "docs/api_experiment_runbook.md",
       "required": true,
       "exists": true,
-      "bytes": 14699,
-      "sha256": "d9867defc3acfef4991e72dc5b258cab059972561e0862465e33e7279857ce3d",
+      "bytes": 15397,
+      "sha256": "47a975d6ccfb57caf437777d4defdf17732fada7b5c267c8e47cee315dff0f49",
       "note": ""
     },
     {
@@ -264,8 +372,8 @@
       "path": "docs/api_runtime.md",
       "required": true,
       "exists": true,
-      "bytes": 4728,
-      "sha256": "4eb30fb342809f1bea3cdb873493f975f72787c00db2f4a398f4c60f67a1dd8d",
+      "bytes": 5249,
+      "sha256": "daeda8c2c37bc90bcf588e7943405ac2fb52699253ab11b5d7de114882cc7de8",
       "note": ""
     },
     {
@@ -282,8 +390,8 @@
       "path": "docs/method_leaderboard.md",
       "required": true,
       "exists": true,
-      "bytes": 1929,
-      "sha256": "5ad186889ebbcb1913575b7e367435e0ebeda66b15612635a7bbb7874b54d5fe",
+      "bytes": 3428,
+      "sha256": "c5da610a63d8e7c5ac07b2149bfb1a7b53b357e70e4863b52f13e6da00e4fdae",
       "note": ""
     },
     {
@@ -345,8 +453,8 @@
       "path": "docs/strongest_model_real.md",
       "required": true,
       "exists": true,
-      "bytes": 1273,
-      "sha256": "33b937a4fe28d1bbbef524db9b23cc8f95cf15db77069f11b3bca6cf08a57428",
+      "bytes": 1265,
+      "sha256": "8c4b0caf85cf3411a0c6606c547ee68c43579ff6082ad0d5cc11aa858371671d",
       "note": "Completed strongest-model/fallback real-run comparison."
     },
     {
@@ -363,8 +471,8 @@
       "path": "docs/requirements_traceability_audit.md",
       "required": true,
       "exists": true,
-      "bytes": 5469,
-      "sha256": "9bdc3a37d85cc14ddfbc8a7bea7b50f09780f5f163bb5c09f93819c8c33693d7",
+      "bytes": 5768,
+      "sha256": "325a0bd730bc479b16405d99894b8cc9b34e206cfa31b21142e81d263430d535",
       "note": "Original requirement to evidence audit."
     },
     {
@@ -381,8 +489,8 @@
       "path": "report/tables/strongest_model_real.md",
       "required": true,
       "exists": true,
-      "bytes": 1273,
-      "sha256": "33b937a4fe28d1bbbef524db9b23cc8f95cf15db77069f11b3bca6cf08a57428",
+      "bytes": 1265,
+      "sha256": "8c4b0caf85cf3411a0c6606c547ee68c43579ff6082ad0d5cc11aa858371671d",
       "note": "Strongest-model/fallback real-run table."
     },
     {
@@ -408,8 +516,8 @@
       "path": "docs/project_handoff.md",
       "required": true,
       "exists": true,
-      "bytes": 8890,
-      "sha256": "ef5be63e5deb38d3b82ecb3926a6dabc67393d05e05569e2c332c83a70d01d91",
+      "bytes": 18448,
+      "sha256": "fc4299fc3a7349b22f136674c69c589b2df17fd6c266cb2fe7c937966b3caaaf",
       "note": ""
     },
     {
@@ -417,17 +525,26 @@
       "path": "docs/completion_audit.md",
       "required": true,
       "exists": true,
-      "bytes": 8773,
-      "sha256": "c8a4df67723215cee36a9d6104c14d232aec9776cb23ee80236fe07475171ac9",
+      "bytes": 9749,
+      "sha256": "5ee178f3bdc986b48ebca733e4d7c6f02a8a8e56b269018733895b5393710099",
       "note": ""
+    },
+    {
+      "category": "documentation",
+      "path": "docs/final_paper_review_audit.md",
+      "required": true,
+      "exists": true,
+      "bytes": 3506,
+      "sha256": "fc637bfa2be01fc5fc421c6e44b1f56a0f3b160584b758ef18e7ffefa66a1403",
+      "note": "Final simulated peer-review and report audit."
     },
     {
       "category": "documentation",
       "path": "docs/final_deliverable_audit.md",
       "required": true,
       "exists": true,
-      "bytes": 12962,
-      "sha256": "860dbf82dee3cbcd2b71e2f80d95f641adc9c517bbf5a04d1e2775bd0f86200a",
+      "bytes": 12961,
+      "sha256": "64652e2998d53027c9b9b2ef2352225a202b8a50cd85dae5077e92ba4226e640",
       "note": ""
     },
     {
@@ -435,8 +552,8 @@
       "path": "docs/final_gate_report.md",
       "required": true,
       "exists": true,
-      "bytes": 4895,
-      "sha256": "468b744cfb6594ca63dbeb02ed7d7303feb67691da3dde56c74e7d6088030074",
+      "bytes": 5181,
+      "sha256": "c82e0c7cdce0d88e46278bc41b0dfdcc37fe17713acf7c23d230b7c7d1f2a164",
       "note": ""
     },
     {
@@ -570,8 +687,8 @@
       "path": "docs/final_deliverable_audit.json",
       "required": true,
       "exists": true,
-      "bytes": 21039,
-      "sha256": "58878eb4923d737695654733aa56849141d24b7a2d93aec404f2222301258050",
+      "bytes": 21038,
+      "sha256": "c0d0b3c9732f6d52054049178fdc318ad896c524ebd01066ef8a67f25a146424",
       "note": ""
     },
     {
@@ -579,8 +696,8 @@
       "path": "docs/final_gate_report.json",
       "required": true,
       "exists": true,
-      "bytes": 5214,
-      "sha256": "ccfac34b09c7d0c3971278eb812e0efe7ccb49aa92b97adf18e24c482f316256",
+      "bytes": 5500,
+      "sha256": "b2bb73b2d3fa2d90e963082684f719ca5ef8fcbcc76179d2bc88a5d67925c618",
       "note": ""
     },
     {
@@ -597,8 +714,17 @@
       "path": "report/tables/ablation_subset12_results.tex",
       "required": true,
       "exists": true,
-      "bytes": 538,
-      "sha256": "8e892e78ff5d49569f42dee16462ec728343ddee4f8e080b576815c70cd2cf58",
+      "bytes": 495,
+      "sha256": "b2483d9a29c1876f381ae6db78f4f3252f896ad13657177016eff3f612af6b36",
+      "note": ""
+    },
+    {
+      "category": "report_table",
+      "path": "report/tables/candidate_pool_yunwu_results.tex",
+      "required": true,
+      "exists": true,
+      "bytes": 463,
+      "sha256": "13375a53873647e005d1ad6e7c9b98780604f179e13aaa779ef91195fc74f69d",
       "note": ""
     },
     {
@@ -606,8 +732,8 @@
       "path": "report/tables/full36_full_harness_results.tex",
       "required": true,
       "exists": true,
-      "bytes": 538,
-      "sha256": "6a7b07c0ee84e1f0431552a495ba781866f0e1ab527b776c1ec93c738fd8460c",
+      "bytes": 495,
+      "sha256": "cbb356169c2ab7410552ed2a075861868f42bf2551c3bfbe77334015fc41bc88",
       "note": ""
     },
     {
@@ -615,8 +741,8 @@
       "path": "report/tables/main_full36_results.tex",
       "required": true,
       "exists": true,
-      "bytes": 566,
-      "sha256": "1cd3a172d76ff8cd02543f809f365b21e579212ecf40e72e6ecdfb7f8869ed78",
+      "bytes": 523,
+      "sha256": "d0b282d7db704bf7fbf1193a318ab17f58ccf56bc479f8649fff27f1711d276e",
       "note": ""
     },
     {
@@ -624,8 +750,8 @@
       "path": "report/tables/main_subset12_results.tex",
       "required": true,
       "exists": true,
-      "bytes": 566,
-      "sha256": "02f4d0f151ce7743c78b6bb6123c368e6272535902bc832a4df5498d4bdd3210",
+      "bytes": 523,
+      "sha256": "44fc5c807e906981c5e9c2f67fbe32e6eb2de6791512271a326affd898bddf68",
       "note": ""
     },
     {
@@ -633,8 +759,8 @@
       "path": "report/tables/model_compare_subset12_common.tex",
       "required": true,
       "exists": true,
-      "bytes": 394,
-      "sha256": "2009e49ff48b05de2c43ff51acddc46b1353a73df6c5f24dbe3a4c6920fe8b98",
+      "bytes": 369,
+      "sha256": "7003e665d871d0f425845830afe695fa3b9fdd2738e3a01e9b4fe4ae7b4cd5a8",
       "note": ""
     },
     {
@@ -642,8 +768,8 @@
       "path": "report/tables/model_compare_subset12_full.tex",
       "required": true,
       "exists": true,
-      "bytes": 396,
-      "sha256": "f9b39524a05de70c89dfb2d0ff5293b0bc26ed0c03fa817152b7177827a56f47",
+      "bytes": 369,
+      "sha256": "ea19e5cf30810ef6d051c3219fda3b0f7df49852a5b7a65293031abecd990b43",
       "note": ""
     },
     {
@@ -660,8 +786,8 @@
       "path": "report/tables/probe_summary.tex",
       "required": true,
       "exists": true,
-      "bytes": 631,
-      "sha256": "5fb5518a06c9822df253a02990975f87fc0cf4dedced59661bbf7d8cf9b4de29",
+      "bytes": 578,
+      "sha256": "0b2e9bdeea851396262a62a92b2bca33bab4410586e4de0cc7723c012a1f6bf6",
       "note": ""
     },
     {
@@ -696,8 +822,8 @@
       "path": "report/tables/selector_oracle.tex",
       "required": true,
       "exists": true,
-      "bytes": 527,
-      "sha256": "e9403ea190b411950fd3485f9281d601245f1ca7b4e81f6fa4fa057e8ed80ccc",
+      "bytes": 504,
+      "sha256": "5ee7bfce6e84f27c1aa49e3a90dbc267487b59a165e372169e7781970bc199d3",
       "note": ""
     },
     {
@@ -714,8 +840,8 @@
       "path": "report/tables/strongest_model_compare.tex",
       "required": true,
       "exists": true,
-      "bytes": 453,
-      "sha256": "9e7abbefbbd0b9b7e3258102ff9b5e679e95516e1edaf68086ea79ab16c2959b",
+      "bytes": 420,
+      "sha256": "af49a65d1d9708626c885a32c3cd32e9b3a39c0dcf8c3de7d8cfb2c6582bc401",
       "note": ""
     },
     {
@@ -723,8 +849,8 @@
       "path": "report/tables/strongest_model_real.json",
       "required": true,
       "exists": true,
-      "bytes": 2167,
-      "sha256": "31757dcdcf97ff4ba23caed7bb511e56180dbe50ec02f098b2c9f81ebcc2f41b",
+      "bytes": 2169,
+      "sha256": "e98fca7faab06f78aa2b84d91c0ef49de95b6e93e36e29f5e31bfa0d4170e8a3",
       "note": ""
     },
     {
@@ -732,8 +858,8 @@
       "path": "report/tables/strongest_model_real.tex",
       "required": true,
       "exists": true,
-      "bytes": 842,
-      "sha256": "c616ee50fd65faabb835c994141560ba812744d8c9f32539d82253a6eb93b5d7",
+      "bytes": 353,
+      "sha256": "bef842359c2b30bef69078f124d7f40054f18a00f21f2c142de81de88abd2f41",
       "note": ""
     },
     {
@@ -750,8 +876,8 @@
       "path": "report/tables/strongest_model_smoke.tex",
       "required": true,
       "exists": true,
-      "bytes": 834,
-      "sha256": "ce03bd9f8e16ea928db4d50a573344e85a4cffe7ce7f08c9b098619bb5cf4e28",
+      "bytes": 801,
+      "sha256": "417a0019f3214b8cb1e2eac899326f43d9e6f4e88c54d5c848f50cbdba02f45f",
       "note": ""
     },
     {
@@ -909,6 +1035,78 @@
     },
     {
       "category": "run",
+      "path": "runs/yunwu_smoke_20260617/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 487,
+      "sha256": "fae7bd30343e5eb38cc1619688e7f4a623f7cf434aedc22868cecd6996618320",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/yunwu_smoke_20260617/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 1011,
+      "sha256": "a37a259ef154d88966dce9627097336e313da5fa7418837018a48e2151152133",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/yunwu_smoke_20260617/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 494,
+      "sha256": "d9f88825b089eb36654bdd1a1ed3c24fab8a26141eb623d084c679fdf948c772",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/candidate_pool_yunwu_20260617/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 11495,
+      "sha256": "1c46d0aa3f86a8bbdc3cc41787a7ff64e2233b0bdb3f296b4fba9df1802e3b66",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/candidate_pool_yunwu_20260617/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 37149,
+      "sha256": "1e51d83b12e13ea8427a495f8d64949274770d4d065bc319a5697af95309270c",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/candidate_pool_yunwu_20260617/summary.json",
+      "required": true,
+      "exists": true,
+      "bytes": 1508,
+      "sha256": "0e3a617307fca59d205bb8fdbacb0da9a3f7b5a2838ee8133190ce3dca793a3d",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/model_compare_qwen_yunwu_subset12_20260617/aggregate.csv",
+      "required": true,
+      "exists": true,
+      "bytes": 615,
+      "sha256": "c9d2d456f4d526281300bdb2290eb0664936bb3de20ee1a3fbaa72885f013feb",
+      "note": ""
+    },
+    {
+      "category": "run",
+      "path": "runs/model_compare_qwen_yunwu_subset12_20260617/aggregate.json",
+      "required": true,
+      "exists": true,
+      "bytes": 1498,
+      "sha256": "00728111f0ee10dd19377fcafb5064260a871a99a94cf5916efdabdd215302da",
+      "note": ""
+    },
+    {
+      "category": "run",
       "path": "runs/smoke_full90_tasks_20260614/aggregate.csv",
       "required": true,
       "exists": true,
@@ -1062,6 +1260,15 @@
     },
     {
       "category": "script",
+      "path": "scripts/build_candidate_pool_table.py",
+      "required": true,
+      "exists": true,
+      "bytes": 2233,
+      "sha256": "54e7bdf94a6b40fe9899a2d74835f14f0ffd0af6b5d98bfa507f9707753a6806",
+      "note": ""
+    },
+    {
+      "category": "script",
       "path": "scripts/build_human_audit_sample.py",
       "required": true,
       "exists": true,
@@ -1074,8 +1281,8 @@
       "path": "scripts/build_method_leaderboard.py",
       "required": true,
       "exists": true,
-      "bytes": 9124,
-      "sha256": "81469c996c709c4db1656dd41f18612f0580258d66390230f74ca144b7b9d26e",
+      "bytes": 10932,
+      "sha256": "f1c7e800c1732200e636df62d5402ad96ce1e1b89b9ab9e77c826c67477d9e93",
       "note": ""
     },
     {
@@ -1083,8 +1290,8 @@
       "path": "scripts/build_model_compare_table.py",
       "required": true,
       "exists": true,
-      "bytes": 6521,
-      "sha256": "73064eae7152341ac11d219b918ddda868983ab0a6a2c8bba81c61ce90885ed3",
+      "bytes": 6481,
+      "sha256": "b8ff3e674d438c182fbfac1999139f15e3a76318ed141ea0c1aefba9c4ee797f",
       "note": ""
     },
     {
@@ -1092,8 +1299,8 @@
       "path": "scripts/build_probe_analysis.py",
       "required": true,
       "exists": true,
-      "bytes": 11612,
-      "sha256": "9357e4566d29800e9ac7fe3793524c2f13fdf0c28964cc6617671470122006cc",
+      "bytes": 11567,
+      "sha256": "581c5705c1badc67a8a776e53640e848a5a660a60faa3bc96eee59c70c012606",
       "note": ""
     },
     {
@@ -1110,8 +1317,8 @@
       "path": "scripts/build_result_tables.py",
       "required": true,
       "exists": true,
-      "bytes": 10319,
-      "sha256": "d6cdd4d0551286b3e2ae952cb5f984fe3f8d5d4ee1b9ff432e1afd3fc06b09f1",
+      "bytes": 10266,
+      "sha256": "d5f0d87ab2fcc5b81689fc442819d3f644f79f0dcc0c5a4b37090c022900a62e",
       "note": ""
     },
     {
@@ -1119,8 +1326,8 @@
       "path": "scripts/build_selector_oracle.py",
       "required": true,
       "exists": true,
-      "bytes": 14695,
-      "sha256": "759bb4ecdc8c455a8f167a80b940ff21df51e1738563996bd1866cd9b73f3197",
+      "bytes": 14652,
+      "sha256": "eb44b5426b0cbec6e5b32da9119d9373e5b13c2704ebb9137502a506d3eba263",
       "note": ""
     },
     {
@@ -1128,8 +1335,8 @@
       "path": "scripts/build_strongest_model_compare_table.py",
       "required": true,
       "exists": true,
-      "bytes": 6258,
-      "sha256": "4a76224458ebbe6e8a77300a4fec3af6fe81a7668b95c0e9741d15871fa39415",
+      "bytes": 6218,
+      "sha256": "3c8dd9f8a7d3df38929d7eb358995b724c365b6a53be1f825fc9607dcabef5bf",
       "note": ""
     },
     {
@@ -1137,8 +1344,8 @@
       "path": "scripts/build_strongest_real_table.py",
       "required": true,
       "exists": true,
-      "bytes": 5835,
-      "sha256": "c4c968595854792f07d99e3a98c67fe574c8edc300073c3f46aa95ec8620a330",
+      "bytes": 5470,
+      "sha256": "9e2ceb4f5675c634170195dc74d4d70582cf721925cccdf0b7d9985922aa6018",
       "note": ""
     },
     {
@@ -1146,8 +1353,8 @@
       "path": "scripts/build_strongest_smoke_table.py",
       "required": true,
       "exists": true,
-      "bytes": 5759,
-      "sha256": "966611b976bf5ebcf71a2cddbd7ae753a8b5edade8e9e2b0ecc4e89896b5f3a9",
+      "bytes": 5719,
+      "sha256": "a7f5a22a81f49a7ca6fb7b5796407a8f0f537a73fe5daac19670f50829a8563d",
       "note": ""
     },
     {
@@ -1155,8 +1362,8 @@
       "path": "scripts/build_submission_manifest.py",
       "required": true,
       "exists": true,
-      "bytes": 11426,
-      "sha256": "b17e2eca5af665e08ffc83a0c6813c5e547d99473937332665195da7393de4c6",
+      "bytes": 13269,
+      "sha256": "5b37617b53bdc5761098bc3bb2c0c555ce17f431709dd5a47c4be06deb7c5b65",
       "note": ""
     },
     {
@@ -1197,6 +1404,15 @@
     },
     {
       "category": "script",
+      "path": "scripts/generate_report_concept_images_yunwu.py",
+      "required": true,
+      "exists": true,
+      "bytes": 9865,
+      "sha256": "8f1270e368689d493ce896910d34d7da3ff9d1abca0d6888d767957be28cf660",
+      "note": ""
+    },
+    {
+      "category": "script",
       "path": "scripts/llm_judge_audit.py",
       "required": true,
       "exists": true,
@@ -1227,8 +1443,17 @@
       "path": "scripts/plot_probe_figures.py",
       "required": true,
       "exists": true,
-      "bytes": 9108,
-      "sha256": "b3e9d46b8419c991736f9992835f6dbfc6fd46c255253e37128b02837874e992",
+      "bytes": 9122,
+      "sha256": "77881ed0de05911291f66080be462f92780bdff2077b39f9858d874c001a081f",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/plot_report_figures.py",
+      "required": true,
+      "exists": true,
+      "bytes": 20483,
+      "sha256": "01f77b07ee82ab2b5a2bd9d9e0b12e41bd0d7d53a34209745eae25c2de544c4c",
       "note": ""
     },
     {
@@ -1292,6 +1517,15 @@
       "exists": true,
       "bytes": 1999,
       "sha256": "814ccc999dc8259b6d31fb31483a16031589c8aa323588921cf400a9ee699a1e",
+      "note": ""
+    },
+    {
+      "category": "script",
+      "path": "scripts/update_pptx_notes.py",
+      "required": true,
+      "exists": true,
+      "bytes": 3148,
+      "sha256": "9e09c7f4c09c3e088d4739f2c909a1b044e34f407e6b43f40840dcfde0f6cc48",
       "note": ""
     },
     {

@@ -60,7 +60,7 @@ Overall status: **complete**
 | `skill.file.references/agent_roles.md` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/skills/tikz-constraint-harness/references/agent_roles.md |
 | `skill.file.references/error_taxonomy_repair.md` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/skills/tikz-constraint-harness/references/error_taxonomy_repair.md |
 | `report.tex` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/report/main.tex |
-| `report.pdf` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/report/main.pdf (1198188 bytes) |
+| `report.pdf` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/report/main.pdf (4630094 bytes) |
 | `report.figure.dataset_examples.png` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/report/figures/dataset_examples.png |
 | `report.figure.target_redraw_grid.png` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/report/figures/target_redraw_grid.png |
 | `report.figure.t02_failure_comparison.png` | pass | true | /Users/zane/Desktop/NLP/HW/BIG_END/report/figures/t02_failure_comparison.png |

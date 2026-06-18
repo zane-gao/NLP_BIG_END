@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "filename": "paper_main_concept.png",
+      "title": "Paper main concept image",
+      "output_path": "report/figures/paper_main_concept.png",
+      "model": "gpt-image-2-all",
+      "base_url": "https://yunwu.ai/v1",
+      "api_path": "/images/generations",
+      "size": "1024x1024",
+      "quality": "low",
+      "output_format": "png",
+      "created_at": "2026-06-17T10:14:58.509657+00:00",
+      "status": "generated",
+      "auth_scheme": "raw",
+      "response_source": "b64_json",
+      "bytes": 1084436
+    },
+    {
+      "filename": "projection_gap_mechanism.png",
+      "title": "Constraint-to-Program Projection Gap concept image",
+      "output_path": "report/figures/projection_gap_mechanism.png",
+      "model": "gpt-image-2-all",
+      "base_url": "https://yunwu.ai/v1",
+      "api_path": "/images/generations",
+      "size": "1024x1024",
+      "quality": "low",
+      "output_format": "png",
+      "created_at": "2026-06-17T11:47:43.686109+00:00",
+      "status": "skipped_exists"
+    }
+  ]
+}

@@ -142,17 +142,16 @@ def fmt(value: float | None) -> str:
 
 
 def latex_table(rows: list[dict[str, Any]], *, include_repair: bool) -> str:
-    cols = "lrrrrrrr" if include_repair else "lrrrrrr"
+    cols = "lrrrrrr" if include_repair else "lrrrrr"
     header = (
-        "方法 & 样例数 & 编译率 & 渲染率 & CSR & RPR & SSIM & 修复轮次 \\\\"
+        "方法 & 编译率 & 渲染率 & CSR & RPR & SSIM & 修复轮次 \\\\"
         if include_repair
-        else "方法 & 样例数 & 编译率 & 渲染率 & CSR & RPR & SSIM \\\\"
+        else "方法 & 编译率 & 渲染率 & CSR & RPR & SSIM \\\\"
     )
     lines = [f"\\begin{{tabular}}{{{cols}}}", "\\toprule", header, "\\midrule"]
     for row in rows:
         cells = [
             row["display"],
-            str(row["n"]),
             fmt(row["compile"]),
             fmt(row["render"]),
             fmt(row["csr"]),

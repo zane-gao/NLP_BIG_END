@@ -341,20 +341,20 @@ def latex(result: dict[str, Any]) -> str:
     oracle = result["oracle_summary"]
     best = result["best_single_method"] or {}
     lines = [
-        r"\begin{tabular}{lrrrrrr}",
+        r"\begin{tabular}{lrrrrr}",
         r"\toprule",
-        r"系统 & 样例数 & 综合分 & 编译率 & 渲染率 & CSR & RPR \\",
+        r"系统 & 综合分 & 编译率 & 渲染率 & CSR & RPR \\",
         r"\midrule",
         (
             "Oracle upper bound"
-            + f" & {oracle['n']} & {fmt(oracle['score'])} & {fmt(oracle['compile_rate'])} & "
+            + f" & {fmt(oracle['score'])} & {fmt(oracle['compile_rate'])} & "
             + f"{fmt(oracle['render_rate'])} & {fmt(oracle['csr'])} & {fmt(oracle['rpr'])} \\\\"
         ),
     ]
     if best:
         method = str(best["method"]).replace("_", r"\_")
         lines.append(
-            f"Best single ({method}) & {best['n']} & {fmt(best['score'])} & {fmt(best['compile_rate'])} & "
+            f"Best single ({method}) & {fmt(best['score'])} & {fmt(best['compile_rate'])} & "
             f"{fmt(best['render_rate'])} & {fmt(best['csr'])} & {fmt(best['rpr'])} \\\\"
         )
     lines.extend(
